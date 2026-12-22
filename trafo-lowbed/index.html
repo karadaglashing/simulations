@@ -179,7 +179,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
   <h2>Malzemeler ve MSL değerleri</h2>
   <p>Kullanım sırasına göre. MSL (Maximum Securing Load): CSS Kodu Ek 13'e göre halka, kilit ve toka gibi çelik parçalarda kopma yükünün %50'si alınır. Kaldırma ekipmanı MSL ile değil, WLL ile seçilir.</p>
   <table class="mt stack"><thead><tr><th>#</th><th>Malzeme</th><th>Adet</th><th>MSL / değer</th><th>Not</th></tr></thead><tbody id="mtb"></tbody></table>
-  <p class="note">Bir bağlantının değeri, zincirdeki en düşük değer ile sınırlıdır. Polyester kolon ve toka 5000 daN; lashing zinciri, gerdirici ve lowbed halkasının değeri künye veya etiketten okunup bu tabloya işlenmelidir. Hesap sonuçları hesap aracındaki gibi gösterilmiştir.</p>
+  <p class="note">Bir bağlantının değeri, zincirdeki en düşük değer ile sınırlıdır. Polyester kolon MSL 10.000 daN, toka BS 31 ton (MSL ≈ 15.200 daN); lashing zinciri, gerdirici ve lowbed halkasının değeri künye veya etiketten okunup bu tabloya işlenmelidir. Hesap sonuçları hesap aracındaki gibi gösterilmiştir.</p>
 </section>
 
 <script>
@@ -196,11 +196,11 @@ const STEPS=[
  {t:16,title:"Bağlantı noktaları: B ve C",desc:"Zincir ve kolonlar yalnızca çizimde işaretli B ve C noktalarına bağlanır. Radyatöre, uç çerçevelere ve borulara bağlama yapılmaz.",pts:["Her yanda B ve C, toplam 4 nokta","Her noktaya 1 zincir ve 1 polyester kolon","Kilitler takılmadan önce kaynak ve plaka gözle kontrol edilir"]},
  {t:20,title:"4 zincir ile direkt lashing",desc:"Çizimdeki kırmızı hatlar: B noktasından öne, C noktasından arkaya, lowbed kenarındaki halkalara birer zincir iner.",pts:["Her yanda 2, toplam 4 zincir","B zincirleri geriye, C zincirleri ileriye kaymayı tutar","Zincir bükülmeden ve düğümsüz çekilir"]},
  {t:26,title:"Zincirlerin gerdirilmesi",desc:"Zincirler gerdirici ile sırayla, karşılıklı olarak gerdirilir. Boşluk kalmayana kadar eşit gerginliğe getirilir.",pts:["Her zincirde 1 gerdirici","Gerdirici kolu emniyete alınır","Zincir boyaya veya boruya sürtmemeli"]},
- {t:30,title:"4 polyester kolon ile çapraz lashing",desc:"B noktasından arkadaki, C noktasından öndeki halkaya birer polyester kolon çekilir; iki yanda da X oluşur.",pts:["Her yanda 2, toplam 4 polyester kolon, MSL 5000 daN","Zincirlerle ters yönde çalışır, ileri-geri tutuşu dengeler","Her kolon ayrı halkaya bağlanır"]},
- {t:35,title:"Toka ile gerdirme",desc:"Cırcır kullanılmaz: kolon, forced lashing toka içinden geçirilip gerdirilir ve toka kolonu kilitler.",pts:["4 toka, MSL 5000 daN","Karşılıklı kolonlar eşit gerginliğe getirilir","Kolon ucu toplanıp sabitlenir"]},
+ {t:30,title:"4 polyester kolon ile çapraz lashing",desc:"B noktasından arkadaki, C noktasından öndeki halkaya birer polyester kolon çekilir; iki yanda da X oluşur.",pts:["Her yanda 2, toplam 4 polyester kolon, MSL 10.000 daN","Zincirlerle ters yönde çalışır, ileri-geri tutuşu dengeler","Her kolon ayrı halkaya bağlanır"]},
+ {t:35,title:"Toka ile gerdirme",desc:"Cırcır kullanılmaz: kolon, forced lashing toka içinden geçirilip gerdirilir ve toka kolonu kilitler.",pts:["4 toka, BS 31 ton (MSL ≈ 15.200 daN)","Karşılıklı kolonlar eşit gerginliğe getirilir","Kolon ucu toplanıp sabitlenir"]},
  {t:39,title:"Sevke hazır",desc:"Kauçuk, 4 zincir ve 4 tokalı polyester kolon ile trafo yola hazır. Yoldan toplam yükseklik, 0,90 m lowbed tabanı varsayımıyla ≈ 4,8 m olur.",pts:["Yükseklik ve ağırlık için güzergâh gabarisi ve özel yük taşıma izni kontrol edilir","İlk kilometrelerden sonra ve her molada gerginlik yeniden kontrol edilir","Bağlama düzeninin fotoğrafı çekilir"]},
  {t:45,title:"Lashing hesabı",desc:"Hesap aracı: kara taşıması, lowbed, kaymaz mat (statik μ 0,6). Dört yönde de kayma ve devrilme kontrolü geçti.",pts:["Kayma SF: ileri 1,13; geri, sağ ve sol 1,81","Devrilme SF: dört yönde ∞","En kritik yön ileri (ani fren): gerginlik kontrolü bu yüzden önemli"]},
- {t:51,title:"Malzemeler ve MSL değerleri",desc:"Yükleme ve lashing sırasında kullanılan malzemeler, kullanım sırasına göre.",pts:["Polyester kolon MSL 5000 daN; toka BS 10.000 daN × %50 = 5000 daN","Kauçuk: MSL yok, μ 0,6","Zincir, gerdirici ve lowbed halkası: etiketteki LC / MSL değeri yazılacak"]}
+ {t:51,title:"Malzemeler ve MSL değerleri",desc:"Yükleme ve lashing sırasında kullanılan malzemeler, kullanım sırasına göre.",pts:["Polyester kolon MSL 10.000 daN; toka BS 31 ton × %50 = 15,5 ton ≈ 15.200 daN","Kauçuk: MSL yok, μ 0,6","Zincir, gerdirici ve lowbed halkası: etiketteki LC / MSL değeri yazılacak"]}
 ];
 const PROD=[
  {t:4,n:"Kauçuk (kaymaz mat)",q:"8 parça",v:"μ 0,6",note:"MSL yok; hesapta statik μ 0,6 kullanıldı"},
@@ -208,8 +208,8 @@ const PROD=[
  {t:20,n:"Lowbed lashing halkası",q:"8 bağlantı",v:"etiketten",note:"Değer dorse etiketinden kontrol edilir"},
  {t:20,n:"Lashing zinciri",q:"4",v:"etiketten",note:"B ve C noktalarından direkt; LC / MSL zincir künyesinden alınır"},
  {t:26,n:"Zincir gerdirici",q:"4",v:"etiketten",note:"Zincirle aynı veya daha yüksek LC / MSL olmalı"},
- {t:30,n:"Polyester kolon",q:"4",v:"MSL 5000 daN",note:"B ve C noktalarından çapraz"},
- {t:35,n:"Forced lashing toka",q:"4",v:"MSL 5000 daN",note:"BS 10.000 daN × %50 (CSS Kodu Ek 13)"}
+ {t:30,n:"Polyester kolon",q:"4",v:"MSL 10.000 daN",note:"B ve C noktalarından çapraz"},
+ {t:35,n:"Forced lashing toka",q:"4",v:"BS 31 t · MSL ≈ 15.200 daN",note:"BS 31 ton × %50 = 15,5 ton (CSS Kodu Ek 13)"}
 ];
 const CIN=[["Ağırlık","44 t"],["Taşıma modu","Kara"],["Taşıma ünitesi","Lowbed"],["Sürtünme yüzeyi","Kaymaz mat, statik μ 0,6"],["Yük ölçüsü (L × W × H)","7,32 × 2,3 × 3,85 m"],["Ağırlık merkezi (L / W / H)","3,66 / 1,15 / 1,925 m"]];
 const CRES=[["İleri","1,13","∞"],["Geri","1,81","∞"],["Sağ","1,81","∞"],["Sol","1,81","∞"]];
@@ -485,9 +485,9 @@ const CAL=[
  ['Diğer yanda aynı düzen',()=>tv.copy(CHN[2].at(0.4,0)),24.6,26,''],
  ['Zincir gerdirici',()=>tv.copy(CHN[0].g.position),27,30,''],
  ['Lowbed lashing halkası',()=>tv.copy(CHN[0].B),27.4,30,''],
- ['Polyester kolon · MSL 5000 daN',()=>KOL[0].g.localToWorld(tv.set(0,KOL[0].len*0.3,0)),31.7,33.4,''],
+ ['Polyester kolon · MSL 10.000 daN',()=>KOL[0].g.localToWorld(tv.set(0,KOL[0].len*0.3,0)),31.7,33.4,''],
  ['Çapraz (X) düzen',()=>KOL[1].g.localToWorld(tv.set(0,KOL[1].len*0.75,0)),32.6,33.4,''],
- ['Forced lashing toka · MSL 5000 daN',()=>KOL[0].g.localToWorld(tv.set(0,KOL[0].len*0.8,0)),35.9,38.8,''],
+ ['Forced lashing toka · BS 31 ton',()=>KOL[0].g.localToWorld(tv.set(0,KOL[0].len*0.8,0)),35.9,38.8,''],
  ['4 zincir + 4 polyester kolon',()=>tv.copy(CHN[1].at(0.3,0)),40.6,44.6,''],
  ['İleri · kayma SF 1,13',()=>tv.set(-CL/2-1.9,AY+1.6,0),45.8,51,'y'],
  ['Geri · kayma SF 1,81',()=>tv.set(CL/2+0.4,AY-0.5,0),45.8,51,'g'],
