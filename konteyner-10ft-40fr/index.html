@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>10' Konteyner Flat Rack Lashing</title>
-<meta name="claude:search" content="3D lashing animasyonu: iki adet 10 ayak konteynerin tek 40 ayak flat rack üzerine vinçle yüklenip ahşap takoz, 3 nokta polyester strap bağlantısı ve forced lashing toka ile bağlanması. Oynatıcı ve adım listesiyle ilerlenir, sahne döndürülebilir. Hesap ve MSL tabloları içerir.">
+<meta name="claude:search" content="3D lashing animasyonu: iki adet 10 ayak konteynerin tek 40 ayak flat rack üzerine vinçle yüklenip 3 nokta polyester strap bağlantısı ve forced lashing toka ile bağlanması. Oynatıcı ve adım listesiyle ilerlenir, sahne döndürülebilir. Hesap ve MSL tabloları içerir.">
 <meta name="description" content="2 adet 10' konteynerin (4,5 t, 3,06 × 2,485 × 2,885 m) tek 40' flat rack'e yüklenip 3 nokta bağlantıyla lashing'inin adım adım 3D animasyonu.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
@@ -47,7 +47,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
       <p>2 adet 10' konteyner; birim ağırlık 4,5 t, L × W × H 306 × 248,5 × 288,5 cm. İkisi tek 40' flat rack'te, 3 nokta bağlantı ile. Sahneyi sürükleyerek döndürebilir, adımlara tıklayarak atlayabilirsin.</p>
     </div>
   </div>
-  <div class="legend"><span><i style="background:var(--mus)"></i>40' flat rack</span><span><i style="background:#fff;border:1px solid #aab"></i>10' konteyner</span><span><i style="background:var(--strap)"></i>Polyester strap</span><span><i style="background:#141414"></i>Kaymaz mat</span><span><i style="background:#f0cf8e"></i>Ahşap takoz</span><span><i style="background:#1f4fd1"></i>Köşe koruyucu</span></div>
+  <div class="legend"><span><i style="background:var(--mus)"></i>40' flat rack</span><span><i style="background:#fff;border:1px solid #aab"></i>10' konteyner</span><span><i style="background:var(--strap)"></i>Polyester strap</span><span><i style="background:#141414"></i>Kaymaz mat</span><span><i style="background:#1f4fd1"></i>Köşe koruyucu</span></div>
 </header>
 
 <style>
@@ -98,15 +98,15 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
   <div class="stage" id="stage">
     <canvas id="cv" aria-label="3D lashing animasyonu"></canvas>
     <div class="msg" id="msg">3D sahne yükleniyor…</div>
-    <div class="badge" id="badge"><b id="bNo">Adım 1 / 12</b><span id="bTitle"></span><em>2 × 10' konteyner · 4,5 t/adet · 3,06 × 2,485 × 2,885 m</em></div>
+    <div class="badge" id="badge"><b id="bNo">Adım 1 / 11</b><span id="bTitle"></span><em>2 × 10' konteyner · 4,5 t/adet · 3,06 × 2,485 × 2,885 m</em></div>
     <div id="cals"></div>
     <div class="logo slogo" aria-hidden="true"></div>
     <button class="recam" id="recam">Otomatik kameraya dön</button>
   </div>
   <div class="bar">
     <button class="play" id="play" aria-label="Oynat"><svg id="pIco" viewBox="0 0 20 20" fill="currentColor"><path d="M5 3l12 7-12 7z"/></svg></button>
-    <input class="scrub" id="scrub" type="range" min="0" max="630" value="0" aria-label="Zaman çizelgesi">
-    <span class="time" id="time">0,0 / 63 sn</span>
+    <input class="scrub" id="scrub" type="range" min="0" max="600" value="0" aria-label="Zaman çizelgesi">
+    <span class="time" id="time">0,0 / 60 sn</span>
     <select class="spd" id="spd" aria-label="Hız"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
   </div>
   <div class="ovl calc" id="calc"><h3>Lashing hesabı</h3><p>40' flat rack için yeni hesap bekleniyor</p><dl id="cIn"></dl><table><thead><tr><th>Yön</th><th style="text-align:right">Kayma SF</th><th style="text-align:right">Devrilme SF</th><th>Durum</th></tr></thead><tbody id="cRes"></tbody></table></div>
@@ -149,7 +149,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
         <div><b>4</b>3 nokta bağlantı, ünite başına</div>
         <div><b>4905 daN</b>rack halkası, en düşük MSL</div>
       </div>
-      <p class="note">Ünite ölçüsü, ağırlığı, adedi ve 40' flat rack'e yükleme verilen bilgilerdir. 3 nokta bağlantı örnek fotoğraflardan alındı; strapın tavandaki devamı fotoğraflarda görünmediği için varsayımdır. Ünite aralığı, takozlar, köşe koruyucular ve flat rack ölçüleri (standart 40') da varsayımdır; konteynerin görünümü fotoğraftan sadeleştirilmiştir.</p>
+      <p class="note">Ünite ölçüsü, ağırlığı, adedi ve 40' flat rack'e yükleme verilen bilgilerdir. 3 nokta bağlantı örnek fotoğraflardan alındı ve tarif edilen yola göre çizildi. Ünite aralığı, halka yerleri, köşe koruyucular ve flat rack ölçüleri (standart 40') da varsayımdır; konteynerin görünümü fotoğraftan sadeleştirilmiştir.</p>
     </article>
   </div>
 </section>
@@ -196,27 +196,25 @@ const STEPS=[
  {t:5,title:"Kaymaz mat yerleştirme",desc:"40' flat rack'in ahşap tabanı süpürülür; iki konteynerin köşe dökümlerinin ve yan alt profillerinin oturacağı hatta kaymaz mat dizilir.",pts:["Taban temiz ve kuru olmalı","Ünite başına 8 parça: 4 köşe altı, 4 yan profil altı","Sürtünme değeri: statik μ 0,6"]},
  {t:8,title:"1. ünitenin yüklenmesi",desc:"Konteyner, spreader ile alt köşe dökümlerinden kaldırılır ve 40' flat rack'in bir yarısına, matların üzerine indirilir.",pts:["Sapan ve spreader WLL değeri 4,5 t'yi karşılamalı","End wall'a ≈ 1,75 m boşluk kalır","Yük rack eksenine ortalanır"]},
  {t:15,title:"2. ünitenin yüklenmesi",desc:"İkinci konteyner aynı flat rack'in diğer yarısına yüklenir. İki ünite rack ortasına göre simetrik durur; toplam yük 9 t.",pts:["Üniteler arasında ≈ 2,1 m boşluk, uç yüz bağlantıları için","Yük yanlardan ≈ 2,4'er cm taşar (OW)","Yük rack dikmelerinden ≈ 0,63 m yüksektir (OH)"]},
- {t:22,title:"Ahşap takoz ve destek",desc:"Her konteynerin iki ucuna, alt profile dayanan enine takoz konur. Boyuna destekler uçlarda end wall'a, ortada iki ünite arasına yaslanır.",pts:["Ünite başına 2 enine takoz","6 boyuna destek: her uçta 2, ortada 2","Hesap aracı flat rack için ahşap takoz önerir"]},
- {t:27,title:"Köşe koruyucular",desc:"Strapın döndüğü dikey köşelere ve tavanın uç kenarlarına köşe koruyucu konur. Strap keskin kenara değmez, boya zarar görmez.",pts:["Ünite başına 4 dikey köşe","Ünite başına 4 üst kenar noktası","Koruyucu, strap gerilirken kaymayacak şekilde tutturulur"]},
- {t:30,title:"3 nokta bağlantı: birinci çapraz",desc:"Çift kat strap, köşeden ≈ 0,8 m içerideki yan halkadan (1) çıkar, dikey köşeyi (2) döner, uç yüzü çapraz geçip karşı üst kenardan (3) tavana aşar.",pts:["Nokta 1: flat rack yan halkası","Nokta 2: konteynerin dikey köşesi","Nokta 3: karşı üst kenar, tavandan diğer uca devam eder"]},
- {t:36,title:"3 nokta bağlantı: ikinci çapraz",desc:"Karşı yandaki halkadan aynı bağlantı ters yönde yapılır. Her uç yüzde iki çift kat strap X oluşturur.",pts:["Her uç yüzde 1 X, ünite başına 2 X","Ünite başına 4 bağlantı, 4 ayrı halka","X, konteyneri hem yana hem boyuna yönde tutar"]},
- {t:42,title:"Gerdirme ve tokalama",desc:"Cırcır kullanılmaz: strap, halkanın hemen üzerinde forced lashing toka içinden geçirilip gerdirilir ve toka strapı kilitler. Dört köşe karşılıklı ve sırayla eşit gerginliğe getirilir.",pts:["Toka altta, erişilebilir konumda","Strapın iki katı eşit gerilir","Varış öncesi gerginlik yeniden kontrol edilir"]},
- {t:46,title:"Sevke hazır",desc:"Tek 40' flat rack üzerinde 2 konteyner; her biri 4 adet çift kat 3 nokta bağlantıyla tutulur. Yük sevke hazır.",pts:["Toplam 8 bağlantı, 8 toka, 8 halka","Strap uçları rüzgârda çırpmayacak şekilde sabitlenir","Genişlik ve yükseklik taşması (OWOH) rezervasyonda belirtilir"]},
- {t:52,title:"Lashing hesabı",desc:"Yükleme 40' flat rack ve 3 nokta bağlantıya çevrildi. Bu düzenin güvenlik faktörleri hesap aracından alınınca buraya eklenecek.",pts:["Önceki hesap 20' flat rack içindi, bu düzen için geçerli değil","Girdiler: ünite başına 4,5 t, 40' flat rack, statik μ 0,6","Hesap sonucu görülmeden düzen onaylı sayılmaz"]},
- {t:57,title:"Malzemeler ve MSL değerleri",desc:"İki ünitenin yükleme ve lashing işleminde kullanılan malzemeler, kullanım sırasına göre MSL değerleriyle birlikte.",pts:["Polyester strap MSL 5000 daN; toka BS 10.000 daN × %50 = 5000 daN","Kaymaz mat: MSL yok, sürtünme katsayısı μ 0,6","En düşük değer: rack halkası, 5000 kg ≈ 4905 daN"]}
+ {t:22,title:"Köşe koruyucular",desc:"Strapın döndüğü üç kenara köşe koruyucu konur: dikey köşe, uç yüzün üst kenarı ve yan yüzün üst kenarı. Strap keskin kenara değmez, boya zarar görmez.",pts:["Her bağlantıda 3 koruyucu","Ünite başına 12, toplam 24","Koruyucu, strap gerilirken kaymayacak şekilde tutturulur"]},
+ {t:25,title:"3 nokta bağlantı: birinci yön",desc:"Çift kat strap bir yandaki halkadan (1) çıkar, yükün ön yüzünü çapraz geçip tavan köşesinden (2) aşar ve karşı yandan aşağıya, ≈ 60° açıyla karşı halkaya (3) iner.",pts:["Nokta 1: bir yandaki flat rack halkası","Nokta 2: ön yüzden üste geçilen tavan köşesi","Nokta 3: karşı yandaki halka, iniş açısı 40-60° aralığında"]},
+ {t:32,title:"3 nokta bağlantı: ters yön",desc:"Aynı bağlantı karşı yandan simetrik yapılır: önden üste, sonra diğer yandan aşağıya. Uç yüzde X oluşur; aynı düzen ünitenin diğer ucunda da uygulanır.",pts:["Her uçta 2, ünite başına 4 bağlantı","Strap yükün arkasına gitmez, karşı yandan iner","Yük önden, üstten ve iki yandan tutulur; ahşap takoz gerekmez"]},
+ {t:39,title:"Gerdirme ve tokalama",desc:"Cırcır kullanılmaz: strap, halkanın hemen üzerinde forced lashing toka içinden geçirilip gerdirilir ve toka strapı kilitler. Bağlantılar karşılıklı ve sırayla eşit gerginliğe getirilir.",pts:["Toka altta, erişilebilir konumda","Strapın iki katı eşit gerilir","Varış öncesi gerginlik yeniden kontrol edilir"]},
+ {t:43,title:"Sevke hazır",desc:"Tek 40' flat rack üzerinde 2 konteyner; her biri 4 adet çift kat 3 nokta bağlantıyla tutulur. Yük sevke hazır.",pts:["Toplam 8 bağlantı, 8 toka, 16 halka","Strap uçları rüzgârda çırpmayacak şekilde sabitlenir","Genişlik ve yükseklik taşması (OWOH) rezervasyonda belirtilir"]},
+ {t:49,title:"Lashing hesabı",desc:"Yükleme 40' flat rack ve 3 nokta bağlantıya çevrildi. Bu düzenin güvenlik faktörleri hesap aracından alınınca buraya eklenecek.",pts:["Önceki hesap 20' flat rack içindi, bu düzen için geçerli değil","Girdiler: ünite başına 4,5 t, 40' flat rack, statik μ 0,6","Hesap sonucu görülmeden düzen onaylı sayılmaz"]},
+ {t:54,title:"Malzemeler ve MSL değerleri",desc:"İki ünitenin yükleme ve lashing işleminde kullanılan malzemeler, kullanım sırasına göre MSL değerleriyle birlikte.",pts:["Polyester strap MSL 5000 daN; toka BS 10.000 daN × %50 = 5000 daN","Kaymaz mat: MSL yok, sürtünme katsayısı μ 0,6","En düşük değer: rack halkası, 5000 kg ≈ 4905 daN"]}
 ];
 const PROD=[
  {t:5,n:"Kaymaz mat",q:"16 parça",v:"μ 0,6",note:"MSL yok; statik sürtünme katsayısı"},
  {t:8,n:"Mobil vinç, spreader, 4 kollu sapan",q:"1 takım",v:"WLL ≥ 4,5 t",note:"Kaldırma ekipmanı; MSL değil WLL ile seçilir"},
- {t:22,n:"Ahşap takoz ve destek, 10 × 10 cm",q:"4 takoz + 6 destek",v:"—",note:"İleri-geri kaymayı kısıtlar; hesap aracının önerisi"},
- {t:27,n:"Köşe koruyucu",q:"16",v:"—",note:"8 dikey köşe, 8 üst kenar; yük tutmaz"},
- {t:30,n:"Flat rack lashing halkası",q:"8",v:"5000 kg ≈ 4905 daN",note:"Rack etiketinden doğrulanmalı. Sistemdeki en düşük değer"},
- {t:30,n:"Polyester strap, 3 nokta, çift kat",q:"8 bağlantı",v:"MSL 5000 daN",note:"Değer tek kat strap içindir; halka değeri bağlantıyı sınırlar"},
- {t:42,n:"Forced lashing toka",q:"8",v:"MSL 5000 daN",note:"BS 10.000 daN × %50 (CSS Kodu Ek 13)"}
+ {t:22,n:"Köşe koruyucu",q:"24",v:"—",note:"Bağlantı başına 3 kenar; yük tutmaz"},
+ {t:25,n:"Flat rack lashing halkası",q:"16",v:"5000 kg ≈ 4905 daN",note:"Rack etiketinden doğrulanmalı. Sistemdeki en düşük değer"},
+ {t:25,n:"Polyester strap, 3 nokta, çift kat",q:"8 bağlantı",v:"MSL 5000 daN",note:"Değer tek kat strap içindir; halka değeri bağlantıyı sınırlar"},
+ {t:39,n:"Forced lashing toka",q:"8",v:"MSL 5000 daN",note:"BS 10.000 daN × %50 (CSS Kodu Ek 13)"}
 ];
 const CIN=[["Ağırlık","2 × 4,5 t = 9 t"],["Taşıma modu","Kara + Deniz C"],["Taşıma ünitesi","40' flat rack"],["Bağlantı","3 nokta, ünite başına 4"],["Sürtünme yüzeyi","Kaymaz mat, statik μ 0,6"],["Birim ölçü (L × W × H)","3,06 × 2,485 × 2,885 m"]];
 const CRES=["İleri","Geri","Sağ","Sol"].map(y=>[y,"—","—"]);
-const END=63;
+const END=60;
 const $=id=>document.getElementById(id);
 const stepsEl=$('steps');
 stepsEl.innerHTML=STEPS.map((s,i)=>`<li><button data-i="${i}"><span class="n">${i+1}</span><span class="tt">${s.title}</span><span class="ts">${s.t} sn</span></button></li>`).join('');
@@ -274,9 +272,11 @@ const UX=[2.6,-2.6];                             // 1. ve 2. ünitenin rack üze
 const DY=RH,CY=DY+0.022,EI=RL/2-0.21;            // taban, mat üstü, end wall iç yüzü
 const SB=0.8,RINGY=RH-0.1,RINGZ=1.262;           // halka, konteyner köşesinden SB kadar içeride
 
+const TZ=0.95,DX=0.3,DEG=60;                      // üst kenar geçişi, yan üst kenar geçişi, iniş açısı
+const LB=DX+(CY+CH-RINGY)/Math.tan(DEG*Math.PI/180); // iniş halkasının konteyner ucuna uzaklığı
 const rg=new T.TorusGeometry(0.06,0.014,8,20);
 const woods=[0x9a6b3e,0x8c5f35,0xa77746,0x7f5530,0x956838].map(c=>M(c,{roughness:.92}));
-const RINGX=UX.flatMap(c=>[c-(CL/2-SB),c+(CL/2-SB)]);
+const RINGX=UX.flatMap(c=>[-1,1].flatMap(e=>[c+e*(CL/2-SB),c+e*(CL/2-LB)]));
 function buildRack(){
   const K=new T.Group();S.add(K);
   const BL=RL-0.36,bh=RH-0.12;
@@ -304,17 +304,13 @@ function buildRack(){
     for(let k=0;k<6;k++)box(0.1,0.07,RW-0.46,mMus,x-e*0.01,RH+0.25+k*0.33,0,K);
     [-0.55,0.55].forEach(z=>box(0.08,RT-RH-0.3,0.09,mMus,x-e*0.02,(RT+RH)/2-0.02,z,K));
   });
-  const mats=[],wood=[];
+  const mats=[];
   UX.forEach(c=>{
     [-1,1].forEach(s=>{[-1,1].forEach(e=>mats.push(box(0.34,0.022,0.26,mMat,c+e*1.4,DY+0.011,s*1.08,K)));[-0.55,0.55].forEach(x=>mats.push(box(0.7,0.022,0.2,mMat,c+x,DY+0.011,s*1.1,K)))});
-    [-1,1].forEach(e=>wood.push(box(0.1,0.1,1.4,mTim,c+e*(CL/2+0.052),DY+0.05,0,K)));
   });
-  // boyuna destekler: uçlarda end wall'a, ortada iki ünite arasına
-  const o=UX[0]+CL/2+0.103,n=UX[0]-CL/2-0.103;
-  [[(o+EI)/2,EI-o],[-(o+EI)/2,EI-o],[0,2*n]].forEach(([x,l])=>[-0.45,0.45].forEach(z=>wood.push(box(l,0.1,0.1,mTim,x,DY+0.05,z,K))));
-  return {K,mats,wood};
+  return {K,mats};
 }
-const mMat=M(0x141414,{roughness:1}),mTim=M(0xf0cf8e,{roughness:.9});
+const mMat=M(0x141414,{roughness:1});
 
 // 10' konteyner: beyaz, düz panel; +x yüzünde kapı
 const mPanel=M(0xf1f3f4,{roughness:.42,metalness:.05}),mEdge=M(0xdfe3e6,{roughness:.5}),mSeam=M(0xc3c9ce,{roughness:.7}),mIn=M(0x9aa2a8,{roughness:.9}),mCast=M(0xe4e7e9,{roughness:.5,metalness:.15});
@@ -381,26 +377,29 @@ function strap(pts,at,ns){const mat=M(0xffb184,{roughness:.65});const segs=[];le
   const k=new T.Mesh(bg,mBk);k.rotation.z=Math.PI/4;k.scale.set(1.15,0.8,1);r.add(k);box(0.05,0.2,0.008,mat,0,-0.13,0.012,r);
   return {segs,tot,mat,r,bkAt:segs[at[0]].acc+segs[at[0]].len*at[1]}}
 const V=(x,y,z)=>new T.Vector3(x,y,z);
-// 3 nokta bağlantı: yan halka -> dikey köşe -> uç yüzde çapraz -> karşı üst kenar -> tavan. Her hat çift kat.
-const TOPY=CY+CH+0.012,HO=CW/2+0.02,TZ=0.75;
-const diagA=[],diagB=[],tails=[],protV=[],protT=[];
+// 3 nokta bağlantı: yan halka -> dikey köşe -> uç yüzde çapraz -> tavan köşesi -> karşı yandan DEG açıyla halkaya. Çift kat.
+const TOPY=CY+CH+0.012;
+const diagA=[],diagB=[],tails=[],prots=[];
+function prot(x,y,z,a,b){const p=new T.Group();p.position.set(x,y,z);S.add(p);[a,b].forEach(q=>box(q[0],q[1],q[2],mProt,q[3],q[4],q[5],p));prots.push(p)}
 UX.forEach(c=>[1,-1].forEach(e=>[1,-1].forEach(s=>{
-  const xe=c+e*(CL/2+(s>0?0.014:0.026)),rx=c+e*(CL/2-SB);
+  const xe=c+e*(CL/2+(s>0?0.014:0.026)),rx=c+e*(CL/2-SB),lx=c+e*(CL/2-LB),ho=CW/2+(e>0?0.018:0.03),ty=TOPY+(s>0?0:0.01);
   const k=SB/(SB+CW/2+TZ),yc=RINGY+k*(TOPY-RINGY);          // açılımda düz hat: köşedeki yükseklik
-  [0.065,-0.065].forEach((o,i)=>{
-    const st=strap([V(rx+e*0.02*(i?1:-1),RINGY+0.05,s*RINGZ),V(xe,yc+o,s*HO),V(xe,TOPY,-s*(TZ-o)),V(c-e*0.0,TOPY,-s*(TZ-o))],[0,0.1],[V(0,0,s),V(e,0,0),V(0,1,0)]);
+  [0.055,-0.055].forEach((o,i)=>{
+    const st=strap([V(rx+e*0.02*(i?1:-1),RINGY+0.05,s*RINGZ),V(xe,yc+o,s*ho),V(xe,ty,-s*(TZ-o)),V(c+e*(CL/2-DX-o),ty,-s*ho),V(lx-e*0.02*(i?-1:1),RINGY+0.05,-s*RINGZ)],[0,0.1],[V(0,0,s),V(e,0,0),V(0,1,0),V(0,0,-s)]);
     st.first=i===0;(s>0?diagA:diagB).push(st);
   });
   const tl=box(0.05,0.55,0.008,mTail,rx,RINGY-0.33,s*(RINGZ+0.03));tl.rotation.x=s*0.05;tails.push(tl);
-  const pv=new T.Group();pv.position.set(c+e*(CL/2+0.004),yc,s*(CW/2+0.004));S.add(pv);box(0.12,0.34,0.012,mProt,-e*0.055,0,0,pv);box(0.012,0.34,0.12,mProt,0,0,-s*0.055,pv);protV.push(pv);
-  const pt=new T.Group();pt.position.set(c+e*(CL/2+0.004),CY+CH+0.004,-s*TZ);S.add(pt);box(0.14,0.01,0.34,mProt,-e*0.065,0,0,pt);box(0.012,0.14,0.34,mProt,0,-0.065,0,pt);protT.push(pt);
+  const px=c+e*(CL/2+0.004),pz=s*(CW/2+0.004);
+  prot(px,yc,pz,[0.12,0.3,0.012,-e*0.055,0,0],[0.012,0.3,0.12,0,0,-s*0.055]);
+  prot(px,CY+CH+0.004,-s*TZ,[0.14,0.01,0.28,-e*0.065,0,0],[0.012,0.12,0.28,0,-0.055,0]);
+  prot(c+e*(CL/2-DX),CY+CH+0.004,-pz,[0.28,0.01,0.14,0,0,s*0.065],[0.28,0.12,0.012,0,-0.055,0]);
 })));
 const ALL=[...diagA,...diagB];
 S.traverse(o=>{if(o.isMesh&&o!==gr){o.castShadow=true;o.receiveShadow=true}});
 
 // zaman çizelgesi
 const cl=x=>Math.min(1,Math.max(0,x)),ease=x=>x*x*(3-2*x),seg=(t,a,b)=>ease(cl((t-a)/(b-a)));
-const KF=[[0,[11.5,3.6,14.5],[1,1.2,6]],[4.6,[9.5,3.4,15.5],[0.5,1.2,6]],[5.8,[12,5.4,6.4],[2,0.4,0]],[7.8,[10,6.4,7],[1.4,0.4,0]],[9.5,[12,6.5,16.5],[0.8,2.2,3]],[14.5,[11,5.4,11],[1,1.7,0]],[16.5,[-10,6.5,16.5],[-0.8,2.2,3]],[21,[-9,5.6,12],[-0.8,1.6,0]],[22.8,[1.6,4.4,7.8],[1.2,0.7,0]],[26.6,[8.6,4.8,4.8],[4.4,0.8,0]],[28,[8.2,4.4,6],[3.7,2.1,0]],[29.8,[8,4.6,6],[3.6,2.2,0]],[31,[7.6,3.6,6.6],[3.7,1.9,0.4]],[35.6,[8.6,5.4,5.2],[3.4,2.2,0]],[37,[7.4,5.2,-6.4],[3.6,2,0]],[41.6,[8.8,5,4.6],[3.6,2,0]],[43,[5.8,1.8,4.6],[3.6,1.1,1]],[45.6,[5.4,2,4.8],[3.5,1.1,1]],[48,[10.5,6,12.5],[0,1.5,0]],[51.6,[-9,6,13],[0,1.5,0]],[53,[-6,5.5,14],[0,1.5,0]],[56.6,[6,5.5,14],[0,1.5,0]],[59,[-10,6.5,-12],[0,1.5,0]],[63,[-2,7,-15],[0,1.5,0]]];
+const KF=[[0,[11.5,3.6,14.5],[1,1.2,6]],[4.6,[9.5,3.4,15.5],[0.5,1.2,6]],[5.8,[12,5.4,6.4],[2,0.4,0]],[7.8,[10,6.4,7],[1.4,0.4,0]],[9.5,[12,6.5,16.5],[0.8,2.2,3]],[14.5,[11,5.4,11],[1,1.7,0]],[16.5,[-10,6.5,16.5],[-0.8,2.2,3]],[21,[-9,5.6,12],[-0.8,1.6,0]],[22.8,[8.4,5,6],[3.7,2.1,0]],[24.8,[8.2,4.8,6.3],[3.6,2.1,0]],[26,[7.8,3.8,6.8],[3.5,1.9,0.3]],[28,[9.6,5,4.2],[3.3,2.1,0]],[29.4,[9.4,5.4,-4],[3.1,2.1,0]],[31.6,[5,4,-8],[2.7,1.9,0]],[33,[7.8,3.8,-6.8],[3.5,1.9,-0.3]],[35,[9.6,5,-4.2],[3.3,2.1,0]],[36.4,[9.4,5.4,4],[3.1,2.1,0]],[38.6,[5,4,8],[2.7,1.9,0]],[40,[5.6,1.8,4.8],[3.4,1.1,1]],[42.6,[5.2,2,5],[3.3,1.1,1]],[45,[10.5,6,12.5],[0,1.5,0]],[48.6,[-9,6,13],[0,1.5,0]],[50,[-6,5.5,14],[0,1.5,0]],[53.6,[6,5.5,14],[0,1.5,0]],[56,[-10,6.5,-12],[0,1.5,0]],[60,[-2,7,-15],[0,1.5,0]]];
 const cp=new T.Vector3(),ctg=new T.Vector3();
 function camAt(t){let i=0;while(i<KF.length-2&&t>KF[i+1][0])i++;const a=KF[i],b=KF[i+1],k=ease(cl((t-a[0])/(b[0]-a[0])));
   cp.fromArray(a[1]).lerp(new T.Vector3().fromArray(b[1]),k);ctg.fromArray(a[2]).lerp(new T.Vector3().fromArray(b[2]),k);
@@ -413,7 +412,6 @@ function setLine(l,a,b){l.geometry.setFromPoints([a,b])}
 function apply(t){
   units.forEach((u,no)=>{u.G.position.copy(unitPos(no,t));const o=1-seg(t,1.2+no*0.8,2.8+no*0.8);u.dS.rotation.y=-o*1.5;u.dB.rotation.y=(1-seg(t,1.8+no*0.8,3.6+no*0.8))*1.7});
   rack.mats.forEach((m,i)=>{const k=seg(t,5+(i%8)*0.22,5.4+(i%8)*0.22);m.visible=k>0;m.scale.set(Math.max(0.001,k),1,Math.max(0.001,k))});
-  rack.wood.forEach((m,i)=>{const a=22.3+i*0.38,k=seg(t,a,a+0.5);m.visible=k>0;m.position.y=DY+0.05+(1-k)*0.9});
   let hp=null,on=false,u=0;
   if(t>=8&&t<21.8){u=t<15?0:1;const a=LT[u],p=units[u].G.position,top=p.clone().add(V(0,CH+2.2,0));
     if(t<a+0.8)hp=top.clone().add(V(0,6*(1-seg(t,a,a+0.7)),0));else if(t<a+6)hp=top;else hp=top.clone().add(V(0,8*seg(t,a+6,a+6.8),0));
@@ -421,12 +419,11 @@ function apply(t){
   HK.visible=cable.visible=SP.visible=!!hp;upper.forEach(l=>l.visible=!!hp);lower.forEach(l=>l.visible=on);
   if(hp){HK.position.copy(hp);setLine(cable,hp.clone().add(V(0,0.45,0)),hp.clone().setY(40));SP.position.copy(hp).add(V(0,-1.45,0));
     units[u].pts.forEach((p,i)=>{const w=p.clone().add(units[u].G.position),c=V(hp.x+Math.sign(p.x)*SX,SP.position.y,hp.z+Math.sign(p.z)*SZ);setLine(upper[i],hp,c);setLine(lower[i],c,w)})}
-  protV.forEach((p,i)=>{const k=seg(t,27+(i%4)*0.3,27.5+(i%4)*0.3);p.visible=k>0;p.scale.setScalar(Math.max(0.001,k))});
-  protT.forEach((p,i)=>{const k=seg(t,28.2+(i%4)*0.3,28.7+(i%4)*0.3);p.visible=k>0;p.scale.setScalar(Math.max(0.001,k))});
+  prots.forEach((p,i)=>{const a=22.2+(i%3)*0.6+(Math.floor(i/3)%4)*0.15,k=seg(t,a,a+0.5);p.visible=k>0;p.scale.setScalar(Math.max(0.001,k))});
   const grow=(s,a,b)=>{const L=cl((t-a)/(b-a))*s.tot;s.segs.forEach(g=>{const len=Math.min(g.len,Math.max(0,L-g.acc));g.band.visible=len>0;g.band.scale.y=Math.max(0.001,len)});s.r.visible=s.first&&L>=s.bkAt&&L>0};
-  diagA.forEach(s=>grow(s,30.4,34.6));diagB.forEach(s=>grow(s,36.4,40.6));
-  tails.forEach((m,i)=>m.visible=t>=(i%2?36.8:30.8));
-  ALL.forEach((s,i)=>{const a=42.4+(i%4>>1)*0.5+(i>=diagA.length?1.1:0),k=cl((t-a)/0.8);s.mat.color.copy(SL).lerp(TN,k);s.r.scale.setScalar(1+((k>0&&k<1)?0.35*Math.sin(k*Math.PI):0))});
+  diagA.forEach(s=>grow(s,25.4,30.8));diagB.forEach(s=>grow(s,32.4,37.8));
+  tails.forEach((m,i)=>m.visible=t>=(i%2?32.7:25.7));
+  ALL.forEach((s,i)=>{const a=39.4+(i%4>>1)*0.5+(i>=diagA.length?1.1:0),k=cl((t-a)/0.8);s.mat.color.copy(SL).lerp(TN,k);s.r.scale.setScalar(1+((k>0&&k<1)?0.35*Math.sin(k*Math.PI):0))});
 }
 
 let t=0,play=false,speed=1,auto=true,last=performance.now();
@@ -456,18 +453,20 @@ const CAL=[
  ['Spreader',()=>tv.copy(SP.position).add(V(SX,0,SZ)),9,14,''],
  ['Köşe dökümünden kaldırma',()=>uW(0,CL/2-0.09,0.08,CW/2),9.4,14,'y'],
  ['Köşe dökümünden kaldırma',()=>uW(1,-CL/2+0.09,0.08,CW/2),16.4,21,'y'],
- ['Üniteler arası destek',()=>tv.set(0,DY+0.1,0.45),24.8,25.8,''],
- ["End wall'a dayalı destek",()=>tv.set(5,DY+0.1,0.45),25.8,27,''],
- ['Dikey köşe koruyucu',()=>tv.set(XE,protV[0].position.y,CW/2),27.6,30,'b'],
- ['Üst kenar koruyucu',()=>tv.set(XE,CY+CH,TZ),28.8,30,'b'],
- ['Nokta 1 · yan halka',()=>tv.set(X0+CL/2-SB,RINGY,RINGZ),30.6,36,''],
- ['Nokta 2 · dikey köşe',()=>tv.set(XE+0.02,protV[0].position.y,HO),31.8,36,'b'],
- ['Nokta 3 · karşı üst kenar',()=>tv.set(XE,TOPY,-TZ),33.4,36,'b'],
- ['Uç yüzde X · çift kat strap',()=>tv.set(XE+0.03,2.35,0),39,42,''],
- ['Forced lashing toka · BS 10.000 daN',()=>diagA[0].r.getWorldPosition(tv).add(V(0.16,-0.1,0)),42.4,46,''],
- ['Polyester strap · MSL 5000 daN',()=>tv.set(X0+CL/2-0.3,1.15,1.27),43,46,''],
- ["1. ünite · 4 bağlantı",()=>tv.set(UX[0],TOPY+0.1,0),47,52,'g'],
- ["2. ünite · 4 bağlantı",()=>tv.set(UX[1],TOPY+0.1,0),47,52,'g']
+['Dikey köşe',()=>tv.set(XE,prots[0].position.y,CW/2),22.6,25,'b'],
+ ['Uç üst kenar',()=>tv.set(XE,CY+CH,-TZ),23.4,25,'b'],
+ ['Yan üst kenar',()=>tv.set(XE-DX,CY+CH,CW/2),24,25,'b'],
+ ['Nokta 1 · yan halka',()=>tv.set(X0+CL/2-SB,RINGY,RINGZ),25.6,28.4,''],
+ ['Ön yüzden çapraz',()=>tv.set(XE+0.03,2.3,0),27.2,29.4,''],
+ ['Nokta 2 · tavan köşesi',()=>tv.set(XE-0.12,TOPY,-1.12),28.4,32,'b'],
+ ['Nokta 3 · karşı yan halka',()=>tv.set(X0+CL/2-LB,RINGY,-RINGZ),30.6,32,''],
+ ['≈ 60° iniş',()=>tv.set(X0+CL/2-(DX+LB)/2,2.1,-RINGZ),30.2,32,'g'],
+ ['Ön yüzde X · çift kat strap',()=>tv.set(XE+0.03,2.1,0),34.6,36.6,''],
+ ['≈ 60° iniş',()=>tv.set(X0+CL/2-(DX+LB)/2,2.1,RINGZ),37.2,39,'g'],
+ ['Forced lashing toka · BS 10.000 daN',()=>diagA[0].r.getWorldPosition(tv).add(V(0.16,-0.1,0)),39.4,43,''],
+ ['Polyester strap · MSL 5000 daN',()=>tv.set(X0+CL/2-0.95,2.3,1.27),40,43,''],
+ ["1. ünite · 4 bağlantı",()=>tv.set(UX[0],TOPY+0.1,0),44,49,'g'],
+ ["2. ünite · 4 bağlantı",()=>tv.set(UX[1],TOPY+0.1,0),44,49,'g']
 ];
 $('cals').innerHTML=CAL.map(c=>`<div class="cal ${c[4]}">${c[0]}</div>`).join('');
 const calEls=[...$('cals').children];
@@ -490,8 +489,8 @@ function loop(now){
   scrub.value=Math.round(t*10);timeEl.textContent=`${fmt(t)} / ${END} sn`;
   let si=0;STEPS.forEach((s,i)=>{if(t>=s.t)si=i});showStep(si);
   showProd(t);placeCals(t);
-  const no=innerWidth<=900?0:t>=57?0:t>=52?-190:135;if(no!==off){off=no;view()}
-  const cOn=t>=52&&t<57,mOn=t>=57;stage.classList.toggle('wide',cOn||mOn);$('calc').style.display=cOn?'block':'none';$('mslo').style.display=mOn?'block':'none';
+  const no=innerWidth<=900?0:t>=54?0:t>=49?-190:135;if(no!==off){off=no;view()}
+  const cOn=t>=49&&t<54,mOn=t>=54;stage.classList.toggle('wide',cOn||mOn);$('calc').style.display=cOn?'block':'none';$('mslo').style.display=mOn?'block':'none';
   const pl=$('plist');if(innerWidth>900){pl.style.display='';pl.style.opacity=(cOn||mOn)?'0':'1'}else{pl.style.opacity='1';pl.style.display=(innerWidth<=700&&(cOn||mOn))?'none':''}
   R.render(S,cam);requestAnimationFrame(loop);
 }
