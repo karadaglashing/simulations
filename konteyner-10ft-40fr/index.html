@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>10' Konteyner Flat Rack Lashing</title>
-<meta name="claude:search" content="3D lashing animasyonu: iki adet 10 ayak konteynerin tek 40 ayak flat rack üzerine vinçle yüklenip 3 nokta polyester strap bağlantısı ve forced lashing toka ile bağlanması. Oynatıcı ve adım listesiyle ilerlenir, sahne döndürülebilir. Hesap ve MSL tabloları içerir.">
-<meta name="description" content="2 adet 10' konteynerin (4,5 t, 3,06 × 2,485 × 2,885 m) tek 40' flat rack'e yüklenip 3 nokta bağlantıyla lashing'inin adım adım 3D animasyonu.">
+<meta name="claude:search" content="3D lashing animasyonu: iki adet 10 ayak konteynerin tek 40 ayak flat rack üzerine vinçle yüklenip 3 nokta polyester strap bağlantısı ve forced lashing toka ile bağlanması. Oynatıcı ve adım listesiyle ilerlenir, sahne döndürülebilir.">
+<meta name="description" content="2 adet 10' konteynerin tek 40' flat rack'e yüklenip 3 nokta bağlantıyla lashing'inin adım adım 3D animasyonu.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
 <style>
@@ -13,7 +13,7 @@
    IDEA: KARADAĞ Lashing Services yükleme talimat kartı; animasyon = sahnenin kendisi
    PICTURE: temiz stüdyo zemininde 40' flat rack + 2 beyaz 10' konteyner, adım adım 3D
    COLOUR and TYPE: marka mavisi, flat rack hardal sarısı, kayış turuncusu, grafit; Barlow Condensed + Barlow
-   LAYOUT: logo + başlık, büyük 3D sahne + oynatıcı, adım listesi + adım kartı, hesap ve MSL tabloları */
+   LAYOUT: logo + başlık, büyük 3D sahne + oynatıcı, adım listesi + adım kartı */
 :root{color-scheme:light dark;--bg:light-dark(#eef1f4,#121518);--ink:light-dark(#1b1d1f,#eceae4);--mut:light-dark(#5b5f63,#a3a7ab);--panel:light-dark(#ffffff,#1c2024);--line:light-dark(#d6dbe0,#2e3338);--brand:#009fe3;--mus:#c29a35;--strap:#ff5a1f;--ok:#1fae6a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -44,7 +44,6 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
     <div class="logo" role="img" aria-label="KARADAĞ Lashing Services"></div>
     <div>
       <h1>10' konteyner: <span>40' flat rack</span> lashing</h1>
-      <p>2 adet 10' konteyner; birim ağırlık 4,5 t, L × W × H 306 × 248,5 × 288,5 cm. İkisi tek 40' flat rack'te, 3 nokta bağlantı ile. Sahneyi sürükleyerek döndürebilir, adımlara tıklayarak atlayabilirsin.</p>
     </div>
   </div>
   <div class="legend"><span><i style="background:var(--mus)"></i>40' flat rack</span><span><i style="background:#fff;border:1px solid #aab"></i>10' konteyner</span><span><i style="background:var(--strap)"></i>Polyester strap</span><span><i style="background:#141414"></i>Kaymaz mat</span><span><i style="background:#1f4fd1"></i>Köşe koruyucu</span></div>
@@ -71,20 +70,8 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .plist li::before{counter-increment:p;content:counter(p);flex:none;width:20px;height:20px;border-radius:50%;background:#3a3e42;display:grid;place-items:center;font:700 12px/1 "Barlow Condensed",sans-serif}
 .plist li.u{opacity:1}.plist li.c::before{background:var(--strap)}
 .plist li small{display:block;color:#b9bdc1;font-size:12px}
-.ovl{position:absolute;background:rgba(19,21,23,.92);color:#fff;border-radius:14px;padding:16px 18px;display:none;overflow:auto}
-.ovl h3{font-size:22px;margin-bottom:4px}.ovl p{margin:0 0 10px;font-size:13px;color:#c3c7cb}
-.ovl table{width:100%;border-collapse:collapse;font-size:14px}
-.ovl th{font:600 12px/1.2 Barlow,sans-serif;color:#9ea3a8;text-align:left;padding:4px 6px}
-.ovl td{padding:6px 6px;border-top:1px solid #383c40;vertical-align:top}
-.calc{left:14px;top:96px;width:min(380px,calc(100% - 28px));max-height:calc(clamp(400px,66vh,740px) - 110px)}
-.calc dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0 0 12px;font-size:13px}
-.calc dt{color:#9ea3a8}.calc dd{margin:0;font-weight:600}
-.calc td.n{text-align:right;font-variant-numeric:tabular-nums}
-.pass{display:inline-block;background:rgba(31,174,106,.18);color:#5fe0a0;border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600}
-.mslo{top:104px;left:50%;transform:translateX(-50%);width:min(700px,calc(100% - 28px));max-height:calc(clamp(400px,66vh,740px) - 118px)}.mslo td{padding:4px 6px}
-.mslo td:last-child{text-align:right;font-weight:600;color:#ffb184;white-space:nowrap}
 @media(max-width:900px){.plist{position:static;width:auto;margin-top:10px;background:var(--panel);color:var(--ink);border:1px solid var(--line)}.plist h3{color:var(--brand)}.plist ol{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}.plist li small{color:var(--mut)}.plist li::before{background:var(--line);color:var(--ink)}.plist li.c::before{color:#fff}.badge{max-width:calc(100% - 28px)}.slogo{width:110px;height:46px}}
-@media(min-width:901px){.slogo{right:284px;transition:right .3s}.stage.wide .slogo{right:14px}.badge{max-width:calc(100% - 300px)}}
+@media(min-width:901px){.slogo{right:284px}.badge{max-width:calc(100% - 300px)}}
 @media(max-width:700px){.ovl{position:static;transform:none;width:auto;max-height:none;margin-top:10px;border-radius:12px}.mslo td:nth-child(2){display:none}.cal{font-size:12px;padding:5px 8px 5px 18px}.badge{padding:7px 11px}.badge span{font-size:17px}.badge em{font-size:13px}.ovl h3{font-size:20px}.calc dl{grid-template-columns:1fr}.calc dd{margin-bottom:4px}}
 .bar{display:flex;align-items:center;gap:12px;padding:10px 4px 0;flex-wrap:wrap}
 .play{width:48px;height:48px;border-radius:50%;border:0;background:var(--strap);color:#fff;display:grid;place-items:center;flex:none}
@@ -98,19 +85,17 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
   <div class="stage" id="stage">
     <canvas id="cv" aria-label="3D lashing animasyonu"></canvas>
     <div class="msg" id="msg">3D sahne yükleniyor…</div>
-    <div class="badge" id="badge"><b id="bNo">Adım 1 / 11</b><span id="bTitle"></span><em>2 × 10' konteyner · 4,5 t/adet · 3,06 × 2,485 × 2,885 m</em></div>
+    <div class="badge" id="badge"><b id="bNo">Adım 1 / 9</b><span id="bTitle"></span></div>
     <div id="cals"></div>
     <div class="logo slogo" aria-hidden="true"></div>
     <button class="recam" id="recam">Otomatik kameraya dön</button>
   </div>
   <div class="bar">
     <button class="play" id="play" aria-label="Oynat"><svg id="pIco" viewBox="0 0 20 20" fill="currentColor"><path d="M5 3l12 7-12 7z"/></svg></button>
-    <input class="scrub" id="scrub" type="range" min="0" max="600" value="0" aria-label="Zaman çizelgesi">
-    <span class="time" id="time">0,0 / 60 sn</span>
+    <input class="scrub" id="scrub" type="range" min="0" max="490" value="0" aria-label="Zaman çizelgesi">
+    <span class="time" id="time">0,0 / 49 sn</span>
     <select class="spd" id="spd" aria-label="Hız"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
   </div>
-  <div class="ovl calc" id="calc"><h3>Lashing hesabı</h3><p>40' flat rack için yeni hesap bekleniyor</p><dl id="cIn"></dl><table><thead><tr><th>Yön</th><th style="text-align:right">Kayma SF</th><th style="text-align:right">Devrilme SF</th><th>Durum</th></tr></thead><tbody id="cRes"></tbody></table></div>
-  <div class="ovl mslo" id="mslo"><h3>Kullanılan malzemeler ve MSL değerleri</h3><p>2 ünite × 4,5 t · 40' flat rack · 8 adet 3 nokta bağlantı, 8 toka</p><table><tbody id="mslRows"></tbody></table><p style="margin:10px 0 0">En düşük değer rack halkası: 5000 kg ≈ 4905 daN. Rack değeri etiketten doğrulanmalı.</p></div>
   <aside class="plist" id="plist"><h3>Kullanılan malzemeler (sırasıyla)</h3><ol id="pl"></ol></aside>
   </div>
 </section>
@@ -131,10 +116,6 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .card ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
 .card li{padding-left:22px;position:relative}
 .card li::before{content:"";position:absolute;left:0;top:.5em;width:10px;height:10px;border-radius:2px;background:var(--strap)}
-.spec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
-.spec div{font-size:13px;color:var(--mut)}
-.spec b{display:block;font:700 24px/1.1 "Barlow Condensed",sans-serif;color:var(--ink)}
-.note,.card .note{font-size:13px;color:var(--mut);margin-top:16px}
 @media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.card{order:-1}}
 </style>
 <section class="band">
@@ -144,44 +125,8 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
       <h2 id="cTitle"></h2>
       <p id="cDesc"></p>
       <ul id="cPts"></ul>
-      <div class="spec">
-        <div><b>2 × 4,5 t</b>tek 40' flat rack'te</div>
-        <div><b>4</b>3 nokta bağlantı, ünite başına</div>
-        <div><b>4905 daN</b>rack halkası, en düşük MSL</div>
-      </div>
-      <p class="note">Ünite ölçüsü, ağırlığı, adedi ve 40' flat rack'e yükleme verilen bilgilerdir. 3 nokta bağlantı örnek fotoğraflardan alındı ve tarif edilen yola göre çizildi. Ünite aralığı, halka yerleri, köşe koruyucular ve flat rack ölçüleri (standart 40') da varsayımdır; konteynerin görünümü fotoğraftan sadeleştirilmiştir.</p>
     </article>
   </div>
-</section>
-
-<style>
-.mt{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line)}
-.mt th,.mt td{padding:11px 12px;text-align:left;border-top:1px solid var(--line);vertical-align:top}
-.mt th{font:700 15px/1.2 "Barlow Condensed",sans-serif;border-top:0;background:light-dark(#f4f6f8,#24282c)}
-.mt td.v{font-weight:600;white-space:nowrap;color:light-dark(#b43d0c,#ffb184)}
-.mt td.n{color:var(--mut);font-size:14px}
-.sec h2{font-size:clamp(26px,3vw,34px);margin-bottom:6px}.sec>p{margin:0 0 16px;color:var(--mut);max-width:75ch}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(16px,3vw,36px);align-items:start}
-.kv{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
-.kv dt{color:var(--mut)}.kv dd{margin:0;font-weight:600}
-.mt td.r{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}.mt .ok{color:var(--ok);font-weight:600}
-@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.mt{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-7.8em;color:var(--mut);font-weight:500}.mt td.v{white-space:normal}.mt.stack td{text-align:start}.kv{grid-template-columns:1fr;gap:2px}.kv dd{margin-bottom:8px}.res th,.res td{padding:9px 7px}.spec{grid-template-columns:repeat(2,minmax(0,1fr))}.spec b{font-size:21px}.hd .logo{width:160px;height:70px}}
-</style>
-<section class="band sec" style="padding-top:0">
-  <h2>Lashing hesabı</h2>
-  <p>Düzen 40' flat rack ve 3 nokta bağlantıya çevrildiği için önceki hesap (20' flat rack) geçerli değil. Güvenlik faktörleri yeni hesapla doldurulacak.</p>
-  <div class="two">
-    <dl class="kv" id="kIn"></dl>
-    <table class="mt res"><thead><tr><th>Yön</th><th>Net kayma SF</th><th>Durum</th><th>Net devrilme SF</th><th>Durum</th></tr></thead><tbody id="kRes"></tbody></table>
-  </div>
-</section>
-
-<section class="band sec" style="padding-top:0">
-  <h2>Malzemeler ve MSL değerleri</h2>
-  <p>Kullanım sırasına göre. MSL (Maximum Securing Load): CSS Kodu Ek 13'e göre halka, kilit ve toka gibi çelik parçalarda kopma yükünün %50'si alınır. Kaldırma ekipmanı MSL ile değil, WLL ile seçilir.</p>
-  <table class="mt stack"><thead><tr><th>#</th><th>Malzeme</th><th>Adet</th><th>MSL / değer</th><th>Not</th></tr></thead><tbody id="mtb"></tbody></table>
-  <p class="note">Bir bağlantının değeri, zincirdeki en düşük MSL ile sınırlıdır: strap 5000 daN, toka 5000 daN, rack halkası 5000 kg ≈ 4905 daN. Adetler iki ünitenin toplamıdır.</p>
 </section>
 
 <script>
@@ -192,29 +137,24 @@ window.addEventListener('error',e=>{const s=document.getElementById('stage');if(
 <script>
 {
 const STEPS=[
- {t:0,title:"10' konteynerler sevkiyata hazır",desc:"İki adet beyaz 10' konteyner tipi kabin. Kapılar kapatılıp kilitlenir, alt köşelerdeki 4 köşe dökümü (corner casting) kaldırma öncesi kontrol edilir.",pts:["Birim ölçü: L 3,06 × W 2,485 × H 2,885 m, ağırlık 4,5 t","Kapılar kilitlenir, içeride hareketli parça kalmaz","Köşe dökümlerinde kaynak ve boya hasarı kontrol edilir"]},
- {t:5,title:"Kaymaz mat yerleştirme",desc:"40' flat rack'in ahşap tabanı süpürülür; iki konteynerin köşe dökümlerinin ve yan alt profillerinin oturacağı hatta kaymaz mat dizilir.",pts:["Taban temiz ve kuru olmalı","Ünite başına 8 parça: 4 köşe altı, 4 yan profil altı","Sürtünme değeri: statik μ 0,6"]},
- {t:8,title:"1. ünitenin yüklenmesi",desc:"Konteyner, spreader ile alt köşe dökümlerinden kaldırılır ve 40' flat rack'in bir yarısına, matların üzerine indirilir.",pts:["Sapan ve spreader WLL değeri 4,5 t'yi karşılamalı","End wall'a ≈ 1,75 m boşluk kalır","Yük rack eksenine ortalanır"]},
- {t:15,title:"2. ünitenin yüklenmesi",desc:"İkinci konteyner aynı flat rack'in diğer yarısına yüklenir. İki ünite rack ortasına göre simetrik durur; toplam yük 9 t.",pts:["Üniteler arasında ≈ 2,1 m boşluk, uç yüz bağlantıları için","Yük yanlardan ≈ 2,4'er cm taşar (OW)","Yük rack dikmelerinden ≈ 0,63 m yüksektir (OH)"]},
- {t:22,title:"Köşe koruyucular",desc:"Strapın döndüğü üç kenara köşe koruyucu konur: dikey köşe, uç yüzün üst kenarı ve yan yüzün üst kenarı. Strap keskin kenara değmez, boya zarar görmez.",pts:["Her bağlantıda 3 koruyucu","Ünite başına 12, toplam 24","Koruyucu, strap gerilirken kaymayacak şekilde tutturulur"]},
- {t:25,title:"3 nokta bağlantı: birinci yön",desc:"Çift kat strap bir yandaki halkadan (1) çıkar, yükün ön yüzünü çapraz geçip tavan köşesinden (2) aşar ve karşı yandan aşağıya, ≈ 60° açıyla karşı halkaya (3) iner.",pts:["Nokta 1: bir yandaki flat rack halkası","Nokta 2: ön yüzden üste geçilen tavan köşesi","Nokta 3: karşı yandaki halka, iniş açısı 40-60° aralığında"]},
- {t:32,title:"3 nokta bağlantı: ters yön",desc:"Aynı bağlantı karşı yandan simetrik yapılır: önden üste, sonra diğer yandan aşağıya. Uç yüzde X oluşur; aynı düzen ünitenin diğer ucunda da uygulanır.",pts:["Her uçta 2, ünite başına 4 bağlantı","Strap yükün arkasına gitmez, karşı yandan iner","Yük önden, üstten ve iki yandan tutulur; ahşap takoz gerekmez"]},
- {t:39,title:"Gerdirme ve tokalama",desc:"Cırcır kullanılmaz: strap, halkanın hemen üzerinde forced lashing toka içinden geçirilip gerdirilir ve toka strapı kilitler. Bağlantılar karşılıklı ve sırayla eşit gerginliğe getirilir.",pts:["Toka altta, erişilebilir konumda","Strapın iki katı eşit gerilir","Varış öncesi gerginlik yeniden kontrol edilir"]},
- {t:43,title:"Sevke hazır",desc:"Tek 40' flat rack üzerinde 2 konteyner; her biri 4 adet çift kat 3 nokta bağlantıyla tutulur. Yük sevke hazır.",pts:["Toplam 8 bağlantı, 8 toka, 16 halka","Strap uçları rüzgârda çırpmayacak şekilde sabitlenir","Genişlik ve yükseklik taşması (OWOH) rezervasyonda belirtilir"]},
- {t:49,title:"Lashing hesabı",desc:"Yükleme 40' flat rack ve 3 nokta bağlantıya çevrildi. Bu düzenin güvenlik faktörleri hesap aracından alınınca buraya eklenecek.",pts:["Önceki hesap 20' flat rack içindi, bu düzen için geçerli değil","Girdiler: ünite başına 4,5 t, 40' flat rack, statik μ 0,6","Hesap sonucu görülmeden düzen onaylı sayılmaz"]},
- {t:54,title:"Malzemeler ve MSL değerleri",desc:"İki ünitenin yükleme ve lashing işleminde kullanılan malzemeler, kullanım sırasına göre MSL değerleriyle birlikte.",pts:["Polyester strap MSL 5000 daN; toka BS 10.000 daN × %50 = 5000 daN","Kaymaz mat: MSL yok, sürtünme katsayısı μ 0,6","En düşük değer: rack halkası, 5000 kg ≈ 4905 daN"]}
+ {t:0,title:"Konteynerler sevkiyata hazır",desc:"İki adet 10' konteynerin kapıları kapatılıp kilitlenir, kaldırma noktaları kontrol edilir.",pts:["Kapılar kapalı ve kilitli","İçeride hareketli parça kalmaz","Alt köşelerdeki kaldırma noktaları kontrol edilir"]},
+ {t:5,title:"Kaymaz mat yerleştirme",desc:"40' flat rack'in ahşap tabanı temizlenir; konteynerlerin oturacağı hatta kaymaz mat dizilir.",pts:["Taban temiz ve kuru","Mat, konteynerin köşelerinin ve yan profillerinin altına gelir","Yük ile taban arasındaki tutunmayı artırır"]},
+ {t:8,title:"1. konteynerin yüklenmesi",desc:"Konteyner, spreader ile alt köşelerinden kaldırılır ve flat rack'in bir yarısına, matların üzerine indirilir.",pts:["Dört köşeden dengeli kaldırma","Sapanlar konteyner yüzeyine değmez","Yük rack eksenine ortalanır"]},
+ {t:15,title:"2. konteynerin yüklenmesi",desc:"İkinci konteyner aynı flat rack'in diğer yarısına yüklenir. İki konteyner simetrik durur, ağırlık dengeli dağılır.",pts:["İki yük tek ekipmanda","Ağırlık rack boyunca dengeli","Aradaki boşluk bağlantılar için kullanılır"]},
+ {t:22,title:"Köşe koruyucular",desc:"Strapın döndüğü kenarlara köşe koruyucu konur. Strap keskin kenara değmez, konteynerin boyası zarar görmez.",pts:["Dikey köşeler","Uç yüzün üst kenarı","Yan yüzün üst kenarı"]},
+ {t:25,title:"3 nokta bağlantı: birinci yön",desc:"Çift kat polyester strap bir yandaki halkadan çıkar, yükün önünden çapraz geçip üstüne aşar ve karşı yandan aşağıya, halkaya iner.",pts:["Nokta 1: bir yandaki flat rack halkası","Nokta 2: tavan köşesi","Nokta 3: karşı yandaki flat rack halkası"]},
+ {t:32,title:"3 nokta bağlantı: ters yön",desc:"Aynı bağlantı karşı yandan simetrik yapılır ve uç yüzde X oluşur. Konteynerin diğer ucunda da aynı düzen uygulanır.",pts:["Her uçta 2, konteyner başına 4 bağlantı","Yük önden, üstten ve iki yandan tutulur","Her yönde kaymaya ve devrilmeye karşı koruma"]},
+ {t:39,title:"Gerdirme ve tokalama",desc:"Straplar forced lashing toka içinden geçirilip gerdirilir ve kilitlenir. Bağlantılar karşılıklı ve sırayla eşit gerginliğe getirilir.",pts:["Toka altta, erişilebilir konumda","Tüm straplar eşit gerginlikte","Gerginlik son kez kontrol edilir"]},
+ {t:43,title:"Sevke hazır",desc:"İki konteyner tek 40' flat rack üzerinde, 3 nokta bağlantıyla sabitlenmiş ve sevke hazır.",pts:["Konteyner başına 4, toplam 8 bağlantı","Strap uçları sabitlenir","Bağlama düzeni fotoğraflanır"]}
 ];
 const PROD=[
- {t:5,n:"Kaymaz mat",q:"16 parça",v:"μ 0,6",note:"MSL yok; statik sürtünme katsayısı"},
- {t:8,n:"Mobil vinç, spreader, 4 kollu sapan",q:"1 takım",v:"WLL ≥ 4,5 t",note:"Kaldırma ekipmanı; MSL değil WLL ile seçilir"},
- {t:22,n:"Köşe koruyucu",q:"24",v:"—",note:"Bağlantı başına 3 kenar; yük tutmaz"},
- {t:25,n:"Flat rack lashing halkası",q:"16",v:"5000 kg ≈ 4905 daN",note:"Rack etiketinden doğrulanmalı. Sistemdeki en düşük değer"},
- {t:25,n:"Polyester strap, 3 nokta, çift kat",q:"8 bağlantı",v:"MSL 5000 daN",note:"Değer tek kat strap içindir; halka değeri bağlantıyı sınırlar"},
- {t:39,n:"Forced lashing toka",q:"8",v:"MSL 5000 daN",note:"BS 10.000 daN × %50 (CSS Kodu Ek 13)"}
+ {t:5,n:"Kaymaz mat",q:"16 parça"},
+ {t:8,n:"Mobil vinç, spreader, 4 kollu sapan",q:"1 takım"},
+ {t:22,n:"Köşe koruyucu",q:"24 adet"},
+ {t:25,n:"Polyester strap, çift kat",q:"8 bağlantı"},
+ {t:39,n:"Forced lashing toka",q:"8 adet"}
 ];
-const CIN=[["Ağırlık","2 × 4,5 t = 9 t"],["Taşıma modu","Kara + Deniz C"],["Taşıma ünitesi","40' flat rack"],["Bağlantı","3 nokta, ünite başına 4"],["Sürtünme yüzeyi","Kaymaz mat, statik μ 0,6"],["Birim ölçü (L × W × H)","3,06 × 2,485 × 2,885 m"]];
-const CRES=["İleri","Geri","Sağ","Sol"].map(y=>[y,"—","—"]);
-const END=60;
+const END=49;
 const $=id=>document.getElementById(id);
 const stepsEl=$('steps');
 stepsEl.innerHTML=STEPS.map((s,i)=>`<li><button data-i="${i}"><span class="n">${i+1}</span><span class="tt">${s.title}</span><span class="ts">${s.t} sn</span></button></li>`).join('');
@@ -228,15 +168,8 @@ function showStep(i){
   btns.forEach((b,k)=>{b.classList.toggle('on',k===i);b.classList.toggle('done',k<i)});
 }
 showStep(0);
-$('pl').innerHTML=PROD.map(p=>`<li><span>${p.n}<small>${p.q} · ${p.v}</small></span></li>`).join('');
+$('pl').innerHTML=PROD.map(p=>`<li><span>${p.n}<small>${p.q}</small></span></li>`).join('');
 const pls=[...$('pl').children];
-$('mslRows').innerHTML=PROD.map((p,i)=>`<tr><td>${i+1}. ${p.n}</td><td>${p.q}</td><td>${p.v}</td></tr>`).join('');
-$('mtb').innerHTML=PROD.map((p,i)=>`<tr><td>${i+1}</td><td>${p.n}</td><td>${p.q}</td><td class="v">${p.v}</td><td class="n">${p.note}</td></tr>`).join('');
-const dl=CIN.map(c=>`<dt>${c[0]}</dt><dd>${c[1]}</dd>`).join('');
-$('cIn').innerHTML=dl;$('kIn').innerHTML=dl;
-$('cRes').innerHTML=CRES.map(r=>`<tr><td>${r[0]}</td><td class="n">${r[1]}</td><td class="n">${r[2]}</td><td>Bekleniyor</td></tr>`).join('');
-$('kRes').innerHTML=CRES.map(r=>`<tr><td>${r[0]}</td><td class="r">${r[1]}</td><td class="n">Bekleniyor</td><td class="r">${r[2]}</td><td class="n">Bekleniyor</td></tr>`).join('');
-for(const c of document.querySelectorAll('.stack td')){const i=[...c.parentNode.children].indexOf(c);c.dataset.l=c.closest('table').rows[0].cells[i].textContent}
 let lastP=-2;
 function showProd(t){let c=-1;PROD.forEach((p,i)=>{if(t>=p.t)c=i});if(c===lastP)return;lastP=c;pls.forEach((l,i)=>{l.classList.toggle('u',i<=c);l.classList.toggle('c',i===c)})}
 
@@ -399,7 +332,7 @@ S.traverse(o=>{if(o.isMesh&&o!==gr){o.castShadow=true;o.receiveShadow=true}});
 
 // zaman çizelgesi
 const cl=x=>Math.min(1,Math.max(0,x)),ease=x=>x*x*(3-2*x),seg=(t,a,b)=>ease(cl((t-a)/(b-a)));
-const KF=[[0,[11.5,3.6,14.5],[1,1.2,6]],[4.6,[9.5,3.4,15.5],[0.5,1.2,6]],[5.8,[12,5.4,6.4],[2,0.4,0]],[7.8,[10,6.4,7],[1.4,0.4,0]],[9.5,[12,6.5,16.5],[0.8,2.2,3]],[14.5,[11,5.4,11],[1,1.7,0]],[16.5,[-10,6.5,16.5],[-0.8,2.2,3]],[21,[-9,5.6,12],[-0.8,1.6,0]],[22.8,[8.4,5,6],[3.7,2.1,0]],[24.8,[8.2,4.8,6.3],[3.6,2.1,0]],[26,[7.8,3.8,6.8],[3.5,1.9,0.3]],[28,[9.6,5,4.2],[3.3,2.1,0]],[29.4,[9.4,5.4,-4],[3.1,2.1,0]],[31.6,[5,4,-8],[2.7,1.9,0]],[33,[7.8,3.8,-6.8],[3.5,1.9,-0.3]],[35,[9.6,5,-4.2],[3.3,2.1,0]],[36.4,[9.4,5.4,4],[3.1,2.1,0]],[38.6,[5,4,8],[2.7,1.9,0]],[40,[5.6,1.8,4.8],[3.4,1.1,1]],[42.6,[5.2,2,5],[3.3,1.1,1]],[45,[10.5,6,12.5],[0,1.5,0]],[48.6,[-9,6,13],[0,1.5,0]],[50,[-6,5.5,14],[0,1.5,0]],[53.6,[6,5.5,14],[0,1.5,0]],[56,[-10,6.5,-12],[0,1.5,0]],[60,[-2,7,-15],[0,1.5,0]]];
+const KF=[[0,[11.5,3.6,14.5],[1,1.2,6]],[4.6,[9.5,3.4,15.5],[0.5,1.2,6]],[5.8,[12,5.4,6.4],[2,0.4,0]],[7.8,[10,6.4,7],[1.4,0.4,0]],[9.5,[12,6.5,16.5],[0.8,2.2,3]],[14.5,[11,5.4,11],[1,1.7,0]],[16.5,[-10,6.5,16.5],[-0.8,2.2,3]],[21,[-9,5.6,12],[-0.8,1.6,0]],[22.8,[8.4,5,6],[3.7,2.1,0]],[24.8,[8.2,4.8,6.3],[3.6,2.1,0]],[26,[7.8,3.8,6.8],[3.5,1.9,0.3]],[28,[9.6,5,4.2],[3.3,2.1,0]],[29.4,[9.4,5.4,-4],[3.1,2.1,0]],[31.6,[5,4,-8],[2.7,1.9,0]],[33,[7.8,3.8,-6.8],[3.5,1.9,-0.3]],[35,[9.6,5,-4.2],[3.3,2.1,0]],[36.4,[9.4,5.4,4],[3.1,2.1,0]],[38.6,[5,4,8],[2.7,1.9,0]],[40,[5.6,1.8,4.8],[3.4,1.1,1]],[42.6,[5.2,2,5],[3.3,1.1,1]],[45,[10.5,6,12.5],[0,1.5,0]],[48.6,[-9,6,13],[0,1.5,0]]];
 const cp=new T.Vector3(),ctg=new T.Vector3();
 function camAt(t){let i=0;while(i<KF.length-2&&t>KF[i+1][0])i++;const a=KF[i],b=KF[i+1],k=ease(cl((t-a[0])/(b[0]-a[0])));
   cp.fromArray(a[1]).lerp(new T.Vector3().fromArray(b[1]),k);ctg.fromArray(a[2]).lerp(new T.Vector3().fromArray(b[2]),k);
@@ -445,14 +378,14 @@ const tv=new T.Vector3();
 const uW=(no,x,y,z)=>tv.set(x,y,z).add(units[no].G.position);
 const X0=UX[0],XE=X0+CL/2;
 const CAL=[
- ["1. ünite · 4,5 t",()=>uW(0,-0.4,CH+0.1,0),0.4,5,'b'],
- ["2. ünite · 4,5 t",()=>uW(1,-0.4,CH+0.1,0),0.8,5,'b'],
- ['Köşe dökümü (4×): kaldırma noktası',()=>uW(0,CL/2,0.06,CW/2),0.6,5,'y'],
+ ["1. konteyner",()=>uW(0,-0.4,CH+0.1,0),0.4,5,'b'],
+ ["2. konteyner",()=>uW(1,-0.4,CH+0.1,0),0.8,5,'b'],
+ ['Kaldırma noktası (4 köşe)',()=>uW(0,CL/2,0.06,CW/2),0.6,5,'y'],
  ['Kaymaz mat',()=>tv.set(X0-1.4,DY+0.03,1.1),5.4,8,''],
  ["40' flat rack",()=>tv.set(EI+0.1,RT,0),5.8,8.4,''],
  ['Spreader',()=>tv.copy(SP.position).add(V(SX,0,SZ)),9,14,''],
- ['Köşe dökümünden kaldırma',()=>uW(0,CL/2-0.09,0.08,CW/2),9.4,14,'y'],
- ['Köşe dökümünden kaldırma',()=>uW(1,-CL/2+0.09,0.08,CW/2),16.4,21,'y'],
+ ['Köşeden kaldırma',()=>uW(0,CL/2-0.09,0.08,CW/2),9.4,14,'y'],
+ ['Köşeden kaldırma',()=>uW(1,-CL/2+0.09,0.08,CW/2),16.4,21,'y'],
 ['Dikey köşe',()=>tv.set(XE,prots[0].position.y,CW/2),22.6,25,'b'],
  ['Uç üst kenar',()=>tv.set(XE,CY+CH,-TZ),23.4,25,'b'],
  ['Yan üst kenar',()=>tv.set(XE-DX,CY+CH,CW/2),24,25,'b'],
@@ -460,13 +393,13 @@ const CAL=[
  ['Ön yüzden çapraz',()=>tv.set(XE+0.03,2.3,0),27.2,29.4,''],
  ['Nokta 2 · tavan köşesi',()=>tv.set(XE-0.12,TOPY,-1.12),28.4,32,'b'],
  ['Nokta 3 · karşı yan halka',()=>tv.set(X0+CL/2-LB,RINGY,-RINGZ),30.6,32,''],
- ['≈ 60° iniş',()=>tv.set(X0+CL/2-(DX+LB)/2,2.1,-RINGZ),30.2,32,'g'],
+ ['Karşı yandan iniş',()=>tv.set(X0+CL/2-(DX+LB)/2,2.1,-RINGZ),30.2,32,'g'],
  ['Ön yüzde X · çift kat strap',()=>tv.set(XE+0.03,2.1,0),34.6,36.6,''],
- ['≈ 60° iniş',()=>tv.set(X0+CL/2-(DX+LB)/2,2.1,RINGZ),37.2,39,'g'],
- ['Forced lashing toka · BS 10.000 daN',()=>diagA[0].r.getWorldPosition(tv).add(V(0.16,-0.1,0)),39.4,43,''],
- ['Polyester strap · MSL 5000 daN',()=>tv.set(X0+CL/2-0.95,2.3,1.27),40,43,''],
- ["1. ünite · 4 bağlantı",()=>tv.set(UX[0],TOPY+0.1,0),44,49,'g'],
- ["2. ünite · 4 bağlantı",()=>tv.set(UX[1],TOPY+0.1,0),44,49,'g']
+ ['Karşı yandan iniş',()=>tv.set(X0+CL/2-(DX+LB)/2,2.1,RINGZ),37.2,39,'g'],
+ ['Forced lashing toka',()=>diagA[0].r.getWorldPosition(tv).add(V(0.16,-0.1,0)),39.4,43,''],
+ ['Polyester strap',()=>tv.set(X0+CL/2-0.95,2.3,1.27),40,43,''],
+ ["1. konteyner · 4 bağlantı",()=>tv.set(UX[0],TOPY+0.1,0),44,49,'g'],
+ ["2. konteyner · 4 bağlantı",()=>tv.set(UX[1],TOPY+0.1,0),44,49,'g']
 ];
 $('cals').innerHTML=CAL.map(c=>`<div class="cal ${c[4]}">${c[0]}</div>`).join('');
 const calEls=[...$('cals').children];
@@ -476,7 +409,7 @@ function placeCals(t){const w=stage.clientWidth,hh=stage.clientHeight,rw=off>0?w
     if(tv.z>1||x<0||x>rw||y<20||y>hh-10){el.style.display='none';return}
     el.style.display='block';const ew=el.offsetWidth;let lx=x-8;if(lx+ew>rw-6)lx=Math.max(6,rw-6-ew);el.style.transform=`translate(${Math.round(lx)}px,${Math.round(y-12)}px)`})}
 
-// geniş ekranda sahne, sağdaki malzeme listesinin (veya soldaki hesabın) dışında ortalanır
+// geniş ekranda sahne, sağdaki malzeme listesinin dışında ortalanır
 let off=0;
 function view(){const w=stage.clientWidth,h=stage.clientHeight;if(off)cam.setViewOffset(w,h,off,0,w,h);else cam.clearViewOffset();cam.updateProjectionMatrix()}
 const ro=new ResizeObserver(()=>{const w=stage.clientWidth,h=stage.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;view()});ro.observe(stage);
@@ -489,9 +422,7 @@ function loop(now){
   scrub.value=Math.round(t*10);timeEl.textContent=`${fmt(t)} / ${END} sn`;
   let si=0;STEPS.forEach((s,i)=>{if(t>=s.t)si=i});showStep(si);
   showProd(t);placeCals(t);
-  const no=innerWidth<=900?0:t>=54?0:t>=49?-190:135;if(no!==off){off=no;view()}
-  const cOn=t>=49&&t<54,mOn=t>=54;stage.classList.toggle('wide',cOn||mOn);$('calc').style.display=cOn?'block':'none';$('mslo').style.display=mOn?'block':'none';
-  const pl=$('plist');if(innerWidth>900){pl.style.display='';pl.style.opacity=(cOn||mOn)?'0':'1'}else{pl.style.opacity='1';pl.style.display=(innerWidth<=700&&(cOn||mOn))?'none':''}
+  const no=innerWidth<=900?0:135;if(no!==off){off=no;view()}
   R.render(S,cam);requestAnimationFrame(loop);
 }
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
