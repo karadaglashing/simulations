@@ -11,7 +11,7 @@
    IDEA: KARADAĞ Lashing Services yükleme talimat kartı; animasyon = sahnenin kendisi
    PICTURE: temiz stüdyo zemininde 40' flat rack + paletli drill rig + 2 sandık, adım adım 3D
    COLOUR and TYPE: marka mavisi, flat rack hardal sarısı, kayış turuncusu, grafit; Barlow Condensed + Barlow
-   LAYOUT: logo + başlık, büyük 3D sahne + oynatıcı, adım listesi + adım kartı, hesap ve MSL tabloları */
+   LAYOUT: logo + başlık, büyük 3D sahne + oynatıcı, adım listesi + adım kartı */
 :root{color-scheme:light dark;--bg:light-dark(#eef1f4,#121518);--ink:light-dark(#1b1d1f,#eceae4);--mut:light-dark(#5b5f63,#a3a7ab);--panel:light-dark(#ffffff,#1c2024);--line:light-dark(#d6dbe0,#2e3338);--brand:#009fe3;--mus:#c29a35;--strap:#ff5a1f;--ok:#1fae6a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -42,7 +42,6 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
     <div class="logo" role="img" aria-label="KARADAĞ Lashing Services"></div>
     <div>
       <h1>Drill rig: <span>flat rack</span> yükleme ve lashing</h1>
-      <p>Sondaj makinesi 13.000 kg, L × W × H 7800 × 2220 × 2720 mm, ve 2 aksesuar sandığı. Sahneyi sürükleyerek döndürebilir, adımlara tıklayarak atlayabilirsin.</p>
     </div>
   </div>
   <div class="legend"><span><i style="background:var(--mus)"></i>40' flat rack</span><span><i style="background:var(--strap)"></i>Polyester strap</span><span><i style="background:#111"></i>Strap cover</span><span><i style="background:#f2c200"></i>Lifting point (kaldırma + lashing)</span></div>
@@ -55,7 +54,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .badge{position:absolute;left:14px;top:14px;background:rgba(19,21,23,.84);color:#fff;padding:8px 14px;border-radius:10px;pointer-events:none}
 .badge b{font:700 13px/1 "Barlow Condensed",sans-serif;color:#7fd3ff;letter-spacing:.02em;display:block;margin-bottom:4px}
 .badge span{font:600 clamp(17px,2.2vw,22px)/1.1 "Barlow Condensed",sans-serif}
-.badge em{display:block;font-style:normal;font-size:14px;color:#ffd27a;margin-top:6px}
+
 .slogo{position:absolute;right:14px;bottom:14px;width:150px;height:62px;padding:6px 10px;box-shadow:0 2px 10px rgba(0,0,0,.15);pointer-events:none}
 .recam{position:absolute;left:14px;bottom:14px;background:rgba(19,21,23,.84);color:#fff;border:0;border-radius:10px;padding:0 14px;height:44px;font-size:14px;display:none}
 .msg{position:absolute;inset:0;display:grid;place-items:center;color:#2a2d30;font-weight:500;text-align:center;padding:20px}
@@ -69,21 +68,9 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .plist li::before{counter-increment:p;content:counter(p);flex:none;width:20px;height:20px;border-radius:50%;background:#3a3e42;display:grid;place-items:center;font:700 12px/1 "Barlow Condensed",sans-serif}
 .plist li.u{opacity:1}.plist li.c::before{background:var(--strap)}
 .plist li small{display:block;color:#b9bdc1;font-size:12px}
-.ovl{position:absolute;background:rgba(19,21,23,.92);color:#fff;border-radius:14px;padding:16px 18px;display:none;overflow:auto}
-.ovl h3{font-size:22px;margin-bottom:4px}.ovl p{margin:0 0 10px;font-size:13px;color:#c3c7cb}
-.ovl table{width:100%;border-collapse:collapse;font-size:14px}
-.ovl th{font:600 12px/1.2 Barlow,sans-serif;color:#9ea3a8;text-align:left;padding:4px 6px}
-.ovl td{padding:6px 6px;border-top:1px solid #383c40;vertical-align:top}
-.calc{left:14px;top:96px;width:min(380px,calc(100% - 28px));max-height:calc(clamp(400px,66vh,740px) - 180px)}
-.calc dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0 0 12px;font-size:13px}
-.calc dt{color:#9ea3a8}.calc dd{margin:0;font-weight:600}
-.calc td.n{text-align:right;font-variant-numeric:tabular-nums}
-.pass{display:inline-block;background:rgba(31,174,106,.18);color:#5fe0a0;border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600}
-.mslo{top:104px;left:50%;transform:translateX(-50%);width:min(700px,calc(100% - 28px));max-height:calc(clamp(400px,66vh,740px) - 118px)}.mslo td{padding:4px 6px}
-.mslo td:last-child{text-align:right;font-weight:600;color:#ffb184;white-space:nowrap}
 @media(max-width:900px){.plist{position:static;width:auto;margin-top:10px;background:var(--panel);color:var(--ink);border:1px solid var(--line)}.plist h3{color:var(--brand)}.plist ol{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}.plist li small{color:var(--mut)}.plist li::before{background:var(--line);color:var(--ink)}.plist li.c::before{color:#fff}.badge{max-width:calc(100% - 28px)}.slogo{width:110px;height:46px}}
 @media(min-width:901px){.badge{max-width:calc(100% - 300px)}}
-@media(max-width:700px){.ovl{position:static;transform:none;width:auto;max-height:none;margin-top:10px;border-radius:12px}.mslo td:nth-child(2){display:none}.cal{font-size:12px;padding:5px 8px 5px 18px}.badge{padding:7px 11px}.badge span{font-size:17px}.badge em{font-size:13px}.ovl h3{font-size:20px}.calc dl{grid-template-columns:1fr}.calc dd{margin-bottom:4px}}
+@media(max-width:700px){.cal{font-size:12px;padding:5px 8px 5px 18px}.badge{padding:7px 11px}.badge span{font-size:17px}}
 .bar{display:flex;align-items:center;gap:12px;padding:10px 4px 0;flex-wrap:wrap}
 .play{width:48px;height:48px;border-radius:50%;border:0;background:var(--strap);color:#fff;display:grid;place-items:center;flex:none}
 .play svg{width:20px;height:20px}
@@ -96,19 +83,17 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
   <div class="stage" id="stage">
     <canvas id="cv" aria-label="3D lashing animasyonu"></canvas>
     <div class="msg" id="msg">3D sahne yükleniyor…</div>
-    <div class="badge" id="badge"><b id="bNo">Adım 1 / 12</b><span id="bTitle"></span><em>Drill rig: 13 t · 7,8 × 2,22 × 2,72 m + 2 sandık</em></div>
+    <div class="badge" id="badge"><b id="bNo">Adım 1 / 10</b><span id="bTitle"></span></div>
     <div id="cals"></div>
     <div class="logo slogo" aria-hidden="true"></div>
     <button class="recam" id="recam">Otomatik kameraya dön</button>
   </div>
   <div class="bar">
     <button class="play" id="play" aria-label="Oynat"><svg id="pIco" viewBox="0 0 20 20" fill="currentColor"><path d="M5 3l12 7-12 7z"/></svg></button>
-    <input class="scrub" id="scrub" type="range" min="0" max="540" value="0" aria-label="Zaman çizelgesi">
-    <span class="time" id="time">0,0 / 54 sn</span>
+    <input class="scrub" id="scrub" type="range" min="0" max="420" value="0" aria-label="Zaman çizelgesi">
+    <span class="time" id="time">0,0 / 42 sn</span>
     <select class="spd" id="spd" aria-label="Hız"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
   </div>
-  <div class="ovl calc" id="calc"><h3>Lashing hesabı</h3><p>Kuvvet analizi sonuçları (kN), hesap aracından</p><dl id="cIn"></dl><table><thead><tr><th>Yön</th><th style="text-align:right">Kayma SF</th><th style="text-align:right">Devrilme SF</th><th>Durum</th></tr></thead><tbody id="cRes"></tbody></table></div>
-  <div class="ovl mslo" id="mslo"><h3>Kullanılan malzemeler ve MSL değerleri</h3><p>Drill rig 13 t + 2 sandık · 12 strap, 12 buckle, 16 lashing point</p><table><tbody id="mslRows"></tbody></table><p style="margin:10px 0 0">En düşük değer flat rack lashing point: 5000 kg ≈ 4905 daN. CSS Ek 13 kaba kuralı, makine için: her yanda 4 × 4905 ≈ 19.620 daN ≥ 13 t (≈ 12.750 daN).</p></div>
   <aside class="plist" id="plist"><h3>Kullanılan malzemeler (sırasıyla)</h3><ol id="pl"></ol></aside>
   </div>
 </section>
@@ -129,10 +114,6 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .card ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
 .card li{padding-left:22px;position:relative}
 .card li::before{content:"";position:absolute;left:0;top:.5em;width:10px;height:10px;border-radius:2px;background:var(--strap)}
-.spec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
-.spec div{font-size:13px;color:var(--mut)}
-.spec b{display:block;font:700 24px/1.1 "Barlow Condensed",sans-serif;color:var(--ink)}
-.note{font-size:13px;color:var(--mut);margin-top:16px}
 @media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.card{order:-1}}
 </style>
 <section class="band">
@@ -142,44 +123,8 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
       <h2 id="cTitle"></h2>
       <p id="cDesc"></p>
       <ul id="cPts"></ul>
-      <div class="spec">
-        <div><b>13 t</b>drill rig, 7,8 × 2,22 × 2,72 m</div>
-        <div><b>1,52</b>en düşük kayma SF (sağ / sol)</div>
-        <div><b>4905 daN</b>flat rack lashing point (5000 kg), en düşük MSL</div>
-      </div>
-      <p class="note">Makine ölçüsü, ağırlığı, malzeme değerleri ve hesap sonuçları verilen bilgilerdir. Sandık ölçüleri (1,2 × 1,0 × 1,0 m) ve bağlama noktası konumları varsayımdır; makinenin görünümü fotoğraftan sadeleştirilmiştir.</p>
     </article>
   </div>
-</section>
-
-<style>
-.mt{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line)}
-.mt th,.mt td{padding:11px 12px;text-align:left;border-top:1px solid var(--line);vertical-align:top}
-.mt th{font:700 15px/1.2 "Barlow Condensed",sans-serif;border-top:0;background:light-dark(#f4f6f8,#24282c)}
-.mt td.v{font-weight:600;white-space:nowrap;color:light-dark(#b43d0c,#ffb184)}
-.mt td.n{color:var(--mut);font-size:14px}
-.sec h2{font-size:clamp(26px,3vw,34px);margin-bottom:6px}.sec>p{margin:0 0 16px;color:var(--mut);max-width:75ch}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(16px,3vw,36px);align-items:start}
-.kv{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
-.kv dt{color:var(--mut)}.kv dd{margin:0;font-weight:600}
-.mt td.r{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}.mt .ok{color:var(--ok);font-weight:600}
-@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.mt{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-7.8em;color:var(--mut);font-weight:500}.mt td.v{white-space:normal}.mt.stack td{text-align:start}.kv{grid-template-columns:1fr;gap:2px}.kv dd{margin-bottom:8px}.res th,.res td{padding:9px 7px}.spec{grid-template-columns:repeat(2,minmax(0,1fr))}.spec b{font-size:21px}.hd .logo{width:160px;height:70px}}
-</style>
-<section class="band sec" style="padding-top:0">
-  <h2>Lashing hesabı</h2>
-  <p>Hesap aracındaki girdiler ve kuvvet analizi sonuçları. Dört yönde de kayma ve devrilme kontrolü geçti; en düşük güvenlik faktörü sağ ve sol yönde kaymada, 1,52.</p>
-  <div class="two">
-    <dl class="kv" id="kIn"></dl>
-    <table class="mt res"><thead><tr><th>Yön</th><th>Net kayma SF</th><th>Durum</th><th>Net devrilme SF</th><th>Durum</th></tr></thead><tbody id="kRes"></tbody></table>
-  </div>
-</section>
-
-<section class="band sec" style="padding-top:0">
-  <h2>Malzemeler ve MSL değerleri</h2>
-  <p>Kullanım sırasına göre. MSL (Maximum Securing Load): CSS Kodu Ek 13'e göre lashing point, kilit ve buckle gibi çelik parçalarda kopma yükünün %50'si alınır. Kaldırma ekipmanı MSL ile değil, WLL ile seçilir.</p>
-  <table class="mt stack"><thead><tr><th>#</th><th>Malzeme</th><th>Adet</th><th>MSL / değer</th><th>Not</th></tr></thead><tbody id="mtb"></tbody></table>
-  <p class="note">Bir bağlantının değeri, zincirdeki en düşük MSL ile sınırlıdır: strap 5000 daN, buckle 5000 daN, flat rack lashing point 5000 kg ≈ 4905 daN.</p>
 </section>
 
 <script>
@@ -190,30 +135,25 @@ window.addEventListener('error',e=>{const s=document.getElementById('stage');if(
 <script>
 {
 const STEPS=[
- {t:0,title:"Drill rig: kaldırma ve bağlama noktaları",desc:"Paletli sondaj makinesi sevkiyata hazır. Şasinin iki yanında, ön ve arka uçta 4 lifting point (sarı) var; vinç sapanları ve lashing strap'leri aynı noktalara bağlanır.",pts:["13.000 kg, L × W × H 7800 × 2220 × 2720 mm","4 lifting point: şasi yanlarında, her yanda 2","Mast / boom ve hareketli parçalar taşıma konumunda sabitlenir"]},
- {t:4,title:"Anti-slip mat yerleştirme",desc:"Flat rack'in ahşap taban tahtaları süpürülür; paletlerin ve sandıkların oturacağı hatta kauçuk anti-slip mat parçaları dizilir.",pts:["Taban temiz ve kuru olmalı","Mat, palet basma yüzeyini boydan karşılamalı","Sürtünme katsayısı μ 0,6 (üretici test belgesi)"]},
- {t:6,title:"Makinenin yüklenmesi",desc:"Makine, kaldırma çerçevesi (spreader) ile 4 lifting point'ten kaldırılır ve rack'in ortasına, matların üzerine indirilir. Çerçeve, sapanların tenteye ve gövdeye baskı yapmasını önler.",pts:["Sapanlar 4 lifting point'e takılır","Ağırlık merkezi rack ortasına gelir","Vinç, spreader ve sapan WLL değeri 13 t'u karşılamalı"]},
- {t:14,title:"Aksesuar sandıklarının yüklenmesi",desc:"2 aksesuar sandığı, makinenin önünde ve arkasında kalan boşluğa, rack'in iki ucuna birer adet yerleştirilir. Yük dengesi korunur.",pts:["Sandıklar matlar üzerine konur","Sandık ile end wall arasında boşluk bırakılmaz","Sandık ölçü ve ağırlıkları teyit edilmeli"]},
- {t:18,title:"Strap cover takılması",desc:"Strap'lerin lifting point'e ve sandık köşelerine temas ettiği kısa bölüme siyah 50 mm strap cover geçirilir.",pts:["Makinede 8, sandık köşelerinde 8 cover","Cover yalnız temas bölgesini kaplar","Flat rack lashing point'leri kontrol edilir (etiket: maks. 5000 kg)"]},
+ {t:0,title:"Drill rig: kaldırma ve bağlama noktaları",desc:"Paletli sondaj makinesi sevkiyata hazır. Vinç sapanları ve lashing strap'leri şasideki 4 lifting point'e bağlanır.",pts:["4 lifting point, her yanda 2","Mast ve boom taşıma konumunda","Hareketli parçalar sabitlenir"]},
+ {t:4,title:"Anti-slip mat yerleştirme",desc:"Flat rack'in ahşap tabanı temizlenir; paletlerin ve sandıkların oturacağı hatta anti-slip mat dizilir.",pts:["Taban temiz ve kuru","Mat, paletlerin altına boydan gelir","Yük ile taban arasındaki tutunmayı artırır"]},
+ {t:6,title:"Makinenin yüklenmesi",desc:"Makine, spreader ile 4 lifting point'ten kaldırılır ve rack'in ortasına, matların üzerine indirilir.",pts:["Dört noktadan dengeli kaldırma","Sapanlar gövdeye baskı yapmaz","Yük rack ortasına yerleşir"]},
+ {t:14,title:"Aksesuar sandıklarının yüklenmesi",desc:"2 aksesuar sandığı, rack'in iki ucuna birer adet yerleştirilir.",pts:["Sandıklar matlar üzerine konur","Sandık ile uç duvar arasında boşluk kalmaz","Yük dengesi korunur"]},
+ {t:18,title:"Strap cover takılması",desc:"Strap'lerin lifting point'e ve sandık köşelerine temas ettiği bölüme strap cover geçirilir.",pts:["Makinede 8, sandıklarda 8 cover","Strap aşınmaya karşı korunur","Boya zarar görmez"]},
  {t:20,title:"Makine: direkt lashing",desc:"Her lifting point'ten rack'in uç tarafındaki lashing point'e, dışa ve aşağı doğru birer polyester strap çekilir.",pts:["4 strap, her yanda 2","Ön ve arka strap'ler simetrik","Buckle'lar altta, erişilebilir konumda"]},
  {t:24,title:"Makine: karşı yönlü lashing",desc:"Aynı lifting point'lerden makinenin ortasına doğru, karşı yönde birer strap daha çekilir. Böylece her nokta iki yönde tutulur.",pts:["4 strap, her yanda 2","Toplam makine bağlantısı: 8","Her strap ayrı lashing point'e bağlanır"]},
- {t:28,title:"Sandıkların bağlanması",desc:"Her sandık, üstünden geçen 2 strap ile iki yandaki lashing point'lere bağlanır. Köşelerde strap cover kullanılır.",pts:["Sandık başına 2 strap, toplam 4","Strap'ler sandık üst kenarında cover üzerinden geçer","Sandık kapağı ve yapısı strap basıncına uygun olmalı"]},
- {t:32,title:"Gerdirme ve buckle ile kilitleme",desc:"Cırcır kullanılmaz: strap, forced lashing buckle içinden geçirilip gerdirilir ve buckle strapı kilitler. Strap'ler karşılıklı ve sırayla gerdirilir.",pts:["Önce makine, sonra sandık strap'leri","Strap ucu buckle içinden doğru yönde geçirilip katlanır","Varış öncesi gerginlik yeniden kontrol edilir"]},
- {t:36,title:"Sevke hazır",desc:"Makine 8, sandıklar 4 strap ile bağlanmıştır. Toplam 12 strap ve 12 buckle ile yük sevke hazır.",pts:["Bağlama düzeninin fotoğrafı ve kontrol listesi kaydedilir","Strap uçları rüzgârda çırpmayacak şekilde sabitlenir","Terminal teslimi"]},
- {t:42,title:"Lashing hesabı",desc:"Deniz C (dalga > 12 m) koşulları, 40' flat rack ve anti-slip mat (μ 0,6) ile kuvvet analizi. Dört yönde de kayma ve devrilme kontrolü geçti.",pts:["Kayma SF: ileri / geri 2,15, sağ / sol 1,52","Devrilme SF: dört yönde ∞ (devrilme riski yok)","En kritik yön: enine (sağ / sol) kayma"]},
- {t:48,title:"Malzemeler ve MSL değerleri",desc:"Yükleme ve lashing sırasında kullanılan malzemeler, kullanım sırasına göre MSL değerleriyle birlikte.",pts:["Polyester strap MSL 5000 daN; buckle BS 10.000 daN × %50 = 5000 daN","Anti-slip mat: MSL yok, sürtünme katsayısı μ 0,6","Sistemin en düşük değeri: flat rack lashing point, 5000 kg ≈ 4905 daN"]}
+ {t:28,title:"Sandıkların bağlanması",desc:"Her sandık, üstünden geçen 2 strap ile iki yandaki lashing point'lere bağlanır. Köşelerde strap cover kullanılır.",pts:["Sandık başına 2 strap, toplam 4","Köşelerde strap cover","Sandıklar iki yandan tutulur"]},
+ {t:32,title:"Gerdirme ve buckle ile kilitleme",desc:"Strap'ler forced lashing buckle içinden geçirilip gerdirilir ve kilitlenir.",pts:["Strap'ler karşılıklı ve sırayla gerdirilir","Önce makine, sonra sandık strap'leri","Gerginlik son kez kontrol edilir"]},
+ {t:36,title:"Sevke hazır",desc:"Makine 8, sandıklar 4 strap ile bağlanmıştır. Toplam 12 strap ve 12 buckle ile yük sevke hazır.",pts:["Toplam 12 strap, 12 buckle","Strap uçları sabitlenir","Bağlama düzeni fotoğraflanır"]}
 ];
 const PROD=[
- {t:4,n:"Anti-slip mat, kauçuk",q:"14 parça",v:"μ 0,6",note:"MSL yok; 10 parça palet altına, 4 parça sandık altına"},
- {t:6,n:"Mobil vinç, spreader, 4 kollu sapan",q:"1 takım",v:"WLL ≥ 13 t",note:"Kaldırma ekipmanı; MSL değil WLL ile seçilir"},
- {t:18,n:"Strap cover 50 mm",q:"16",v:"—",note:"8 makinede, 8 sandık köşelerinde"},
- {t:20,n:"Flat rack lashing point",q:"16",v:"5000 kg ≈ 4905 daN",note:"Rack etiketi; her noktaya tek strap ucu. Sistemdeki en düşük değer"},
- {t:20,n:"Polyester strap",q:"12",v:"MSL 5000 daN",note:"Ürün bilgisi"},
- {t:32,n:"Forced lashing buckle",q:"12",v:"MSL 5000 daN",note:"BS 10.000 daN × %50 (CSS Kodu Ek 13)"}
+ {t:4,n:"Anti-slip mat, kauçuk",q:"14 parça"},
+ {t:6,n:"Mobil vinç, spreader, 4 kollu sapan",q:"1 takım"},
+ {t:18,n:"Strap cover",q:"16 adet"},
+ {t:20,n:"Polyester strap",q:"12 adet"},
+ {t:32,n:"Forced lashing buckle",q:"12 adet"}
 ];
-const CIN=[["Ağırlık","13 t"],["Taşıma modu","Deniz C (dalga > 12 m)"],["Taşıma ünitesi","40' flat rack"],["Sürtünme yüzeyi","Anti-slip mat, statik μ 0,6"],["Yük ölçüsü (L × W × H)","7,8 × 2,22 × 2,72 m"],["Ağırlık merkezi (L / W / H)","3,9 / 1,11 / 1,36 m"]];
-const CRES=[["İleri","2,15","∞"],["Geri","2,15","∞"],["Sağ","1,52","∞"],["Sol","1,52","∞"]];
-const END=54;
+const END=42;
 const $=id=>document.getElementById(id);
 const stepsEl=$('steps');
 stepsEl.innerHTML=STEPS.map((s,i)=>`<li><button data-i="${i}"><span class="n">${i+1}</span><span class="tt">${s.title}</span><span class="ts">${s.t} sn</span></button></li>`).join('');
@@ -227,15 +167,8 @@ function showStep(i){
   btns.forEach((b,k)=>{b.classList.toggle('on',k===i);b.classList.toggle('done',k<i)});
 }
 showStep(0);
-$('pl').innerHTML=PROD.map(p=>`<li><span>${p.n}<small>${p.q} · ${p.v}</small></span></li>`).join('');
+$('pl').innerHTML=PROD.map(p=>`<li><span>${p.n}<small>${p.q}</small></span></li>`).join('');
 const pls=[...$('pl').children];
-$('mslRows').innerHTML=PROD.map((p,i)=>`<tr><td>${i+1}. ${p.n}</td><td>${p.q}</td><td>${p.v}</td></tr>`).join('');
-$('mtb').innerHTML=PROD.map((p,i)=>`<tr><td>${i+1}</td><td>${p.n}</td><td>${p.q}</td><td class="v">${p.v}</td><td class="n">${p.note}</td></tr>`).join('');
-const dl=CIN.map(c=>`<dt>${c[0]}</dt><dd>${c[1]}</dd>`).join('');
-$('cIn').innerHTML=dl;$('kIn').innerHTML=dl;
-$('cRes').innerHTML=CRES.map(r=>`<tr><td>${r[0]}</td><td class="n">${r[1]}</td><td class="n">${r[2]}</td><td><span class="pass">Geçti</span></td></tr>`).join('');
-$('kRes').innerHTML=CRES.map(r=>`<tr><td>${r[0]}</td><td class="r">${r[1]}</td><td class="ok">Geçti</td><td class="r">${r[2]}</td><td class="ok">Geçti</td></tr>`).join('');
-for(const c of document.querySelectorAll('.stack td')){const i=[...c.parentNode.children].indexOf(c);c.dataset.l=c.closest('table').rows[0].cells[i].textContent}
 let lastP=-2;
 function showProd(t){let c=-1;PROD.forEach((p,i)=>{if(t>=p.t)c=i});if(c===lastP)return;lastP=c;pls.forEach((l,i)=>{l.classList.toggle('u',i<=c);l.classList.toggle('c',i===c)})}
 
@@ -286,7 +219,7 @@ const BL=RL-0.36;
   box(BL,0.03,0.17,mMus,0,0.13,s*1.10,RK);
   for(let x=-BL/2+0.4;x<BL/2;x+=0.78)box(0.014,0.43,0.075,mMusD,x,0.37,s*1.175,RK);
   box(BL,0.02,0.02,mMusD,0,RH-0.04,s*1.205,RK);
-  const c=document.createElement('canvas');c.width=256;c.height=96;const g=c.getContext('2d');g.fillStyle='#f4f4f0';g.fillRect(0,0,256,96);g.fillStyle='#111';g.font='bold 22px sans-serif';g.fillText('IMPORTANT',12,30);g.font='15px sans-serif';g.fillText('LASHING RING MAXIMUM',12,54);g.fillText('PULL STRENGTH  5000 kg',12,78);
+  const c=document.createElement('canvas');c.width=256;c.height=96;const g=c.getContext('2d');g.fillStyle='#f4f4f0';g.fillRect(0,0,256,96);g.fillStyle='#111';g.font='bold 44px sans-serif';g.fillText("40' FR",58,64);
   const pl=new T.Mesh(new T.PlaneGeometry(0.56,0.21),new T.MeshBasicMaterial({map:new T.CanvasTexture(c)}));pl.position.set(-3.2,0.38,s*1.1415);if(s<0)pl.rotation.y=Math.PI;RK.add(pl);
 });
 for(let x=-BL/2+0.3;x<BL/2;x+=0.6)box(0.08,0.1,2.12,mDark,x,RH-0.09,0,RK);
@@ -402,13 +335,13 @@ const TOPY=CY+BXH+0.012,EZ=BXW/2+0.012;
 }));
 const ALL=direct.concat(counter,boxS);
 
-const AY=CY+1.4,arrows=[];
-[[[-CL/2-0.3,AY,0],[-1,0,0]],[[CL/2+0.3,AY,0],[1,0,0]],[[0,AY,CW/2+0.35],[0,0,1]],[[0,AY,-CW/2-0.35],[0,0,-1]]].forEach(([o,d])=>{const a=new T.ArrowHelper(new T.Vector3(...d),new T.Vector3(...o),1.3,0x1fae6a,0.4,0.25);a.visible=false;S.add(a);arrows.push(a)});
 S.traverse(o=>{if(o.isMesh&&o!==gr){o.castShadow=true;o.receiveShadow=true}});
 
 // zaman çizelgesi
 const cl=x=>Math.min(1,Math.max(0,x)),ease=x=>x*x*(3-2*x),seg=(t,a,b)=>ease(cl((t-a)/(b-a)));
-const KF=[[0,[9,4.5,16],[0,1.3,8]],[3.6,[6,4,14],[0,1.2,7]],[4.6,[-5,5.5,6],[0,0.6,0]],[6,[-5,5.5,6],[0,0.6,0]],[7.5,[-12,7,15],[0,2,6]],[13,[-13,7,6],[0,1.8,1]],[14.2,[-9,6.5,9],[2,1.2,3]],[18,[-8,6.5,9],[0,1.2,2]],[20,[-2,3,10],[0,1.1,0]],[24,[3,3,10],[0,1.1,0]],[28,[7,3.4,7.5],[4.5,1,0]],[32,[0.5,3.6,11.5],[0,1.1,0]],[33.4,[4.9,1.7,4.6],[3.6,0.9,1.25]],[35.4,[4.9,1.7,4.6],[3.6,0.9,1.25]],[38,[11,6,9],[0,1.2,0]],[41,[12,6,-8],[0,1.2,0]],[42.6,[9,9,11],[0,1,0]],[47.6,[-9,9,11],[0,1,0]],[50,[-13,6,-6],[0,1.2,0]],[54,[-8,7,-12],[0,1.2,0]]];
+const KF=[[0,[9,4.5,16],[0,1.3,8]],[3.6,[6,4,14],[0,1.2,7]],[4.6,[-5,5.5,6],[0,0.6,0]],[6,[-5,5.5,6],[0,0.6,0]],[7.5,[-12,7,15],[0,2,6]],[13,[-13,7,6],[0,1.8,1]],
+ [14.2,[-9,6.5,9],[2,1.2,3]],[18,[-8,6.5,9],[0,1.2,2]],[20,[-2,3,10],[0,1.1,0]],[24,[3,3,10],[0,1.1,0]],[28,[7,3.4,7.5],[4.5,1,0]],[32,[0.5,3.6,11.5],[0,1.1,0]],
+ [33.4,[4.9,1.7,4.6],[3.6,0.9,1.25]],[35.4,[4.9,1.7,4.6],[3.6,0.9,1.25]],[38,[11,6,9],[0,1.2,0]],[41,[12,6,-8],[0,1.2,0]]];
 const cp=new T.Vector3(),ctg=new T.Vector3();
 function camAt(t){let i=0;while(i<KF.length-2&&t>KF[i+1][0])i++;const a=KF[i],b=KF[i+1],k=ease(cl((t-a[0])/(b[0]-a[0])));
   cp.fromArray(a[1]).lerp(new T.Vector3().fromArray(b[1]),k);ctg.fromArray(a[2]).lerp(new T.Vector3().fromArray(b[2]),k);
@@ -441,7 +374,6 @@ function apply(t){
   direct.forEach((s,i)=>grow(s,20+i*0.9,20.8+i*0.9));
   counter.forEach((s,i)=>grow(s,24+i*0.9,24.8+i*0.9));
   boxS.forEach((s,i)=>grow(s,28+i*0.9,29+i*0.9));
-  const ak=seg(t,42,43),aOn=t>=42&&t<48;arrows.forEach(a=>{a.visible=aOn;a.scale.setScalar(Math.max(0.001,ak))});
   ALL.forEach((s,i)=>{const a=32+i*0.25,k=cl((t-a)/0.9);s.mat.color.copy(SL).lerp(TN,k);s.r.scale.setScalar(1+((k>0&&k<1)?0.35*Math.sin(k*Math.PI):0))});
 }
 
@@ -463,22 +395,18 @@ document.addEventListener('keydown',e=>{if(e.target.closest('input,select,button
 const tv=new T.Vector3();
 const CAL=[
  ['Lifting point (4×): kaldırma + lashing',()=>tv.copy(liftPts[1]).add(RG.position).add(V(0.1,0.1,0.05)),0.3,4,'y'],
- ['Drill rig · 13 t',()=>tv.set(-1.5,CH+0.2,0).add(RG.position),0.6,4,'b'],
+ ['Drill rig',()=>tv.set(-1.5,CH+0.2,0).add(RG.position),0.6,4,'b'],
  ['Aksesuar sandığı (2×)',()=>tv.set(BXX,BXH+0.15,0).add(crates[1].g.position).sub(V(BXX,0,0)),1,4,'b'],
  ['Anti-slip mat',()=>tv.set(0.1,DY+0.05,TRZ+0.3),4.3,7,''],
  ['Ahşap taban tahtaları',()=>tv.set(-4.8,RH+0.02,0.3),4.6,7,''],
  ['Spreader (kaldırma çerçevesi)',()=>tv.copy(SP.position).add(V(LX[1],0.15,1.28)),7.2,13,''],
  ['Lifting point',()=>tv.copy(liftPts[1]).add(RG.position).add(V(0.1,0.1,0.05)),7.2,13,'y'],
- ['Strap cover 50 mm',()=>tv.set(LX[1]+0.15,CY+LUGY-0.1,LUGZ+0.05),18.4,21,''],
- ['Polyester strap · MSL 5000 daN',()=>tv.set(3.75,(CY+LUGY+RINGY)/2,1.3),20.8,24,''],
- ['Flat rack lashing point · 5000 kg',()=>tv.set(4.1,RINGY-0.12,1.3),21.2,24.5,''],
+ ['Strap cover',()=>tv.set(LX[1]+0.15,CY+LUGY-0.1,LUGZ+0.05),18.4,21,''],
+ ['Polyester strap',()=>tv.set(3.75,(CY+LUGY+RINGY)/2,1.3),20.8,24,''],
+ ['Flat rack lashing point',()=>tv.set(4.1,RINGY-0.12,1.3),21.2,24.5,''],
  ['Polyester strap',()=>tv.set(2.75,(CY+LUGY+RINGY)/2,1.3),24.8,28,''],
  ['Polyester strap',()=>tv.set(BXX+0.3,TOPY+0.12,0.3),29,32,''],
- ['Forced lashing buckle · BS 10.000 daN',()=>direct[1].r.getWorldPosition(tv),32.2,36,''],
- ['İleri · kayma SF 2,15',()=>tv.set(-CL/2-1.8,AY,0),42.8,48,'g'],
- ['Geri · kayma SF 2,15',()=>tv.set(CL/2+1.8,AY,0),42.8,48,'g'],
- ['Sağ · kayma SF 1,52',()=>tv.set(0,AY,CW/2+1.85),42.8,48,'g'],
- ['Sol · kayma SF 1,52',()=>tv.set(0,AY,-CW/2-1.85),42.8,48,'g']
+ ['Forced lashing buckle',()=>direct[1].r.getWorldPosition(tv),32.2,36,'']
 ];
 $('cals').innerHTML=CAL.map(c=>`<div class="cal ${c[4]}">${c[0]}</div>`).join('');
 const calEls=[...$('cals').children];
@@ -498,8 +426,6 @@ function loop(now){
   scrub.value=Math.round(t*10);timeEl.textContent=`${fmt(t)} / ${END} sn`;
   let si=0;STEPS.forEach((s,i)=>{if(t>=s.t)si=i});showStep(si);
   showProd(t);placeCals(t);
-  const cOn=t>=42&&t<48,mOn=t>=48;$('calc').style.display=cOn?'block':'none';$('mslo').style.display=mOn?'block':'none';
-  const pl=$('plist');if(innerWidth>900){pl.style.display='';pl.style.opacity=(cOn||mOn)?'0':'1'}else{pl.style.opacity='1';pl.style.display=(innerWidth<=700&&(cOn||mOn))?'none':''}
   R.render(S,cam);requestAnimationFrame(loop);
 }
 const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;

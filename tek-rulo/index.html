@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tek Rulo 20 t · 20DC Lashing Simülasyonu</title>
-<meta name="claude:search" content="Adım adım oynayan 3D animasyon: 20 tonluk tek rulo sacın 20 feet dry konteynere az kereste ile yüklenip bağlanması: 4,5 m kereste yatak, takoz beşiği, durdurma kirişleri, taban seviyesinde yan blokaj ve polyester strap. Ağırlık dağıtımı, lashing ön hesabı ve malzeme MSL tablosu içerir. Yükleme talimat kartı tarzında, döndürülebilir sahne.">
+<title>Tek Rulo · 20DC Lashing Simülasyonu</title>
+<meta name="claude:search" content="Adım adım oynayan 3D animasyon: tek rulo sacın 20 feet dry konteynere yüklenip bağlanması: kereste yatak, takoz beşiği, durdurma kirişleri, taban seviyesinde yan blokaj ve polyester strap. Yükleme talimat kartı tarzında, döndürülebilir sahne.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
 <style>
@@ -12,7 +12,7 @@
    IDEA: KARADAĞ Lashing Services yükleme talimat kartı; animasyon = sahnenin kendisi
    PICTURE: tavanı kesik 20'DC konteyner içinde 2 rulo sac, kereste shoring ve göz içinden lashing, adım adım 3D
    COLOUR and TYPE: marka mavisi, flat rack hardal sarısı, kayış turuncusu, grafit; Barlow Condensed + Barlow
-   LAYOUT: logo + başlık, büyük 3D sahne + oynatıcı, adım listesi + adım kartı, hesap ve MSL tabloları */
+   LAYOUT: logo + başlık, büyük 3D sahne + oynatıcı, adım listesi + adım kartı */
 :root{color-scheme:light dark;--bg:light-dark(#eef1f4,#121518);--ink:light-dark(#1b1d1f,#eceae4);--mut:light-dark(#5b5f63,#a3a7ab);--panel:light-dark(#ffffff,#1c2024);--line:light-dark(#d6dbe0,#2e3338);--brand:#009fe3;--mus:#c29a35;--strap:#ff5a1f;--ok:#1fae6a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -42,11 +42,10 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
   <div class="l">
     <div class="logo" role="img" aria-label="KARADAĞ Lashing Services"></div>
     <div>
-      <h1>Tek rulo sac 20 t: <span>20'DC konteyner</span> yatak, shoring ve lashing</h1>
-      <p>Ø1500 mm, 20 tonluk tek rulo konteyner ortasına yüklenir. Ağırlık 4 adet 20 × 20 × 450 cm boyuna taban kirişiyle 4,5 m boya yayılır. Rulo 20 × 20 takoz beşiğine oturur, durdurma kirişleriyle yatağa kilitlenir; taban seviyesinde yan blokaj ve göz içinden 4 polyester strap. Toplam 21 parça kereste, ≈ 1,3 m³. Sahneyi sürükleyerek döndürebilir, adımlara tıklayarak atlayabilirsin.</p>
+      <h1>Tek rulo sac: <span>20'DC konteyner</span> yatak, shoring ve lashing</h1>
     </div>
   </div>
-  <div class="legend"><span><i style="background:#b9803f"></i>Kiriş / takoz 20 × 20</span><span><i style="background:#c99a5c"></i>Enine taşıyıcı 15 × 15</span><span><i style="background:#d8b27a"></i>Durdurma / blokaj 15 × 15</span><span><i style="background:var(--strap)"></i>Polyester strap</span><span><i style="background:#2f8a4e"></i>Rulo sac</span></div>
+  <div class="legend"><span><i style="background:#b9803f"></i>Kiriş / takoz</span><span><i style="background:#c99a5c"></i>Enine taşıyıcı</span><span><i style="background:#d8b27a"></i>Durdurma / blokaj</span><span><i style="background:var(--strap)"></i>Polyester strap</span><span><i style="background:#2f8a4e"></i>Rulo sac</span></div>
 </header>
 <style>
 .stwrap{position:relative}
@@ -55,7 +54,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .badge{position:absolute;left:14px;top:14px;background:rgba(19,21,23,.84);color:#fff;padding:8px 14px;border-radius:10px;pointer-events:none}
 .badge b{font:700 13px/1 "Barlow Condensed",sans-serif;color:#7fd3ff;letter-spacing:.02em;display:block;margin-bottom:4px}
 .badge span{font:600 clamp(17px,2.2vw,22px)/1.1 "Barlow Condensed",sans-serif}
-.badge em{display:block;font-style:normal;font-size:14px;color:#ffd27a;margin-top:6px}
+
 .slogo{position:absolute;right:14px;bottom:14px;width:150px;height:62px;padding:6px 10px;box-shadow:0 2px 10px rgba(0,0,0,.15);pointer-events:none}
 .recam{position:absolute;left:14px;bottom:14px;background:rgba(19,21,23,.84);color:#fff;border:0;border-radius:10px;padding:0 14px;height:44px;font-size:14px;display:none}
 .msg{position:absolute;inset:0;display:grid;place-items:center;color:#2a2d30;font-weight:500;text-align:center;padding:20px}
@@ -69,49 +68,32 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .plist li::before{counter-increment:p;content:counter(p);flex:none;width:20px;height:20px;border-radius:50%;background:#3a3e42;display:grid;place-items:center;font:700 12px/1 "Barlow Condensed",sans-serif}
 .plist li.u{opacity:1}.plist li.c::before{background:var(--strap)}
 .plist li small{display:block;color:#b9bdc1;font-size:12px}
-.ovl{position:absolute;background:rgba(19,21,23,.92);color:#fff;border-radius:14px;padding:16px 18px;display:none;overflow:auto}
-.ovl h3{font-size:22px;margin-bottom:4px}.ovl p{margin:0 0 10px;font-size:13px;color:#c3c7cb}
-.ovl table{width:100%;border-collapse:collapse;font-size:14px}
-.ovl th{font:600 12px/1.2 Barlow,sans-serif;color:#9ea3a8;text-align:left;padding:4px 6px}
-.ovl td{padding:6px 6px;border-top:1px solid #383c40;vertical-align:top}
-.calc{left:14px;top:96px;width:min(380px,calc(100% - 28px));max-height:calc(clamp(400px,66vh,740px) - 180px)}
-.calc dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0 0 12px;font-size:13px}
-.calc dt{color:#9ea3a8}.calc dd{margin:0;font-weight:600}
-.calc td.n{text-align:right;color:#9ea3a8}.wait{display:inline-block;background:rgba(255,210,122,.16);color:#ffd27a;border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600}
-.pass{display:inline-block;background:rgba(31,174,106,.18);color:#5fe0a0;border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600}
-.mslo{top:104px;left:50%;transform:translateX(-50%);width:min(700px,calc(100% - 28px));max-height:calc(clamp(400px,66vh,740px) - 118px)}.mslo td{padding:4px 6px}
-.mslo td:last-child{text-align:right;font-weight:600;color:#ffb184;white-space:nowrap}
 @media(max-width:900px){.plist{position:static;width:auto;margin-top:10px;background:var(--panel);color:var(--ink);border:1px solid var(--line)}.plist h3{color:var(--brand)}.plist ol{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}.plist li small{color:var(--mut)}.plist li::before{background:var(--line);color:var(--ink)}.plist li.c::before{color:#fff}.badge{max-width:calc(100% - 28px)}.slogo{width:110px;height:46px}}
 @media(min-width:901px){.badge{max-width:calc(100% - 300px)}}
-@media(max-width:700px){.ovl{position:static;transform:none;width:auto;max-height:none;margin-top:10px;border-radius:12px}.mslo td:nth-child(2){display:none}.cal{font-size:12px;padding:5px 8px 5px 18px}.badge{padding:7px 11px}.badge span{font-size:17px}.badge em{font-size:13px}.ovl h3{font-size:20px}.calc dl{grid-template-columns:1fr}.calc dd{margin-bottom:4px}}
+@media(max-width:700px){.cal{font-size:12px;padding:5px 8px 5px 18px}.badge{padding:7px 11px}.badge span{font-size:17px}}
 .bar{display:flex;align-items:center;gap:12px;padding:10px 4px 0;flex-wrap:wrap}
 .play{width:48px;height:48px;border-radius:50%;border:0;background:var(--strap);color:#fff;display:grid;place-items:center;flex:none}
 .play svg{width:20px;height:20px}
 .scrub{flex:1 1 240px;accent-color:var(--strap);height:44px}
 .time{font:600 15px/1 "Barlow Condensed",sans-serif;color:var(--mut);white-space:nowrap;width:86px;text-align:right}
 .spd{height:44px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:inherit;font-size:15px;padding:0 10px}
-.dl{height:44px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:600 15px/1 Barlow,sans-serif;padding:0 14px}.dl[hidden]{display:none}.dlm{font-size:13px;color:var(--mut)}
 </style>
 <section class="band" style="padding-top:0;padding-bottom:0">
   <div class="stwrap">
   <div class="stage" id="stage">
     <canvas id="cv" aria-label="3D lashing animasyonu"></canvas>
     <div class="msg" id="msg">3D sahne yükleniyor…</div>
-    <div class="badge" id="badge"><b id="bNo">Adım 1 / 13</b><span id="bTitle"></span><em>20'DC · 1 rulo · 20.000 kg · Ø1500 mm</em></div>
+    <div class="badge" id="badge"><b id="bNo">Adım 1 / 11</b><span id="bTitle"></span></div>
     <div id="cals"></div>
     <div class="logo slogo" aria-hidden="true"></div>
     <button class="recam" id="recam">Otomatik kameraya dön</button>
   </div>
   <div class="bar">
     <button class="play" id="play" aria-label="Oynat"><svg id="pIco" viewBox="0 0 20 20" fill="currentColor"><path d="M5 3l12 7-12 7z"/></svg></button>
-    <input class="scrub" id="scrub" type="range" min="0" max="500" value="0" aria-label="Zaman çizelgesi">
-    <span class="time" id="time">0,0 / 50 sn</span>
-    <button class="dl" id="dl" hidden>MP4 indir</button>
+    <input class="scrub" id="scrub" type="range" min="0" max="340" value="0" aria-label="Zaman çizelgesi">
+    <span class="time" id="time">0,0 / 34 sn</span>
     <select class="spd" id="spd" aria-label="Hız"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
   </div>
-  <div class="ovl calc" id="wd"><h3>Ağırlık dağıtımı</h3><p>20'DC taban yükü sınırı ve kereste yatak kontrolü.</p><table><tbody id="wdRows"></tbody></table></div>
-  <div class="ovl calc" id="calc"><h3>Lashing ön hesabı</h3><p>CTU Code, deniz bölgesi C (en ağır): ileri/geri 0,4 g, yan 0,8 g, düşey 1,0 g. Değerler kN.</p><table><thead><tr><th>Kontrol</th><th style="text-align:right">Gereken</th><th style="text-align:right">Karşılanan</th><th style="text-align:right">SF</th><th>Durum</th></tr></thead><tbody id="cRes"></tbody></table><p style="margin:10px 0 0">Ön hesaptır; hesap aracı sonucuyla doğrulanmalı.</p></div>
-  <div class="ovl mslo" id="mslo"><h3>Kullanılan malzemeler ve MSL değerleri</h3><p>1 rulo · 4 strap, 4 buckle, 8 konteyner lashing point · 21 parça kereste ≈ 1,3 m³</p><table><tbody id="mslRows"></tbody></table><p style="margin:10px 0 0">En düşük değer konteyner lashing point: genelde 1000 daN. Bu yükte asıl tutucu kereste yatak, beşik ve blokajdır; strap'ler ruloyu beşikte tutar.</p></div>
   <aside class="plist" id="plist"><h3>Kullanılan malzemeler (sırasıyla)</h3><ol id="pl"></ol></aside>
   </div>
 </section>
@@ -131,10 +113,6 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .card ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
 .card li{padding-left:22px;position:relative}
 .card li::before{content:"";position:absolute;left:0;top:.5em;width:10px;height:10px;border-radius:2px;background:var(--strap)}
-.spec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
-.spec div{font-size:13px;color:var(--mut)}
-.spec b{display:block;font:700 24px/1.1 "Barlow Condensed",sans-serif;color:var(--ink)}
-.note{font-size:13px;color:var(--mut);margin-top:16px}
 @media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.card{order:-1}}
 </style>
 <section class="band">
@@ -144,55 +122,8 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
       <h2 id="cTitle"></h2>
       <p id="cDesc"></p>
       <ul id="cPts"></ul>
-      <div class="spec">
-        <div><b>20.000 kg</b>tek rulo, Ø1500 mm</div>
-        <div><b>4,50 m</b>yayılma boyu (gereken ≥ 4,17 m)</div>
-        <div><b>4,44 t/m</b>taban yükü (sınır 4,8 t/m)</div>
-      </div>
-      <p class="note">Verilen: 20 t, Ø1500 mm, 20'DC, 15 × 15 / 20 × 20 kereste, polyester strap. Varsayılan: iç çap 508 mm; buna göre rulo genişliği çelik yoğunluğundan (7,85 t/m³) ≈ 1,63 m hesaplandı. Gerçek genişlik ve iç çap farklıysa yatak ve hesap güncellenir.</p>
     </article>
   </div>
-</section>
-<style>
-.mt{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line)}
-.mt th,.mt td{padding:11px 12px;text-align:left;border-top:1px solid var(--line);vertical-align:top}
-.mt th{font:700 15px/1.2 "Barlow Condensed",sans-serif;border-top:0;background:light-dark(#f4f6f8,#24282c)}
-.mt td.v{font-weight:600;white-space:nowrap;color:light-dark(#b43d0c,#ffb184)}
-.mt td.n{color:var(--mut);font-size:14px}
-.sec h2{font-size:clamp(26px,3vw,34px);margin-bottom:6px}.sec>p{margin:0 0 16px;color:var(--mut);max-width:75ch}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(16px,3vw,36px);align-items:start}
-.kv{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
-.kv dt{color:var(--mut)}.kv dd{margin:0;font-weight:600}
-.pend{background:var(--panel);border:1px dashed var(--line);border-radius:12px;padding:18px;color:var(--mut)}.pend b{color:var(--ink)}.mt td.r{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}.mt .ok{color:var(--ok);font-weight:600}
-@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.mt{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-7.8em;color:var(--mut);font-weight:500}.mt td.v{white-space:normal}.mt.stack td{text-align:start}.kv{grid-template-columns:1fr;gap:2px}.kv dd{margin-bottom:8px}.res th,.res td{padding:9px 7px}.spec{grid-template-columns:repeat(2,minmax(0,1fr))}.spec b{font-size:21px}.hd .logo{width:160px;height:70px}}
-</style>
-<style>
-.res td.r{text-align:right}.warn{background:light-dark(#fff6e0,#2b2616);border:1px solid light-dark(#f0d48a,#5a4a1e);border-radius:12px;padding:14px 16px;margin-top:16px;font-size:14px}
-.warn b{color:light-dark(#8a5a00,#ffd27a)}
-</style>
-<section class="band sec" style="padding-top:0">
-  <h2>Ağırlık dağıtımı</h2>
-  <p>20 tonluk tek rulo 20'DC tabanında noktasal yük oluşturur. Konteyner tabanı boyuna metre başına yaklaşık 4,8 t taşır (28.300 kg / 5,90 m = 4.796 kg/m), bu yüzden ağırlık en az 4,17 m boya yayılmalı ve ağırlık merkezi konteyner ortasında olmalı.</p>
-  <table class="mt stack res"><thead><tr><th>Kontrol</th><th>Hesap</th><th>Sonuç</th></tr></thead><tbody id="wdTb"></tbody></table>
-  <div class="warn"><b>Taşıyıcı hat onayı önerilir.</b> Hapag-Lloyd kılavuzu, yayma kirişlerinin yükün her iki ucundan en fazla 1 m taşmasını önerir. 1,63 m genişlikteki rulo için 4,50 m kiriş her uçtan yaklaşık 1,43 m taşar. Bu yüzden kirişler 20 × 20 seçildi: kiriş başına eğilme gerilmesi ≈ 8,4 MPa (15 × 15 ile ≈ 19,8 MPa olurdu, yetmez). Rulo genişliği teyit edilince, gerekirse taşıyıcı hattan (veya flat rack seçeneği için) onay alınmalı.</div>
-</section>
-
-<section class="band sec" style="padding-top:0">
-  <h2>Lashing ön hesabı</h2>
-  <p>CTU Code, deniz bölgesi C (en ağır): ileri/geri 0,4 g, yan 0,8 g, düşey 1,0 g. Ağırlık 20 t × 9,81 = 196,2 kN. Durdurma kirişleri rulo ile yatağı kilitler; yatak tabana kereste–kontrplak sürtünmesiyle (μ 0,45) basar. Strap bacakları en zayıf halka olan 1000 daN lashing point değeriyle alındı. Ön hesaptır; hesap aracının sonucu gelince bu tabloya eklenir.</p>
-  <div class="two">
-    <dl class="kv" id="kIn"></dl>
-    <table class="mt res"><thead><tr><th>Kontrol</th><th style="text-align:right">Gereken</th><th style="text-align:right">Karşılanan</th><th style="text-align:right">SF</th></tr></thead><tbody id="cTb"></tbody></table>
-  </div>
-  <table class="mt stack" style="margin-top:16px"><thead><tr><th>Yön</th><th>Karşılayan</th><th>kN</th><th>Not</th></tr></thead><tbody id="bdTb"></tbody></table>
-</section>
-
-<section class="band sec" style="padding-top:0">
-  <h2>Malzemeler ve MSL değerleri</h2>
-  <p>Kullanım sırasına göre. MSL (Maximum Securing Load): CSS Kodu Ek 13'e göre lashing point, kilit ve buckle gibi çelik parçalarda kopma yükünün %50'si, kerestede lif yönüne dik 0,3 kN/cm² alınır. Kaldırma ekipmanı MSL ile değil, WLL ile seçilir.</p>
-  <table class="mt stack"><thead><tr><th>#</th><th>Malzeme</th><th>Adet</th><th>MSL / değer</th><th>Not</th></tr></thead><tbody id="mtb"></tbody></table>
-  <p class="note">Bir bağlantının değeri, zincirdeki en düşük MSL ile sınırlıdır: strap 5000 daN, buckle 5000 daN, konteyner lashing point genelde 1000 daN (bazı konteynerlerde 2000 daN). Lashing point değeri ve konteynerin azami yükü (CSC plakası) konteyner üzerinden doğrulanmalı.</p>
 </section>
 <script>
 window.addEventListener('error',e=>{const s=document.getElementById('stage');if(!s||s.querySelector('.err'))return;const d=document.createElement('div');d.className='msg err';d.style.background='rgba(255,255,255,.88)';d.textContent='3D sahne çalıştırılamadı: '+e.message;s.appendChild(d)});
@@ -211,38 +142,30 @@ load(SRC[0],0,()=>{if(msg)msg.textContent='3D sahne yükleniyor… (2/2)';if(win
 <script type="text/plain" id="app">
 {
 const STEPS=[
- {t:0,title:"20'DC konteyner ve lashing point'ler",desc:"20 tonluk tek rulo 20' dry container içine yüklenir. Tavan ve yakın yan duvar görünüm için kesik gösterilmiştir. Taban yan raylarındaki lashing point'ler strap bağlantısı için kullanılır.",pts:["İç ölçü yaklaşık 5,90 × 2,35 × 2,39 m","Konteynerin azami yükü (CSC plakası) 20 t + kereste için yeterli olmalı","Taban temiz, kuru, çivi ve kıymıktan arındırılmış olmalı"]},
- {t:4,title:"Taban kirişleri 20 × 20 × 450 cm",desc:"Ağırlığı taban boyunca yaymak için 4 adet 20 × 20 × 450 cm kiriş boyuna, konteyner ortasına simetrik serilir. Yayma boyu kısaltılmaz: kereste tasarrufu yayma boyundan değil, diğer parçalardan yapılır.",pts:["4 adet, eksenleri ±28 cm ve ±70 cm","Gereken en az yayılma boyu 4,17 m; uygulanan 4,50 m","15 × 15 kiriş eğilmede yetmez (≈ 19,8 MPa); 20 × 20 ile ≈ 8,4 MPa"]},
- {t:6.5,title:"Enine taşıyıcılar: yalnız rulo altında",desc:"Taban kirişlerinin üstüne, yalnız rulonun ve takozların bulunduğu bölgeye 45 cm aralıkla 5 adet 15 × 15 × 230 cm enine taşıyıcı konur. Taşıyıcılar yükü dört kirişe eşit paylaştırır.",pts:["5 adet, rulo altında 1,8 m boyunca","Taşıyıcılar kirişlere çivi veya kenet ile bağlanır","Kesişim alanı kereste ezilme kontrolünü fazlasıyla sağlar"]},
- {t:8.5,title:"Takoz kirişleri 20 × 20 × 200 cm: rulo beşiği",desc:"Taşıyıcıların üstüne, iç kenarları arasında 90 cm kalacak şekilde 2 adet 20 × 20 × 200 cm boyuna takoz kirişi yerleştirilir. Rulo bu kirişlerin iç kenarına oturur.",pts:["Temas açısı düşeyden ≈ 37°: yan yönde 0,75 g'ye kadar yuvarlanmayı tek başına önler","Bu sayede rulo kotunda yan shoring gerekmez","Takoz kirişleri taşıyıcılara kenetle bağlanır"]},
- {t:10.5,title:"Rulonun yüklenmesi",desc:"Forklift, coil ram ile ruloyu gözünden taşıyarak konteyner ortasına sürer ve beşiğe indirir. Rulonun ağırlık merkezi konteynerin boyuna ve enine ortasına gelir.",pts:["Rulo gözü konteyner boyuna (kapıya) dönük","Forklift 20 t'u ram boyundaki yük merkezinde taşıyabilmeli","Rulo merkezi taban kirişlerinin tam ortasında"]},
- {t:14.5,title:"Durdurma kirişleri: rulo ile yatak tek parça",desc:"Rulonun iki yüzüne, takoz kirişlerinin uçlarına oturan birer 15 × 15 × 130 cm enine durdurma kirişi kenetlenir. Rulo yatağa kilitlenir; boyuna kuvvet yatağın tabana sürtünmesiyle karşılanır, duvara kadar uzanan çerçevelere gerek kalmaz.",pts:["2 adet, rulo ön ve arka yüzünde","Yatak + rulo kereste–taban sürtünmesiyle (μ 0,45) tutulur","Arka duvar ve kapı çerçeveleri kaldırıldı"]},
- {t:16,title:"Yan blokaj: taban seviyesinde",desc:"Her yanda yan duvara, lashing point'lerin arasında kalan 2 m'lik bir 15 × 15 ray konur ve dış taban kirişi ile ray arasına 3 ara takoz çakılır. Yan kuvvet duvarın en güçlü yeri olan alt rayın hemen üstüne yayılarak aktarılır.",pts:["Her yanda 1 ray 15 × 15 × 200 cm, 3 ara takoz","Ray lashing point'leri kapatmaz (x = ±1,0 m içinde)","Yan duvara 2 m'lik pay ≈ 56 kN"]},
- {t:18.5,title:"Strap cover takılması",desc:"Strap'in rulo gözünün kenarına temas ettiği iki noktaya siyah 50 mm strap cover geçirilir.",pts:["Her strap'e 2 cover, toplam 8","Göz kenarı keskin; cover strap'i korur","Cover yalnız temas bölgesini kaplar"]},
- {t:19.5,title:"Göz içinden çapraz lashing",desc:"Ruloya 4 polyester strap, gözünden geçirilerek çapraz bağlanır: her strap bir yanın arka lashing point'inden girip diğer yanın ön lashing point'ine iner. İç çift 1,2 m, dış çift 1,6 m mesafedeki lashing point'lere bağlanır.",pts:["4 strap, 8 ayrı konteyner lashing point","Strap'ler ruloyu beşikte tutar ve yan, boyuna kuvvete katkı verir","Strap gözün tabanında düz, bükülmeden geçer"]},
- {t:26,title:"Gerdirme ve buckle ile kilitleme",desc:"Cırcır kullanılmaz: strap, forced lashing buckle içinden geçirilip gerdirilir ve buckle strap'i kilitler. Strap'ler karşılıklı ve sırayla gerdirilir.",pts:["Önce iç çift, sonra dış çift","Strap ucu buckle içinden doğru yönde geçirilip katlanır","Gerdirme sonrası blokaj temasları kontrol edilir"]},
- {t:29.5,title:"Sevke hazır",desc:"Rulo 4,5 m'lik kereste yatağın ortasında, beşikte; durdurma kirişleri ve taban seviyesinde yan blokaj ile oturtulmuş, 4 polyester strap ile bağlanmıştır. Toplam kereste 21 parça, ≈ 1,3 m³.",pts:["Shoring ve lashing fotoğraflanır, kontrol listesi kaydedilir","Kapı açıldığında yükün hareket etmediği kontrol edilir","Konteyner mühürlenir"]},
- {t:34,title:"Ağırlık dağıtımı",desc:"20'DC tabanı metre başına yaklaşık 4,8 t taşır. 20 t rulo için en az 4,17 m yayılma gerekir; yatak 4,50 m boyunca 4,44 t/m yük verir. Ağırlık merkezi konteynerin tam ortasındadır.",pts:["28.300 kg / 5,90 m = 4.796 kg/m","20.000 kg / 4.796 kg/m = 4,17 m ≤ 4,50 m","Kiriş eğilmesi, kereste ezilmesi ve taban basıncı sınırın altında"]},
- {t:39,title:"Lashing ön hesabı",desc:"CTU Code deniz bölgesi C ivmeleriyle kayma, yuvarlanma ve devrilme kontrolü. Rulo ve yatak tek parça çalışır; strap'ler ruloyu beşikte tutar ve katkı verir.",pts:["Yan: gereken 157,0 kN, karşılanan 179,4 kN (SF 1,14)","İleri/geri: gereken 78,5 kN, karşılanan 110,8 kN (SF 1,41)","Beşikte yuvarlanma SF 3,55; ön hesap, hesap aracıyla doğrulanmalı"]},
- {t:44,title:"Malzemeler ve MSL değerleri",desc:"Yatak, yükleme, blokaj ve lashing sırasında kullanılan malzemeler, kullanım sırasına göre değerleriyle birlikte.",pts:["Polyester strap MSL 5000 daN; buckle BS 10.000 daN × %50 = 5000 daN","Konteyner lashing point'i genelde 1000 daN: sistemin en düşük değeri","Kereste (CSS Ek 13): lif yönüne dik 0,3 kN/cm²"]}
+ {t:0,title:"20'DC konteyner ve lashing point'ler",desc:"Yük 20' dry container içine yüklenir. Tavan ve yakın yan duvar görünüm için kesik gösterilmiştir.",pts:["Taban temiz ve kuru","Lashing point'ler strap bağlantısı için kullanılır","Konteyner yükleme öncesi kontrol edilir"]},
+ {t:4,title:"Taban kirişleri",desc:"Ağırlığı taban boyunca yaymak için 4 kiriş boyuna, konteyner ortasına serilir.",pts:["4 adet kiriş","Konteyner ortasına simetrik","Yük taban boyunca dağıtılır"]},
+ {t:6.5,title:"Enine taşıyıcılar",desc:"Taban kirişlerinin üstüne, rulonun oturacağı bölgeye enine taşıyıcılar konur.",pts:["5 adet taşıyıcı","Kirişlere sabitlenir","Yükü dört kirişe eşit paylaştırır"]},
+ {t:8.5,title:"Takoz kirişleri: rulo beşiği",desc:"Taşıyıcıların üstüne iki takoz kirişi yerleştirilir. Rulo bu kirişlerin arasına oturur.",pts:["2 adet takoz kirişi","Taşıyıcılara sabitlenir","Rulonun yana yuvarlanmasını önler"]},
+ {t:10.5,title:"Rulonun yüklenmesi",desc:"Forklift, coil ram ile ruloyu gözünden taşıyarak konteyner ortasına sürer ve beşiğe indirir.",pts:["Rulo gözü kapıya dönük","Rulo beşiğe tam oturur","Ağırlık konteyner ortasında"]},
+ {t:14.5,title:"Durdurma kirişleri: rulo ile yatak tek parça",desc:"Rulonun iki yüzüne birer enine durdurma kirişi kenetlenir. Rulo yatağa kilitlenir.",pts:["2 adet, rulonun ön ve arka yüzünde","Rulo ve yatak tek parça olur","İleri ve geri hareketi önler"]},
+ {t:16,title:"Yan blokaj: taban seviyesinde",desc:"Yan duvar ile taban kirişi arasına ray ve ara takozlar yerleştirilir.",pts:["Her yanda 1 ray, 3 ara takoz","Lashing point'ler açık kalır","Yana hareketi önler"]},
+ {t:18.5,title:"Strap cover takılması",desc:"Strap'in rulo gözünün kenarına temas ettiği noktalara strap cover geçirilir.",pts:["Her strap'e 2 cover, toplam 8","Strap keskin kenara değmez","Rulo kenarı zarar görmez"]},
+ {t:19.5,title:"Göz içinden çapraz lashing",desc:"Ruloya 4 polyester strap, gözünden geçirilerek çapraz bağlanır.",pts:["4 strap, 8 ayrı lashing point","Strap'ler ruloyu beşikte tutar","Strap düz, bükülmeden geçer"]},
+ {t:26,title:"Gerdirme ve buckle ile kilitleme",desc:"Strap'ler forced lashing buckle içinden geçirilip gerdirilir ve kilitlenir.",pts:["Strap'ler karşılıklı ve sırayla gerdirilir","Önce iç çift, sonra dış çift","Gerdirme sonrası kereste temasları kontrol edilir"]},
+ {t:29.5,title:"Sevke hazır",desc:"Rulo kereste yatağın ortasında, beşikte; durdurma kirişleri ve yan blokaj ile oturtulmuş, 4 polyester strap ile bağlanmıştır.",pts:["Shoring ve lashing fotoğraflanır","Yükün hareket etmediği kontrol edilir","Konteyner mühürlenir"]}
 ];
 const PROD=[
- {t:4,n:"Taban kirişi 20 × 20 × 450 cm",q:"4",v:"0,3 kN/cm²",note:"Boyuna, ağırlığı 4,5 m'ye yayar. CSS Ek 13: lif yönüne dik 0,3 kN/cm²"},
- {t:6.5,n:"Enine taşıyıcı 15 × 15 × 230 cm",q:"5",v:"0,3 kN/cm²",note:"Yalnız rulo altında, 45 cm aralıkla"},
- {t:8.5,n:"Takoz kirişi 20 × 20 × 200 cm",q:"2",v:"0,3 kN/cm²",note:"Rulo beşiği; iç kenarlar arası 90 cm, temas açısı ≈ 37°"},
- {t:10.5,n:"Forklift, coil ram (rulo şişi)",q:"1",v:"WLL ≥ 20 t",note:"Kaldırma ekipmanı; ram boyundaki yük merkezinde 20 t taşımalı"},
- {t:14.5,n:"Durdurma kirişi 15 × 15 × 130 cm",q:"2",v:"0,3 kN/cm²",note:"Rulo yüzlerinde, takoz uçlarına kenetli"},
- {t:16,n:"Yan blokaj 15 × 15 (ray 200 cm + ara takoz)",q:"2 + 6",v:"0,3 kN/cm²",note:"Taban seviyesinde, lashing point'lerin arasında"},
- {t:18.5,n:"Strap cover 50 mm",q:"8",v:"—",note:"Göz kenarlarında, strap başına 2"},
- {t:19.5,n:"Konteyner lashing point",q:"8",v:"1000 daN",note:"Genel değer; bazı konteynerlerde 2000 daN. Konteyner üzerinden doğrula. Sistemdeki en düşük değer"},
- {t:19.5,n:"Polyester strap",q:"4",v:"MSL 5000 daN",note:"Ürün bilgisi"},
- {t:26,n:"Forced lashing buckle",q:"4",v:"MSL 5000 daN",note:"BS 10.000 daN × %50 (CSS Kodu Ek 13)"}
+ {t:4,n:"Taban kirişi",q:"4 adet"},
+ {t:6.5,n:"Enine taşıyıcı",q:"5 adet"},
+ {t:8.5,n:"Takoz kirişi",q:"2 adet"},
+ {t:10.5,n:"Forklift, coil ram (rulo şişi)",q:"1 adet"},
+ {t:14.5,n:"Durdurma kirişi",q:"2 adet"},
+ {t:16,n:"Yan blokaj (ray ve ara takoz)",q:"2 ray, 6 takoz"},
+ {t:18.5,n:"Strap cover",q:"8 adet"},
+ {t:19.5,n:"Polyester strap",q:"4 adet"},
+ {t:26,n:"Forced lashing buckle",q:"4 adet"}
 ];
-const CIN=[["Yük","1 rulo sac, 20.000 kg"],["Rulo ölçüsü","Ø1500 mm dış; iç çap 508 mm ve genişlik ≈ 1,63 m (varsayım / hesap)"],["Taşıma ünitesi","20' dry container"],["Yatak","4 × 20×20×450 boyuna + 5 × 15×15×230 enine + 2 × 20×20×200 takoz + 2 durdurma"],["Toplam kereste","21 parça, ≈ 1,3 m³"],["Ağırlık merkezi","Konteyner boy ve en ortası, tabandan ≈ 1,15 m"],["Sürtünme μ","0,45 kereste–konteyner tabanı (CTU Code); rulo yatağa kilitli"],["Lashing","4 strap, 8 bacak × 1000 daN (lashing point)"],["Konteyner azami yükü","28.200 kg varsayıldı (CSC plakasından doğrula)"]];
-const WD=[["Taban yük sınırı","28.300 kg / 5,90 m","4.796 kg/m"],["Gereken yayılma boyu","20.000 / 4.796","≥ 4,17 m"],["Uygulanan yayılma","4 × 20×20 kiriş, 450 cm","4,50 m ✓"],["Metre başına yük","20.000 kg / 4,50 m","4,44 t/m ✓"],["Ağırlık merkezi","Rulo konteyner ortasında","Boy ve en ortası ✓"],["Kiriş eğilmesi","Kiriş başına 5 t, uçta 1,43 m konsol","≈ 8,4 MPa ≤ ≈ 16 MPa ✓"],["Taşıyıcı / kiriş ezilmesi","20 kesişim × 300 cm² × 0,3","1.800 kN ≫ 196 kN ✓"],["Takoz / taşıyıcı ezilmesi","10 kesişim × 300 cm² × 0,3","900 kN ≫ 196 kN ✓"],["Taban basıncı","196,2 kN / 3,60 m²","≈ 55 kPa ✓"],["Brüt yük","Rulo 20 t + kereste ≈ 0,7 t","≈ 20,7 t ≤ azami yük ✓"]];
-const RES=[["Yan kayma (sağ, sol)","157,0","179,4","1,14"],["İleri / geri kayma","78,5","110,8","1,41"],["Beşikte yuvarlanma (kalan)","9,8","34,8","3,55"],["Boyuna devrilme (moment kolu, m)","0,30","0,82","2,72"]];
-const BD=[["Yan","Sürtünme 0,45 × 196,2 (yatak–taban)","88,3","CTU Code: kereste–kontrplak taban 0,45"],["Yan","Taban seviyesinde yan blokaj (2 m ray)","56,3","ISO 1496: yan duvar 0,6 P, 2 m'ye düşen pay"],["Yan","4 strap bacağı","34,8","Her bacak 1000 daN, yan bileşen + μ × düşey"],["İleri/geri","Sürtünme 0,45 × 196,2 (yatak–taban)","88,3","Durdurma kirişleri rulo ile yatağı kilitler"],["İleri/geri","4 strap bacağı","22,5","Boyuna bileşen + μ × düşey"],["Yuvarlanma","Beşik 37°: tan 37° = 0,75 g; kalan 0,05 g × 196,2","9,8","Strap'ler karşılar"],["Devrilme","Yarım genişlik 0,815 m / AM yüksekliği 0,75 m × 0,4","",""]];
-const END=50;
+const END=34;
 const $=id=>document.getElementById(id);
 const stepsEl=$('steps');
 stepsEl.innerHTML=STEPS.map((s,i)=>`<li><button data-i="${i}"><span class="n">${i+1}</span><span class="tt">${s.title}</span><span class="ts">${s.t} sn</span></button></li>`).join('');
@@ -256,17 +179,8 @@ function showStep(i){
   btns.forEach((b,k)=>{b.classList.toggle('on',k===i);b.classList.toggle('done',k<i)});
 }
 showStep(0);
-$('pl').innerHTML=PROD.map(p=>`<li><span>${p.n}<small>${p.q} · ${p.v}</small></span></li>`).join('');
+$('pl').innerHTML=PROD.map(p=>`<li><span>${p.n}<small>${p.q}</small></span></li>`).join('');
 const pls=[...$('pl').children];
-$('mslRows').innerHTML=PROD.map((p,i)=>`<tr><td>${i+1}. ${p.n}</td><td>${p.q}</td><td>${p.v}</td></tr>`).join('');
-$('mtb').innerHTML=PROD.map((p,i)=>`<tr><td>${i+1}</td><td>${p.n}</td><td>${p.q}</td><td class="v">${p.v}</td><td class="n">${p.note}</td></tr>`).join('');
-$('kIn').innerHTML=CIN.map(c=>`<dt>${c[0]}</dt><dd>${c[1]}</dd>`).join('');
-$('wdRows').innerHTML=WD.map(r=>`<tr><td>${r[0]}</td><td style="text-align:right;font-weight:600;color:#5fe0a0">${r[2]}</td></tr>`).join('');
-$('wdTb').innerHTML=WD.map(r=>`<tr><td>${r[0]}</td><td class="n">${r[1]}</td><td class="ok">${r[2]}</td></tr>`).join('');
-$('cRes').innerHTML=RES.map(r=>`<tr><td>${r[0]}</td><td class="n">${r[1]}</td><td class="n">${r[2]}</td><td class="n" style="color:#fff;font-weight:600">${r[3]}</td><td><span class="pass">Yeterli</span></td></tr>`).join('');
-$('cTb').innerHTML=RES.map(r=>`<tr><td>${r[0]}</td><td class="r">${r[1]}</td><td class="r">${r[2]}</td><td class="r ok">${r[3]}</td></tr>`).join('');
-$('bdTb').innerHTML=BD.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td class="v">${r[2]||'—'}</td><td class="n">${r[3]||'—'}</td></tr>`).join('');
-for(const c of document.querySelectorAll('.stack td')){const i=[...c.parentNode.children].indexOf(c);c.dataset.l=c.closest('table').rows[0].cells[i].textContent}
 let lastP=-2;
 function showProd(t){let c=-1;PROD.forEach((p,i)=>{if(t>=p.t)c=i});if(c===lastP)return;lastP=c;pls.forEach((l,i)=>{l.classList.toggle('u',i<=c);l.classList.toggle('c',i===c)})}
 
@@ -405,23 +319,14 @@ const straps=[];
   straps.push(strap([V(-ax,AY,-s*AZ),V(-CWD/2,eyb,zo),V(CWD/2,eyb,zo),V(ax,AY,s*AZ)],[2,0.72],[[1,0],[1,1]]));
 }));
 
-// ağırlık dağıtımı göstergesi
-const mLoad=new T.MeshBasicMaterial({color:0xff5a1f,transparent:true,opacity:.35,depthWrite:false});
-const loadPl=box(BLEN,0.004,IW-0.02,mLoad,0,FY+0.004,0);
-const mDim=new T.MeshBasicMaterial({color:0xff5a1f});
-const DZ=IW/2-0.12,DY=L1+0.02;
-const dim=new T.Group();S.add(dim);
-box(BLEN,0.015,0.015,mDim,0,DY,DZ,dim);[-1,1].forEach(e=>box(0.015,0.16,0.015,mDim,e*BLEN/2,DY,DZ,dim));
-const cog=new T.Group();S.add(cog);
-cyl(0.012,YC-FY,mDim,0,FY+(YC-FY)/2,0.0,'y',cog,8);
-const cb=new T.Mesh(new T.SphereGeometry(0.06,16,12),mDim);cb.position.set(0,YC,0);cog.add(cb);
-const arrows=[];for(let i=0;i<9;i++){const x=-BLEN/2+0.25+i*(BLEN-0.5)/8;const ar=new T.Mesh(new T.ConeGeometry(0.05,0.14,10),mDim);ar.rotation.x=Math.PI;ar.position.set(x,FY+0.09,DZ+0.0);S.add(ar);arrows.push(ar)}
 
-S.traverse(o=>{if(o.isMesh&&o!==gr&&o.material!==mWallT&&o.material!==mLoad&&o.material!==mDim){o.castShadow=true;o.receiveShadow=true}});
+S.traverse(o=>{if(o.isMesh&&o!==gr&&o.material!==mWallT){o.castShadow=true;o.receiveShadow=true}});
 
 // zaman çizelgesi
 const cl=x=>Math.min(1,Math.max(0,x)),ease=x=>x*x*(3-2*x),seg=(t,a,b)=>ease(cl((t-a)/(b-a)));
-const KF=[[0,[7.5,4.6,6.5],[0,0.9,0]],[3.6,[5.2,3.6,4.4],[0,0.4,0]],[10,[5.2,3.6,4.4],[0,0.4,0]],[11,[3.4,2.5,7.6],[1.4,0.9,0]],[14.3,[3.4,2.5,7.6],[1.4,0.9,0]],[15,[3.6,2.4,3.6],[0.6,0.7,0]],[15.9,[3.6,2.4,3.6],[0.6,0.7,0]],[16.6,[1.6,3.6,4.6],[0,0.3,0.6]],[18.3,[1.6,3.6,4.6],[0,0.3,0.6]],[19.5,[3.4,2.6,4.2],[1.0,0.6,0]],[25.9,[3.4,2.6,4.2],[1.0,0.6,0]],[27,[3.0,1.7,3.3],[1.3,0.6,0.7]],[29.5,[3.0,1.7,3.3],[1.3,0.6,0.7]],[31.5,[7.5,4.6,6.5],[0,0.8,0]],[34,[-0.9,2.6,7.4],[-1.7,0.7,0]],[38.6,[-0.9,2.6,7.4],[-1.7,0.7,0]],[40,[6.5,6.5,6.5],[0,0.8,0]],[44,[-6,6.5,6.5],[0,0.8,0]],[47,[-7.5,4.5,6],[0,0.8,0]],[50,[7.5,4.6,6.5],[0,0.8,0]]];
+const KF=[[0,[7.5,4.6,6.5],[0,0.9,0]],[3.6,[5.2,3.6,4.4],[0,0.4,0]],[10,[5.2,3.6,4.4],[0,0.4,0]],[11,[3.4,2.5,7.6],[1.4,0.9,0]],[14.3,[3.4,2.5,7.6],[1.4,0.9,0]],[15,[3.6,2.4,3.6],[0.6,0.7,0]],
+ [15.9,[3.6,2.4,3.6],[0.6,0.7,0]],[16.6,[1.6,3.6,4.6],[0,0.3,0.6]],[18.3,[1.6,3.6,4.6],[0,0.3,0.6]],[19.5,[3.4,2.6,4.2],[1.0,0.6,0]],[25.9,[3.4,2.6,4.2],[1.0,0.6,0]],[27,[3.0,1.7,3.3],[1.3,0.6,0.7]],
+ [29.5,[3.0,1.7,3.3],[1.3,0.6,0.7]],[31.5,[7.5,4.6,6.5],[0,0.8,0]]];
 const cp=new T.Vector3(),ctg=new T.Vector3();
 function camAt(t){let i=0;while(i<KF.length-2&&t>KF[i+1][0])i++;const a=KF[i],b=KF[i+1],k=ease(cl((t-a[0])/(b[0]-a[0])));
   cp.fromArray(a[1]).lerp(new T.Vector3().fromArray(b[1]),k);ctg.fromArray(a[2]).lerp(new T.Vector3().fromArray(b[2]),k);
@@ -440,9 +345,6 @@ function apply(t){
   const gs=(s,a,b)=>{const L=cl((t-a)/(b-a))*s.tot;s.segs.forEach(g=>{const len=Math.min(g.len,Math.max(0,L-g.acc));g.band.visible=len>0;g.band.scale.y=Math.max(0.001,len)});s.r.visible=L>=s.bkAt};
   straps.forEach((s,i)=>gs(s,19.5+i*1.4,20.7+i*1.4));
   straps.forEach((s,i)=>{const a=26+i*0.7,k=cl((t-a)/0.9);s.mat.color.copy(SL).lerp(TN,k);s.r.scale.setScalar(1+((k>0&&k<1)?0.35*Math.sin(k*Math.PI):0))});
-  const wOn=t>=34&&t<39,wk=wOn?seg(t,34,34.8):0;
-  loadPl.visible=dim.visible=cog.visible=wOn;mLoad.opacity=0.35*wk;
-  arrows.forEach((ar,i)=>{ar.visible=wOn;ar.position.y=FY+0.09+0.05*Math.abs(Math.sin(t*3+i*0.6))});
 }
 let t=0,play=false,speed=1,auto=true,last=performance.now();
 const scrub=$('scrub'),timeEl=$('time'),recam=$('recam');
@@ -463,21 +365,18 @@ const tv=new T.Vector3();
 const CAL=[
  ["20'DC konteyner (tavan kesik)",()=>tv.set(-1.5,FY+IH+0.15,-0.6),0.3,4,'b'],
  ['Konteyner lashing point',()=>tv.set(1.6,AY+0.05,AZ),0.8,4,''],
- ['Taban kirişi 20 × 20 × 450 cm (4×)',()=>tv.set(1.9,FY+0.22,BMZ[3]),4.6,6.4,''],
- ['Enine taşıyıcı 15 × 15 × 230 (5×)',()=>tv.set(0.9,L2+0.03,0.9),6.8,8.4,''],
- ['Takoz kirişi 20 × 20 · beşik',()=>tv.set(0.6,L3+0.03,WZI+0.1),8.9,10.4,''],
- ['Forklift + coil ram · 20 t',()=>tv.copy(FK.position).add(V(1.3,1.7,0.4)),10.8,14.3,''],
- ['Rulo sac · 20 t · Ø1500',()=>tv.copy(coil.position).add(V(0,RO+0.1,0)),11.5,14.4,'b'],
- ['Durdurma kirişi 15 × 15 · rulo yüzünde',()=>tv.set(FXF,L3+0.18,0.4),14.9,16,''],
+ ['Taban kirişi (4×)',()=>tv.set(1.9,FY+0.22,BMZ[3]),4.6,6.4,''],
+ ['Enine taşıyıcı (5×)',()=>tv.set(0.9,L2+0.03,0.9),6.8,8.4,''],
+ ['Takoz kirişi · beşik',()=>tv.set(0.6,L3+0.03,WZI+0.1),8.9,10.4,''],
+ ['Forklift + coil ram',()=>tv.copy(FK.position).add(V(1.3,1.7,0.4)),10.8,14.3,''],
+ ['Rulo sac',()=>tv.copy(coil.position).add(V(0,RO+0.1,0)),11.5,14.4,'b'],
+ ['Durdurma kirişi · rulo yüzünde',()=>tv.set(FXF,L3+0.18,0.4),14.9,16,''],
  ['Yan blokaj · taban seviyesinde',()=>tv.set(-0.9,BY+0.12,WRZ),16.6,18.4,''],
  ['Ara takoz (3×)',()=>tv.set(0.7,BY+0.1,ORZ+GL/2),17,18.4,''],
- ['Strap cover 50 mm',()=>tv.set(CWD/2+0.05,YC-RI+0.05,0.15),18.7,19.9,''],
+ ['Strap cover',()=>tv.set(CWD/2+0.05,YC-RI+0.05,0.15),18.7,19.9,''],
  ['Polyester strap · göz içinden',()=>tv.set(1.0,AY+0.45,0.8),20.1,25.9,''],
- ['Konteyner lashing point · 1000 daN',()=>tv.set(1.6,AY+0.06,AZ),20.5,25.9,''],
- ['Forced lashing buckle · BS 10.000 daN',()=>straps[3].r.getWorldPosition(tv),26.3,29.5,''],
- ['Yayılma boyu 4,50 m (gereken ≥ 4,17 m)',()=>tv.set(-1.0,DY+0.1,DZ),34.6,39,'y'],
- ['4,44 t/m · sınır 4,8 t/m',()=>tv.set(1.4,FY+0.25,DZ),35,39,'g'],
- ['Ağırlık merkezi · konteyner ortası',()=>tv.set(0,YC+RO+0.15,0),35.2,39,'b']
+ ['Konteyner lashing point',()=>tv.set(1.6,AY+0.06,AZ),20.5,25.9,''],
+ ['Forced lashing buckle',()=>straps[3].r.getWorldPosition(tv),26.3,29.5,'']
 ];
 $('cals').innerHTML=CAL.map(c=>`<div class="cal ${c[4]}">${c[0]}</div>`).join('');
 const calEls=[...$('cals').children];
@@ -493,8 +392,6 @@ function frameAt(tt){t=tt;apply(t);if(auto){camAt(t);cam.position.copy(cp);ctl.t
   scrub.value=Math.round(t*10);timeEl.textContent=`${fmt(t)} / ${END} sn`;
   let si=0;STEPS.forEach((s,i)=>{if(t>=s.t)si=i});showStep(si);
   showProd(t);placeCals(t);
-  const wOn=t>=34&&t<39,cOn=t>=39&&t<44,mOn=t>=44;$('wd').style.display=wOn?'block':'none';$('calc').style.display=cOn?'block':'none';$('mslo').style.display=mOn?'block':'none';
-  const any=wOn||cOn||mOn,pl=$('plist');if(innerWidth>900){pl.style.display='';pl.style.opacity=any?'0':'1'}else{pl.style.opacity='1';pl.style.display=(innerWidth<=700&&any)?'none':''}
   R.render(S,cam);}
 window.__frameAt=x=>{play=false;frameAt(x)};
 function loop(now){
@@ -506,10 +403,6 @@ const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 setPlay(!rm);requestAnimationFrame(loop);
 }
 }
-</script>
-<script>
-{const b=document.getElementById('dl');
- (()=>{b.hidden=false;b.addEventListener('click',()=>{const a=document.createElement('a');a.href='video.mp4';a.download='Tek-rulo-20t-20DC.mp4';document.body.appendChild(a);a.click();a.remove();});})();}
 </script>
 </body>
 </html>

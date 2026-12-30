@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trafo Lowbed Lashing Animasyonu</title>
-<meta name="claude:search" content="Trafo lowbed lashing simülasyonu: 44 tonluk trafonun lowbed üzerine yüklenip kauçuk, 4 zincir ve 4 tokalı polyester kolon ile bağlanmasını adım adım gösteren, döndürülebilen 3D animasyon. Hesap sonuçları ve malzeme tablosu içerir.">
+<meta name="claude:search" content="Trafo lowbed lashing simülasyonu: trafonun lowbed üzerine yüklenip kauçuk, 4 zincir ve 4 tokalı polyester kolon ile bağlanmasını adım adım gösteren, döndürülebilen 3D animasyon.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
 <style>
@@ -40,10 +40,9 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
     <div class="logo" role="img" aria-label="KARADAĞ Lashing Services"></div>
     <div>
       <h1>Trafo: <span>lowbed</span> lashing</h1>
-      <p>44 t trafo, 7,32 × 2,30 × 3,85 m. Altında kauçuk, B ve C noktalarından 4 zincir ve 4 tokalı polyester kolon. Yüklemeden hesap sonuçlarına kadar 11 adım. Sahneyi sürükleyerek döndürebilir, adımlara tıklayarak atlayabilirsin.</p>
     </div>
   </div>
-  <div class="legend"><span><i style="background:#6d8a64"></i>Lowbed</span><span><i style="background:#141414"></i>Kauçuk</span><span><i style="background:#24282c"></i>Zincir</span><span><i style="background:#c4161c"></i>Zincir gerdirici</span><span><i style="background:var(--strap)"></i>Polyester kolon</span><span><i style="background:#f2c200"></i>Bağlantı / kaldırma noktası, ağırlık merkezi</span></div>
+  <div class="legend"><span><i style="background:#6d8a64"></i>Lowbed</span><span><i style="background:#141414"></i>Kauçuk</span><span><i style="background:#24282c"></i>Zincir</span><span><i style="background:#c4161c"></i>Zincir gerdirici</span><span><i style="background:var(--strap)"></i>Polyester kolon</span><span><i style="background:#f2c200"></i>Bağlantı / kaldırma noktası</span></div>
 </header>
 
 <style>
@@ -53,7 +52,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .badge{position:absolute;left:14px;top:14px;background:rgba(19,21,23,.84);color:#fff;padding:8px 14px;border-radius:10px;pointer-events:none}
 .badge b{font:700 13px/1 "Barlow Condensed",sans-serif;color:#7fd3ff;letter-spacing:.02em;display:block;margin-bottom:4px}
 .badge span{font:600 clamp(17px,2.2vw,22px)/1.1 "Barlow Condensed",sans-serif}
-.badge em{display:block;font-style:normal;font-size:14px;color:#ffd27a;margin-top:6px}
+
 .slogo{position:absolute;right:14px;bottom:14px;width:150px;height:62px;padding:6px 10px;box-shadow:0 2px 10px rgba(0,0,0,.15);pointer-events:none}
 .recam{position:absolute;left:14px;bottom:14px;background:rgba(19,21,23,.84);color:#fff;border:0;border-radius:10px;padding:0 14px;height:44px;font-size:14px;display:none}
 .msg{position:absolute;inset:0;display:grid;place-items:center;color:#2a2d30;font-weight:500;text-align:center;padding:20px}
@@ -67,21 +66,9 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .plist li::before{counter-increment:p;content:counter(p);flex:none;width:20px;height:20px;border-radius:50%;background:#3a3e42;display:grid;place-items:center;font:700 12px/1 "Barlow Condensed",sans-serif}
 .plist li.u{opacity:1}.plist li.c::before{background:var(--strap)}
 .plist li small{display:block;color:#b9bdc1;font-size:12px}
-.ovl{position:absolute;background:rgba(19,21,23,.92);color:#fff;border-radius:14px;padding:16px 18px;display:none;overflow:auto}
-.ovl h3{font-size:22px;margin-bottom:4px}.ovl p{margin:0 0 10px;font-size:13px;color:#c3c7cb}
-.ovl table{width:100%;border-collapse:collapse;font-size:14px}
-.ovl th{font:600 12px/1.2 Barlow,sans-serif;color:#9ea3a8;text-align:left;padding:4px 6px}
-.ovl td{padding:6px 6px;border-top:1px solid #383c40;vertical-align:top}
-.calc{left:14px;top:94px;width:min(380px,calc(100% - 28px));max-height:calc(clamp(400px,66vh,740px) - 106px)}.calc td{padding:3px 6px}.calc dl{margin-bottom:6px}
-.calc dl{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0 0 12px;font-size:13px}
-.calc dt{color:#9ea3a8}.calc dd{margin:0;font-weight:600}
-.calc td.n{text-align:right;font-variant-numeric:tabular-nums}
-.pass{display:inline-block;background:rgba(31,174,106,.18);color:#5fe0a0;border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600}
-.mslo{top:104px;left:50%;transform:translateX(-50%);width:min(700px,calc(100% - 28px));max-height:calc(clamp(400px,66vh,740px) - 118px)}.mslo td{padding:4px 6px}
-.mslo td:last-child{text-align:right;font-weight:600;color:#ffb184;white-space:nowrap}
 @media(max-width:900px){.plist{position:static;width:auto;margin-top:10px;background:var(--panel);color:var(--ink);border:1px solid var(--line)}.plist h3{color:var(--brand)}.plist ol{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}.plist li small{color:var(--mut)}.plist li::before{background:var(--line);color:var(--ink)}.plist li.c::before{color:#fff}.badge{max-width:calc(100% - 28px)}.slogo{width:110px;height:46px}}
 @media(min-width:901px){.badge{max-width:calc(100% - 300px)}}
-@media(max-width:700px){.ovl{position:static;transform:none;width:auto;max-height:none;margin-top:10px;border-radius:12px}.mslo td:nth-child(2){display:none}.cal{font-size:12px;padding:5px 8px 5px 18px}.badge{padding:7px 11px}.badge span{font-size:17px}.badge em{font-size:13px}.ovl h3{font-size:20px}.calc dl{grid-template-columns:1fr}.calc dd{margin-bottom:4px}}
+@media(max-width:700px){.cal{font-size:12px;padding:5px 8px 5px 18px}.badge{padding:7px 11px}.badge span{font-size:17px}}
 .bar{display:flex;align-items:center;gap:12px;padding:10px 4px 0;flex-wrap:wrap}
 .play{width:48px;height:48px;border-radius:50%;border:0;background:var(--strap);color:#fff;display:grid;place-items:center;flex:none}
 .play svg{width:20px;height:20px}
@@ -94,19 +81,17 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
   <div class="stage" id="stage">
     <canvas id="cv" aria-label="3D lashing animasyonu"></canvas>
     <div class="msg" id="msg">3D sahne yükleniyor…</div>
-    <div class="badge" id="badge"><b id="bNo">Adım 1 / 11</b><span id="bTitle">Trafo sevkiyata hazır</span><em>Yük: trafo, 44 t · 7,32 × 2,30 × 3,85 m</em></div>
+    <div class="badge" id="badge"><b id="bNo">Adım 1 / 9</b><span id="bTitle">Trafo sevkiyata hazır</span></div>
     <div id="cals"></div>
     <div class="logo slogo" aria-hidden="true"></div>
     <button class="recam" id="recam">Otomatik kameraya dön</button>
   </div>
   <div class="bar">
     <button class="play" id="play" aria-label="Oynat"><svg id="pIco" viewBox="0 0 20 20" fill="currentColor"><path d="M5 3l12 7-12 7z"/></svg></button>
-    <input class="scrub" id="scrub" type="range" min="0" max="570" value="0" aria-label="Zaman çizelgesi">
-    <span class="time" id="time">0,0 / 57 sn</span>
+    <input class="scrub" id="scrub" type="range" min="0" max="450" value="0" aria-label="Zaman çizelgesi">
+    <span class="time" id="time">0,0 / 45 sn</span>
     <select class="spd" id="spd" aria-label="Hız"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
   </div>
-  <div class="ovl calc" id="calc"><h3>Lashing hesabı</h3><p>Kuvvet analizi sonuçları (kN), hesap aracından</p><dl id="cIn"></dl><table><thead><tr><th>Yön</th><th style="text-align:right">Kayma SF</th><th style="text-align:right">Devrilme SF</th><th>Durum</th></tr></thead><tbody id="cRes"></tbody></table></div>
-  <div class="ovl mslo" id="mslo"><h3>Kullanılan malzemeler ve MSL değerleri</h3><p>Yük: trafo, 44 t · 7320×2300×3850 mm · 4 zincir, 4 polyester kolon, 4 toka</p><table><tbody id="mslRows"></tbody></table><p style="margin:10px 0 0">Zincir, gerdirici ve lowbed halkası değerleri künye / etiketten yazılacak.</p></div>
   <aside class="plist" id="plist"><h3>Kullanılan malzemeler (sırasıyla)</h3><ol id="pl"></ol></aside>
   </div>
 
@@ -128,10 +113,6 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
 .card ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
 .card li{padding-left:22px;position:relative}
 .card li::before{content:"";position:absolute;left:0;top:.5em;width:10px;height:10px;border-radius:2px;background:var(--strap)}
-.spec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
-.spec div{font-size:13px;color:var(--mut)}
-.spec b{display:block;font:700 24px/1.1 "Barlow Condensed",sans-serif;color:var(--ink)}
-.note{font-size:13px;color:var(--mut);margin-top:16px}
 @media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.card{order:-1}}
 </style>
 <section class="band">
@@ -141,45 +122,8 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
       <h2 id="cTitle"></h2>
       <p id="cDesc"></p>
       <ul id="cPts"></ul>
-      <div class="spec">
-        <div><b>44 t</b>trafo, 7,32 m boy</div>
-        <div><b>1,13</b>en düşük kayma SF (ileri)</div>
-        <div><b>4 + 4</b>zincir + tokalı polyester kolon</div>
-      </div>
-      <p class="note">Yük ölçüsü, ağırlığı, ağırlık merkezi ve hesap sonuçları verilen bilgilerdir. Trafonun şekli, B ve C noktalarının yeri ve zincir hatları çizimden yaklaşık alınmıştır. Lowbed ölçüleri (taban 0,90 m, en 2,80 m, 4 dingil), kolonların çapraz düzeni ve radyatör tarafının öne bakması gösterim içindir; gerçek araca göre kontrol edilmelidir.</p>
     </article>
   </div>
-</section>
-
-<style>
-.mt{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line)}
-.mt th,.mt td{padding:11px 12px;text-align:left;border-top:1px solid var(--line);vertical-align:top}
-.mt th{font:700 15px/1.2 "Barlow Condensed",sans-serif;border-top:0;background:light-dark(#f4f6f8,#24282c)}
-.mt td.v{font-weight:600;white-space:nowrap;color:light-dark(#b43d0c,#ffb184)}
-.mt td.r{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
-.mt td.n{color:var(--mut);font-size:14px}
-.mt .ok{color:var(--ok);font-weight:600}
-.sec h2{font-size:clamp(26px,3vw,34px);margin-bottom:6px}.sec>p{margin:0 0 16px;color:var(--mut);max-width:75ch}
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(16px,3vw,36px);align-items:start}
-.kv{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
-.kv dt{color:var(--mut)}.kv dd{margin:0;font-weight:600}
-@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.mt{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-7.8em;color:var(--mut);font-weight:500}.mt td.v{white-space:normal}.mt.stack td{text-align:start}.res th,.res td{padding:9px 7px}.kv{grid-template-columns:1fr;gap:2px}.kv dd{margin-bottom:8px}.spec{grid-template-columns:repeat(2,minmax(0,1fr))}.spec b{font-size:21px}.hd .logo{width:160px;height:70px}}
-</style>
-<section class="band sec" style="padding-top:0">
-  <h2>Lashing hesabı</h2>
-  <p>Hesap aracındaki girdiler ve kuvvet analizi sonuçları. Dört yönde de kayma ve devrilme kontrolü geçti. En düşük güvenlik faktörü ileri yönde kaymada, 1,13; geri, sağ ve sol yönde 1,81. Devrilme riski yok (∞).</p>
-  <div class="two">
-    <dl class="kv" id="kIn"></dl>
-    <table class="mt res"><thead><tr><th>Yön</th><th>Net kayma SF</th><th>Durum</th><th>Net devrilme SF</th><th>Durum</th></tr></thead><tbody id="kRes"></tbody></table>
-  </div>
-</section>
-
-<section class="band sec" style="padding-top:0">
-  <h2>Malzemeler ve MSL değerleri</h2>
-  <p>Kullanım sırasına göre. MSL (Maximum Securing Load): CSS Kodu Ek 13'e göre halka, kilit ve toka gibi çelik parçalarda kopma yükünün %50'si alınır. Kaldırma ekipmanı MSL ile değil, WLL ile seçilir.</p>
-  <table class="mt stack"><thead><tr><th>#</th><th>Malzeme</th><th>Adet</th><th>MSL / değer</th><th>Not</th></tr></thead><tbody id="mtb"></tbody></table>
-  <p class="note">Bir bağlantının değeri, zincirdeki en düşük değer ile sınırlıdır. Polyester kolon MSL 10.000 daN, toka BS 31 ton (MSL ≈ 15.200 daN); lashing zinciri, gerdirici ve lowbed halkasının değeri künye veya etiketten okunup bu tabloya işlenmelidir. Hesap sonuçları hesap aracındaki gibi gösterilmiştir.</p>
 </section>
 
 <script>
@@ -190,30 +134,25 @@ window.addEventListener('error',e=>{const s=document.getElementById('stage');if(
 <script>
 {
 const STEPS=[
- {t:0,title:"Trafo sevkiyata hazır",desc:"Buşingleri takılı trafo. İki ucunda radyatörü ve pano tarafını koruyan çelik çerçeveler var. Ağırlık merkezi yükün tam ortasında.",pts:["Ölçü 7,32 × 2,30 × 3,85 m, ağırlık 44 t","Ağırlık merkezi: 3,66 / 1,15 / 1,925 m (boy / en / yükseklik)","Her yan yüzde iki lashing noktası var: B ve C"]},
- {t:4,title:"Kauçuk yerleştirme",desc:"Lowbed tabanı temizlenir, trafo tabanının oturacağı iki hatta kauçuk (kaymaz mat) serilir.",pts:["8 parça, iki sıra","Taban kuru, yağsız ve temiz olmalı","Hesapta kullanılan değer: statik μ 0,6"]},
- {t:8,title:"Vinçle yükleme",desc:"Trafo, kapak üstündeki 4 kaldırma kulağından spreader ile kaldırılır ve kauçukların üzerine indirilir.",pts:["Sapanlar spreader'dan dik iner, buşinglere değmez","Kaldırma ekipmanının WLL değeri ≥ 44 t","Trafo tabanı tamamen kauçuğa oturur, çelik çeliğe değmez"]},
- {t:16,title:"Bağlantı noktaları: B ve C",desc:"Zincir ve kolonlar yalnızca çizimde işaretli B ve C noktalarına bağlanır. Radyatöre, uç çerçevelere ve borulara bağlama yapılmaz.",pts:["Her yanda B ve C, toplam 4 nokta","Her noktaya 1 zincir ve 1 polyester kolon","Kilitler takılmadan önce kaynak ve plaka gözle kontrol edilir"]},
- {t:20,title:"4 zincir ile direkt lashing",desc:"Çizimdeki kırmızı hatlar: B noktasından öne, C noktasından arkaya, lowbed kenarındaki halkalara birer zincir iner.",pts:["Her yanda 2, toplam 4 zincir","B zincirleri geriye, C zincirleri ileriye kaymayı tutar","Zincir bükülmeden ve düğümsüz çekilir"]},
- {t:26,title:"Zincirlerin gerdirilmesi",desc:"Zincirler gerdirici ile sırayla, karşılıklı olarak gerdirilir. Boşluk kalmayana kadar eşit gerginliğe getirilir.",pts:["Her zincirde 1 gerdirici","Gerdirici kolu emniyete alınır","Zincir boyaya veya boruya sürtmemeli"]},
- {t:30,title:"4 polyester kolon ile çapraz lashing",desc:"B noktasından arkadaki, C noktasından öndeki halkaya birer polyester kolon çekilir; iki yanda da X oluşur.",pts:["Her yanda 2, toplam 4 polyester kolon, MSL 10.000 daN","Zincirlerle ters yönde çalışır, ileri-geri tutuşu dengeler","Her kolon ayrı halkaya bağlanır"]},
- {t:35,title:"Toka ile gerdirme",desc:"Cırcır kullanılmaz: kolon, forced lashing toka içinden geçirilip gerdirilir ve toka kolonu kilitler.",pts:["4 toka, BS 31 ton (MSL ≈ 15.200 daN)","Karşılıklı kolonlar eşit gerginliğe getirilir","Kolon ucu toplanıp sabitlenir"]},
- {t:39,title:"Sevke hazır",desc:"Kauçuk, 4 zincir ve 4 tokalı polyester kolon ile trafo yola hazır. Yoldan toplam yükseklik, 0,90 m lowbed tabanı varsayımıyla ≈ 4,8 m olur.",pts:["Yükseklik ve ağırlık için güzergâh gabarisi ve özel yük taşıma izni kontrol edilir","İlk kilometrelerden sonra ve her molada gerginlik yeniden kontrol edilir","Bağlama düzeninin fotoğrafı çekilir"]},
- {t:45,title:"Lashing hesabı",desc:"Hesap aracı: kara taşıması, lowbed, kaymaz mat (statik μ 0,6). Dört yönde de kayma ve devrilme kontrolü geçti.",pts:["Kayma SF: ileri 1,13; geri, sağ ve sol 1,81","Devrilme SF: dört yönde ∞","En kritik yön ileri (ani fren): gerginlik kontrolü bu yüzden önemli"]},
- {t:51,title:"Malzemeler ve MSL değerleri",desc:"Yükleme ve lashing sırasında kullanılan malzemeler, kullanım sırasına göre.",pts:["Polyester kolon MSL 10.000 daN; toka BS 31 ton × %50 = 15,5 ton ≈ 15.200 daN","Kauçuk: MSL yok, μ 0,6","Zincir, gerdirici ve lowbed halkası: etiketteki LC / MSL değeri yazılacak"]}
+ {t:0,title:"Trafo sevkiyata hazır",desc:"Trafo yükleme öncesi kontrol edilir. Her yan yüzde iki bağlantı noktası var: B ve C.",pts:["Buşingler takılı","Uçlarda koruyucu çelik çerçeve","Her yanda iki bağlantı noktası"]},
+ {t:4,title:"Kauçuk yerleştirme",desc:"Lowbed tabanı temizlenir, trafo tabanının oturacağı iki hatta kauçuk serilir.",pts:["8 parça, iki sıra","Taban kuru, yağsız ve temiz","Yük ile taban arasındaki tutunmayı artırır"]},
+ {t:8,title:"Vinçle yükleme",desc:"Trafo, kapak üstündeki 4 kaldırma kulağından spreader ile kaldırılır ve kauçukların üzerine indirilir.",pts:["Sapanlar buşinglere değmez","Dört noktadan dengeli kaldırma","Trafo tabanı tamamen kauçuğa oturur"]},
+ {t:16,title:"Bağlantı noktaları: B ve C",desc:"Zincir ve kolonlar yalnızca B ve C noktalarına bağlanır. Radyatöre ve borulara bağlama yapılmaz.",pts:["Her yanda B ve C, toplam 4 nokta","Her noktaya 1 zincir ve 1 polyester kolon","Bağlantı noktaları gözle kontrol edilir"]},
+ {t:20,title:"4 zincir ile direkt lashing",desc:"B noktasından öne, C noktasından arkaya, lowbed kenarındaki halkalara birer zincir iner.",pts:["Her yanda 2, toplam 4 zincir","İleri ve geri kaymayı tutar","Zincir bükülmeden çekilir"]},
+ {t:26,title:"Zincirlerin gerdirilmesi",desc:"Zincirler gerdirici ile sırayla, karşılıklı olarak eşit gerginliğe getirilir.",pts:["Her zincirde 1 gerdirici","Gerdirici kolu emniyete alınır","Zincir boyaya veya boruya sürtmez"]},
+ {t:30,title:"4 polyester kolon ile çapraz lashing",desc:"B noktasından arkadaki, C noktasından öndeki halkaya birer polyester kolon çekilir; iki yanda da X oluşur.",pts:["Her yanda 2, toplam 4 polyester kolon","Zincirlerle ters yönde çalışır","Her kolon ayrı halkaya bağlanır"]},
+ {t:35,title:"Toka ile gerdirme",desc:"Kolon, forced lashing toka içinden geçirilip gerdirilir ve kilitlenir.",pts:["4 forced lashing toka","Karşılıklı kolonlar eşit gerginliğe getirilir","Kolon ucu toplanıp sabitlenir"]},
+ {t:39,title:"Sevke hazır",desc:"Kauçuk, 4 zincir ve 4 tokalı polyester kolon ile trafo yola hazır.",pts:["Dört yönde bağlantı","Yol boyunca molalarda gerginlik kontrol edilir","Bağlama düzeni fotoğraflanır"]}
 ];
 const PROD=[
- {t:4,n:"Kauçuk (kaymaz mat)",q:"8 parça",v:"μ 0,6",note:"MSL yok; hesapta statik μ 0,6 kullanıldı"},
- {t:8,n:"Mobil vinç, spreader, 4 sapan, kilit",q:"1 takım",v:"WLL ≥ 44 t",note:"Kaldırma ekipmanı; MSL değil WLL ile seçilir"},
- {t:20,n:"Lowbed lashing halkası",q:"8 bağlantı",v:"etiketten",note:"Değer dorse etiketinden kontrol edilir"},
- {t:20,n:"Lashing zinciri",q:"4",v:"etiketten",note:"B ve C noktalarından direkt; LC / MSL zincir künyesinden alınır"},
- {t:26,n:"Zincir gerdirici",q:"4",v:"etiketten",note:"Zincirle aynı veya daha yüksek LC / MSL olmalı"},
- {t:30,n:"Polyester kolon",q:"4",v:"MSL 10.000 daN",note:"B ve C noktalarından çapraz"},
- {t:35,n:"Forced lashing toka",q:"4",v:"BS 31 t · MSL ≈ 15.200 daN",note:"BS 31 ton × %50 = 15,5 ton (CSS Kodu Ek 13)"}
+ {t:4,n:"Kauçuk (kaymaz mat)",q:"8 parça"},
+ {t:8,n:"Mobil vinç, spreader, 4 sapan, kilit",q:"1 takım"},
+ {t:20,n:"Lashing zinciri",q:"4 adet"},
+ {t:26,n:"Zincir gerdirici",q:"4 adet"},
+ {t:30,n:"Polyester kolon",q:"4 adet"},
+ {t:35,n:"Forced lashing toka",q:"4 adet"}
 ];
-const CIN=[["Ağırlık","44 t"],["Taşıma modu","Kara"],["Taşıma ünitesi","Lowbed"],["Sürtünme yüzeyi","Kaymaz mat, statik μ 0,6"],["Yük ölçüsü (L × W × H)","7,32 × 2,3 × 3,85 m"],["Ağırlık merkezi (L / W / H)","3,66 / 1,15 / 1,925 m"]];
-const CRES=[["İleri","1,13","∞"],["Geri","1,81","∞"],["Sağ","1,81","∞"],["Sol","1,81","∞"]];
-const END=57;
+const END=45;
 const $=id=>document.getElementById(id);
 const stepsEl=$('steps');
 stepsEl.innerHTML=STEPS.map((s,i)=>`<li><button data-i="${i}"><span class="n">${i+1}</span><span class="tt">${s.title}</span><span class="ts">${s.t} sn</span></button></li>`).join('');
@@ -227,15 +166,8 @@ function showStep(i){
   btns.forEach((b,k)=>{b.classList.toggle('on',k===i);b.classList.toggle('done',k<i)});
 }
 showStep(0);
-$('pl').innerHTML=PROD.map(p=>`<li><span>${p.n}<small>${p.q} · ${p.v}</small></span></li>`).join('');
+$('pl').innerHTML=PROD.map(p=>`<li><span>${p.n}<small>${p.q}</small></span></li>`).join('');
 const pls=[...$('pl').children];
-$('mslRows').innerHTML=PROD.map((p,i)=>`<tr><td>${i+1}. ${p.n}</td><td>${p.q}</td><td>${p.v}</td></tr>`).join('');
-$('mtb').innerHTML=PROD.map((p,i)=>`<tr><td>${i+1}</td><td>${p.n}</td><td>${p.q}</td><td class="v">${p.v}</td><td class="n">${p.note}</td></tr>`).join('');
-const dl=CIN.map(c=>`<dt>${c[0]}</dt><dd>${c[1]}</dd>`).join('');
-$('cIn').innerHTML=dl;$('kIn').innerHTML=dl;
-$('cRes').innerHTML=CRES.map(r=>`<tr><td>${r[0]}</td><td class="n">${r[1]}</td><td class="n">${r[2]}</td><td><span class="pass">Geçti</span></td></tr>`).join('');
-$('kRes').innerHTML=CRES.map(r=>`<tr><td>${r[0]}</td><td class="r">${r[1]}</td><td class="ok">Geçti</td><td class="r">${r[2]}</td><td class="ok">Geçti</td></tr>`).join('');
-for(const c of document.querySelectorAll('.stack td')){const i=[...c.parentNode.children].indexOf(c);c.dataset.l=c.closest('table').rows[0].cells[i].textContent}
 let lastP=-2;
 function showProd(t){let c=-1;PROD.forEach((p,i)=>{if(t>=p.t)c=i});if(c===lastP)return;lastP=c;pls.forEach((l,i)=>{l.classList.toggle('u',i<=c);l.classList.toggle('c',i===c)})}
 
@@ -369,9 +301,6 @@ vc(0.09,0.03,M(0xf7f7f3),2.07,2.15,-0.45,'x',20);vc(0.05,0.3,mMetal,1.98,0.45,-0
 const PB=-1.6,PC=1.15,PY=2.47,pts4=[];
 [1,-1].forEach(s=>[PB,PC].forEach(x=>{vb(0.26,0.34,0.03,mRib,x,PY,s*(TZ+0.1));vc(0.07,0.12,mLug,x,PY,s*(TZ+0.15));vb(0.19,0.25,0.025,mLug,x,PY,s*(CW/2-0.0125));pts4.push(new T.Vector3(x,V(PY),s*CW/2))}));
 
-// ağırlık merkezi işareti
-const COG=new T.Vector3(0,V(1.925),0),cgM=new T.Group();cgM.position.copy(COG);VG.add(cgM);
-{const a=new T.Mesh(new T.SphereGeometry(0.15,24,16),new T.MeshBasicMaterial({color:0xf2c200,depthTest:false}));a.renderOrder=10;cgM.add(a);const b=new T.Mesh(new T.SphereGeometry(0.075,16,12),new T.MeshBasicMaterial({color:0x111111,depthTest:false}));b.renderOrder=11;cgM.add(b)}
 
 // vinç kancası, spreader, sapanlar
 const HK=new T.Group();S.add(HK);box(0.5,0.55,0.32,M(0xe0b21c,{roughness:.5}),0,0.28,0,HK);
@@ -411,28 +340,18 @@ const CHN=[],KOL=[];
   KOL.push(strap(at(PB,0.07,0.035),ring('kb',s)),strap(at(PC,-0.07,0),ring('kc',s)))});
 
 // yön okları (ileri = −x)
-const AY=COG.y,arrows=[];
-[[[-CL/2-0.3,AY+1.1,0],[-1,0,0]],[[CL/2+0.3,AY,0],[1,0,0]],[[0,AY,-CW/2-0.4],[0,0,-1]],[[0,AY,CW/2+0.4],[0,0,1]]].forEach(([o,d])=>{const a=new T.ArrowHelper(new T.Vector3(...d),new T.Vector3(...o),1.4,0x1fae6a,0.4,0.25);a.visible=false;S.add(a);arrows.push(a)});
 
 S.traverse(o=>{if(o.isMesh&&o!==gr&&o.renderOrder<9){o.castShadow=true;o.receiveShadow=true}});
 
 // zaman çizelgesi
 const cl=x=>Math.min(1,Math.max(0,x)),ease=x=>x*x*(3-2*x),seg=(t,a,b)=>ease(cl((t-a)/(b-a)));
-const KF=[[0,[-5.5,6.2,20],[0,1.6,7]],[3.4,[4.5,5.6,20.5],[0,1.6,7.5]],
- [4.6,[-3.5,5.2,6],[0,0.8,0]],[7.4,[2.5,5.0,6.2],[0,0.8,0]],
- [9,[-10,8.5,23],[-0.5,3.4,4.5]],[13.4,[-9,7.5,16],[-0.5,2.8,1.5]],[15.6,[-6.5,4.4,11.5],[0,2.4,0]],
- [16.8,[-2.6,4.0,5.6],[-0.9,3.1,1]],[18.2,[0.2,3.9,5.6],[0.2,3.1,1]],[19.8,[2.6,4.0,5.6],[0.5,3.1,1]],
- [21,[-5.6,3.3,7.6],[-1.6,1.9,0.9]],[22.8,[4.4,3.1,8],[1,1.9,0.9]],[24.4,[4.6,4.6,-8.2],[0,1.9,0]],[25.7,[-4.6,4.4,-8.4],[0,1.9,0]],
- [27,[-4.6,2.3,4.4],[-2.6,1.7,1.2]],[29.4,[-4.0,2.2,4.4],[-2.5,1.7,1.2]],
- [30.8,[-1.4,3.2,8.4],[-0.2,2,0.9]],[32.8,[1.2,3.2,8.4],[-0.2,2,0.9]],[34.4,[2,3.6,-8.6],[-0.2,2,0]],
- [35.8,[2.0,1.7,4.2],[0.8,1.6,1.3]],[38.4,[1.6,1.7,4.1],[0.8,1.6,1.3]],
- [40.4,[-14,7.5,20],[-3.4,1.8,0]],[44.4,[9,6.4,17],[-1.6,1.8,0]],
- [45.8,[-0.8,9.5,13.5],[-0.8,1.7,0]],[50.6,[-0.8,9.5,13.5],[-0.8,1.7,0]],
- [53,[14,6.8,11],[0,1.8,0]],[57,[12,7.8,-13],[0,1.8,0]]];
+const KF=[[0,[-5.5,6.2,20],[0,1.6,7]],[3.4,[4.5,5.6,20.5],[0,1.6,7.5]],[4.6,[-3.5,5.2,6],[0,0.8,0]],[7.4,[2.5,5.0,6.2],[0,0.8,0]],[9,[-10,8.5,23],[-0.5,3.4,4.5]],[13.4,[-9,7.5,16],[-0.5,2.8,1.5]],
+ [15.6,[-6.5,4.4,11.5],[0,2.4,0]],[16.8,[-2.6,4.0,5.6],[-0.9,3.1,1]],[18.2,[0.2,3.9,5.6],[0.2,3.1,1]],[19.8,[2.6,4.0,5.6],[0.5,3.1,1]],[21,[-5.6,3.3,7.6],[-1.6,1.9,0.9]],[22.8,[4.4,3.1,8],[1,1.9,0.9]],
+ [24.4,[4.6,4.6,-8.2],[0,1.9,0]],[25.7,[-4.6,4.4,-8.4],[0,1.9,0]],[27,[-4.6,2.3,4.4],[-2.6,1.7,1.2]],[29.4,[-4.0,2.2,4.4],[-2.5,1.7,1.2]],[30.8,[-1.4,3.2,8.4],[-0.2,2,0.9]],[32.8,[1.2,3.2,8.4],[-0.2,2,0.9]],
+ [34.4,[2,3.6,-8.6],[-0.2,2,0]],[35.8,[2.0,1.7,4.2],[0.8,1.6,1.3]],[38.4,[1.6,1.7,4.1],[0.8,1.6,1.3]],[40.4,[-14,7.5,20],[-3.4,1.8,0]],[44.4,[9,6.4,17],[-1.6,1.8,0]]];
 const cp=new T.Vector3(),ctg=new T.Vector3(),tmp=new T.Vector3();
 function camAt(t){let i=0;while(i<KF.length-2&&t>KF[i+1][0])i++;const a=KF[i],b=KF[i+1],k=ease(cl((t-a[0])/(b[0]-a[0])));
   cp.fromArray(a[1]).lerp(tmp.fromArray(b[1]),k);ctg.fromArray(a[2]).lerp(tmp.fromArray(b[2]),k);
-  if(innerWidth<=700){const d=0.6*seg(t,44.5,45.6)*(1-seg(t,50.6,52));cp.x+=d;ctg.x+=d}
   const f=Math.max(1,1.45/cam.aspect);cp.sub(ctg).multiplyScalar(f).add(ctg);}
 
 const L0=8,L1=16,LH=2.6,Z0=8.5;
@@ -453,8 +372,6 @@ function apply(t){
   CHN.forEach((c,i)=>{const a=20.6+i*1.2;c.set(cl((t-a)/1.1),1-seg(t,26.8+i*0.55,27.6+i*0.55),t>=a-0.3)});
   KOL.forEach((s,i)=>{const a=30.8+i*0.95,k=cl((t-a)/0.9);s.g.visible=k>0;s.band.scale.y=Math.max(0.001,s.len*k);s.r.visible=k>s.bk;
     const h=cl((t-35.6-i*0.55)/0.8);s.mat.color.copy(SL).lerp(TN,h);s.r.scale.setScalar(1+((h>0&&h<1)?0.35*Math.sin(h*Math.PI):0))});
-  const ak=seg(t,45,46),aOn=t>=45&&t<51;arrows.forEach(a=>{a.visible=aOn;a.scale.setScalar(Math.max(0.001,ak))});
-  cgM.visible=t<3.9||(t>=45&&t<51);
 }
 let t=0,play=false,speed=1,auto=true,last=performance.now();
 const scrub=$('scrub'),timeEl=$('time'),recam=$('recam');
@@ -473,9 +390,8 @@ document.addEventListener('keydown',e=>{if(e.target.closest('input,select,button
 // 3D etiketler
 const tv=new T.Vector3();
 const CAL=[
- ['Trafo · 44 t · 7,32 × 2,30 × 3,85 m',()=>tv.set(-3.4,V(4.3),1).add(VG.position),0.4,3.8,''],
- ['Ağırlık merkezi · 3,66 / 1,15 / 1,925 m',()=>tv.copy(COG).add(VG.position).add(new T.Vector3(0.2,0,0)),0.6,3.8,'y'],
- ['Kauçuk (kaymaz mat) · μ 0,6',()=>tv.set(-0.46,DY+0.04,0.7),5.2,8,''],
+ ['Trafo',()=>tv.set(-3.4,V(4.3),1).add(VG.position),0.4,3.8,''],
+ ['Kauçuk (kaymaz mat)',()=>tv.set(-0.46,DY+0.04,0.7),5.2,8,''],
  ['Spreader + 4 sapan',()=>tv.copy(SPR.position).add(new T.Vector3(1.5,0.1,0)),9.6,14.6,''],
  ['Kapak üstü kaldırma kulakları',()=>tv.copy(liftPts[0]).add(VG.position),10.2,14.4,'y'],
  ['B noktası',()=>tv.copy(pts4[0]),16.6,20,'y'],
@@ -485,14 +401,10 @@ const CAL=[
  ['Diğer yanda aynı düzen',()=>tv.copy(CHN[2].at(0.4,0)),24.6,26,''],
  ['Zincir gerdirici',()=>tv.copy(CHN[0].g.position),27,30,''],
  ['Lowbed lashing halkası',()=>tv.copy(CHN[0].B),27.4,30,''],
- ['Polyester kolon · MSL 10.000 daN',()=>KOL[0].g.localToWorld(tv.set(0,KOL[0].len*0.3,0)),31.7,33.4,''],
+ ['Polyester kolon',()=>KOL[0].g.localToWorld(tv.set(0,KOL[0].len*0.3,0)),31.7,33.4,''],
  ['Çapraz (X) düzen',()=>KOL[1].g.localToWorld(tv.set(0,KOL[1].len*0.75,0)),32.6,33.4,''],
- ['Forced lashing toka · BS 31 ton',()=>KOL[0].g.localToWorld(tv.set(0,KOL[0].len*0.8,0)),35.9,38.8,''],
- ['4 zincir + 4 polyester kolon',()=>tv.copy(CHN[1].at(0.3,0)),40.6,44.6,''],
- ['İleri · kayma SF 1,13',()=>tv.set(-CL/2-1.9,AY+1.6,0),45.8,51,'y'],
- ['Geri · kayma SF 1,81',()=>tv.set(CL/2+0.4,AY-0.5,0),45.8,51,'g'],
- ['Sağ · kayma SF 1,81',()=>tv.set(-0.6,AY+2.0,-CW/2-1.8),45.8,51,'g'],
- ['Sol · kayma SF 1,81',()=>tv.set(0.1,AY-0.2,CW/2+1.8),45.8,51,'g']
+ ['Forced lashing toka',()=>KOL[0].g.localToWorld(tv.set(0,KOL[0].len*0.8,0)),35.9,38.8,''],
+ ['4 zincir + 4 polyester kolon',()=>tv.copy(CHN[1].at(0.3,0)),40.6,44.6,'']
 ];
 $('cals').innerHTML=CAL.map(c=>`<div class="cal ${c[4]}">${c[0]}</div>`).join('');
 const calEls=[...$('cals').children];
@@ -508,12 +420,10 @@ function frame(){
   apply(t);
   if(auto){camAt(t);cam.position.copy(cp);ctl.target.copy(ctg);cam.lookAt(ctg)}else ctl.update();
   // yan paneller sahneyi kapatmasın diye görüntüyü kaydır
-  {const w=stage.clientWidth,h=stage.clientHeight;if(innerWidth>900)cam.setViewOffset(w,h,w*(0.1-0.24*seg(t,45,45.8)*(1-seg(t,50.4,51))),0,w,h);else cam.clearViewOffset()}
+  {const w=stage.clientWidth,h=stage.clientHeight;if(innerWidth>900)cam.setViewOffset(w,h,w*0.1,0,w,h);else cam.clearViewOffset()}
   scrub.value=Math.round(t*10);timeEl.textContent=`${fmt(t)} / ${END} sn`;
   let si=0;STEPS.forEach((s,i)=>{if(t>=s.t)si=i});showStep(si);
   showProd(t);cam.updateMatrixWorld();placeCals(t);
-  const cOn=t>=45&&t<51,mOn=t>=51;$('calc').style.display=cOn?'block':'none';$('mslo').style.display=mOn?'block':'none';
-  const pl=$('plist');if(innerWidth>900){pl.style.display='';pl.style.opacity=(cOn||mOn)?'0':'1'}else{pl.style.opacity='1';pl.style.display=(innerWidth<=700&&(cOn||mOn))?'none':''}
   R.render(S,cam);
 }
 function loop(now){
