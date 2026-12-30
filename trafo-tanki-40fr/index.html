@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Trafo Tankı Flat Rack Lashing</title>
-<meta name="claude:search" content="3D lashing animasyonu: trafo tankının 40 ayak flat rack üzerine vinçle yüklenip ahşap takoz, polyester strap ve forced lashing toka ile bağlanması. Oynatıcı ve adım listesiyle ilerlenir, sahne döndürülebilir.">
-<meta name="description" content="Trafo tankının 40' flat rack'e yüklenip ahşap takoz ve polyester strap ile lashing'inin adım adım 3D animasyonu.">
+<meta name="claude:search" content="3D lashing animasyonu: trafo tankının 40 ayak flat rack üzerine vinçle yüklenip kaldırma noktalarından V bağlantı, polyester strap ve forced lashing toka ile bağlanması. Oynatıcı ve adım listesiyle ilerlenir, sahne döndürülebilir.">
+<meta name="description" content="Trafo tankının 40' flat rack'e yüklenip polyester strap ile lashing'inin adım adım 3D animasyonu.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
 <style>
@@ -46,7 +46,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
       <h1>Trafo tankı: <span>40' flat rack</span> lashing</h1>
     </div>
   </div>
-  <div class="legend"><span><i style="background:var(--mus)"></i>40' flat rack</span><span><i style="background:#8f999d"></i>Trafo tankı</span><span><i style="background:var(--strap)"></i>Polyester strap</span><span><i style="background:#141414"></i>Kaymaz mat</span><span><i style="background:#a77746"></i>Ahşap takoz</span><span><i style="background:#1f4fd1"></i>Strap cover</span></div>
+  <div class="legend"><span><i style="background:var(--mus)"></i>40' flat rack</span><span><i style="background:#8f999d"></i>Trafo tankı</span><span><i style="background:var(--strap)"></i>Polyester strap</span><span><i style="background:#141414"></i>Kaymaz mat</span><span><i style="background:#1f4fd1"></i>Strap cover</span></div>
 </header>
 
 <style>
@@ -85,15 +85,15 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid 
   <div class="stage" id="stage">
     <canvas id="cv" aria-label="3D lashing animasyonu"></canvas>
     <div class="msg" id="msg">3D sahne yükleniyor…</div>
-    <div class="badge" id="badge"><b id="bNo">Adım 1 / 10</b><span id="bTitle"></span></div>
+    <div class="badge" id="badge"><b id="bNo">Adım 1 / 9</b><span id="bTitle"></span></div>
     <div id="cals"></div>
     <div class="logo slogo" aria-hidden="true"></div>
     <button class="recam" id="recam">Otomatik kameraya dön</button>
   </div>
   <div class="bar">
     <button class="play" id="play" aria-label="Oynat"><svg id="pIco" viewBox="0 0 20 20" fill="currentColor"><path d="M5 3l12 7-12 7z"/></svg></button>
-    <input class="scrub" id="scrub" type="range" min="0" max="500" value="0" aria-label="Zaman çizelgesi">
-    <span class="time" id="time">0,0 / 50 sn</span>
+    <input class="scrub" id="scrub" type="range" min="0" max="440" value="0" aria-label="Zaman çizelgesi">
+    <span class="time" id="time">0,0 / 44 sn</span>
     <select class="spd" id="spd" aria-label="Hız"><option value="0.5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
   </div>
   <aside class="plist" id="plist"><h3>Kullanılan malzemeler (sırasıyla)</h3><ol id="pl"></ol></aside>
@@ -140,24 +140,22 @@ const STEPS=[
  {t:0,title:"Tank sevkiyata hazır",desc:"Trafo tankının flanş ve boru ağızları kapatılır, kaldırma ve bağlantı noktaları kontrol edilir.",pts:["Tüm açıklıklar kapalı","Boyalı yüzeyler korunur","Kaldırma noktaları ve kulaklar kontrol edilir"]},
  {t:4.5,title:"Kaymaz mat yerleştirme",desc:"40' flat rack'in ahşap tabanı temizlenir, tankın taban kızaklarının oturacağı hatlara kaymaz mat serilir.",pts:["Taban temiz ve kuru","Mat, kızakların altına gelir","Yük ile taban arasındaki tutunmayı artırır"]},
  {t:8,title:"Vinçle yükleme",desc:"Tank, spreader ile dört kaldırma noktasından kaldırılır ve flat rack'in ortasına, matların üzerine indirilir.",pts:["Dört noktadan dengeli kaldırma","Sapanlar borulara ve flanşlara değmez","Tank, rack eksenine ortalanır"]},
- {t:16,title:"Ahşap takoz ve destekler",desc:"Tankın iki ucu ile flat rack uç duvarları arasına kereste takoz ve boyuna destekler yerleştirilip tabana çivilenir.",pts:["Tankın ileri ve geri kaymasını sınırlar","Kuvvet uç duvarın alt bölümüne yayılır","Keresteler boşluksuz oturur"]},
- {t:21.5,title:"Kilit ve strap cover",desc:"Alt kulaklara ve uç nervürlerin deliklerine kilit takılır. Strapın sarıldığı kaldırma noktalarına strap cover konur.",pts:["Strap keskin deliğe doğrudan geçmez","Kilit pimleri emniyete alınır","Boya ve strap zarar görmez"]},
- {t:25,title:"Alt kulaklardan boyuna strap",desc:"Polyester straplar tankın dört alt köşe kulağından ileri ve geri yönde flat rack halkalarına bağlanır.",pts:["İki ileri, iki geri yönde","Düşük açı, kaymaya karşı en etkili hat","Ahşap takozla birlikte çalışır"]},
- {t:29,title:"Üst noktalardan çapraz strap",desc:"Straplar üstteki dört kaldırma noktasından çapraz inerek flat rack halkalarına bağlanır.",pts:["Tankın dört köşesinde birer bağlantı","Ağırlık merkezinin üstünden tutar","Devrilmeye karşı koruma"]},
- {t:33,title:"Uç yüzlerde çapraz bağlantı",desc:"Uç nervürlerden çıkan straplar tankın önünden çapraz geçip karşı yandaki halkaya iner. Her uçta bir X oluşur.",pts:["Her uçta 2, toplam 4 bağlantı","Sağa ve sola kaymayı önler","Straplar borulara değmez"]},
- {t:38.5,title:"Gerdirme ve tokalama",desc:"Straplar forced lashing toka içinden geçirilip gerdirilir ve kilitlenir. Karşılıklı bağlantılar sırayla eşit gerginliğe getirilir.",pts:["Toka altta, erişilebilir konumda","Tüm straplar eşit gerginlikte","Gerginlik son kez kontrol edilir"]},
- {t:43.5,title:"Sevke hazır",desc:"Trafo tankı 40' flat rack üzerinde ahşap takozla desteklenmiş, straplarla bağlanmış ve sevke hazır.",pts:["Toplam 12 bağlantı ve iki uçta takoz","Strap uçları sabitlenir","Bağlama düzeni fotoğraflanır"]}
+ {t:16,title:"Kilit ve strap cover",desc:"Alt kulaklara ve uç nervürlerin deliklerine kilit takılır. Strapın sarıldığı kaldırma noktalarına strap cover konur.",pts:["Strap keskin deliğe doğrudan geçmez","Kilit pimleri emniyete alınır","Boya ve strap zarar görmez"]},
+ {t:19.5,title:"Alt kulaklardan boyuna strap",desc:"Polyester straplar tankın dört alt köşe kulağından ileri ve geri yönde flat rack halkalarına bağlanır.",pts:["İki ileri, iki geri yönde","Düşük açı, kaymaya karşı en etkili hat","Karşılıklı çiftler birbirini dengeler"]},
+ {t:23.5,title:"Kaldırma noktalarından V bağlantı",desc:"Strap, üstteki kaldırma noktasının boynuna sarılır. İki kolu V şeklinde açılıp iki ayrı flat rack halkasına bağlanır.",pts:["Dört kaldırma noktasında birer V bağlantı","Ağırlık merkezinin üstünden tutar","Devrilmeye karşı koruma"]},
+ {t:27.5,title:"Uç yüzlerde çapraz bağlantı",desc:"Uç nervürlerden çıkan straplar tankın önünden çapraz geçip karşı yandaki halkaya iner. Her uçta bir X oluşur.",pts:["Her uçta 2, toplam 4 bağlantı","Sağa ve sola kaymayı önler","Straplar borulara değmez"]},
+ {t:33,title:"Gerdirme ve tokalama",desc:"Straplar forced lashing toka içinden geçirilip gerdirilir ve kilitlenir. Karşılıklı bağlantılar sırayla eşit gerginliğe getirilir.",pts:["Toka altta, erişilebilir konumda","Tüm straplar eşit gerginlikte","Gerginlik son kez kontrol edilir"]},
+ {t:38,title:"Sevke hazır",desc:"Trafo tankı 40' flat rack üzerinde kaldırma noktalarından V bağlantı ve straplarla bağlanmış ve sevke hazır.",pts:["Toplam 12 bağlantı, 4'ü V bağlantı","Strap uçları sabitlenir","Bağlama düzeni fotoğraflanır"]}
 ];
 const PROD=[
  {t:4.5,n:"Kaymaz mat",q:"8 parça"},
  {t:8,n:"Mobil vinç, spreader, sapan",q:"1 takım"},
- {t:16,n:"Ahşap takoz ve destek",q:"2 uçta"},
- {t:21.5,n:"Kilit",q:"8 adet"},
- {t:21.5,n:"Strap cover",q:"4 adet"},
- {t:25,n:"Polyester strap",q:"12 bağlantı"},
- {t:38.5,n:"Forced lashing toka",q:"12 adet"}
+ {t:16,n:"Kilit",q:"8 adet"},
+ {t:16,n:"Strap cover",q:"4 adet"},
+ {t:19.5,n:"Polyester strap",q:"12 bağlantı"},
+ {t:33,n:"Forced lashing toka",q:"12 adet"}
 ];
-const END=50;
+const END=44;
 const $=id=>document.getElementById(id);
 const stepsEl=$('steps');
 stepsEl.innerHTML=STEPS.map((s,i)=>`<li><button data-i="${i}"><span class="n">${i+1}</span><span class="tt">${s.title}</span><span class="ts">${s.t} sn</span></button></li>`).join('');
@@ -211,10 +209,10 @@ const LX=3.55,LY=0.36,LZ=1.56;                   // alt köşe kulağı deliği
 const TX=3.25,TY=4.02,TZ=1.6;                    // kaldırma muylusu
 const HY=3.55,HX=4.03;                           // uç nervür deliği
 const RZ=[-0.64,-0.11,0.42,0.93];                // uç nervürler
-const XA=5.3,XB=5.66,XC=[4.78,4.92];             // rack halkaları: alt kulak, muylu, uç çapraz
+const XA=5.3,XB=5.66,XV=4.45,XC=[4.78,4.92];             // rack halkaları: alt kulak, V bağlantının iki kolu, uç çapraz
 const rg=new T.TorusGeometry(0.06,0.014,8,20);
 const woods=[0x9a6b3e,0x8c5f35,0xa77746,0x7f5530,0x956838].map(c=>M(c,{roughness:.92}));
-const RINGX=s=>[-1,1].flatMap(e=>[XA,XB,XC[s*e>0?0:1]].map(x=>e*x));
+const RINGX=s=>[-1,1].flatMap(e=>[XA,XB,XV,XC[s*e>0?0:1]].map(x=>e*x));
 function buildRack(){
   const K=new T.Group();S.add(K);
   const BL=RL-0.36,bh=RH-0.12;
@@ -307,15 +305,6 @@ function buildTank(){
 }
 const SX=TX,SZ=BZ+0.27;
 const rack=buildRack(),tank=buildTank();
-// ahşap takoz: tank ucu ile uç duvar arasında enine kiriş, boyuna destek, dikme
-const chocks=[];
-[-1,1].forEach(e=>{const B=(w,h,d,x,y,z)=>{const m=box(w,h,d,woods[chocks.length%5],e*x,DY+y,z);chocks.push(m)};
-  const a=EX+0.003,w=EI-0.003,q=0.18;
-  B(q,q,2.0,a+q/2,q/2,0);B(q,q,2.0,a+q/2,q*1.5,0);
-  B(q,q,1.9,w-q/2,q/2,0);B(q,q,1.9,w-q/2,q*1.5,0);
-  [-0.8,0,0.8].forEach(z=>B(w-a-2*q,q,q,(a+w)/2,q*1.5,z));
-  [-0.8,0,0.8].forEach(z=>B(0.5,q,q,(a+w)/2,q/2,z));
-});
 
 // kaldırma: kanca, spreader çerçevesi, sapanlar
 const HK=new T.Group();S.add(HK);
@@ -353,14 +342,13 @@ function shackle(p,dir,ax){const g=new T.Group();g.position.copy(p);const y=dir.
   const la=V(e*LX,CY+LY,s*LZ),lb=V(e*XA,RINGY+0.05,s*RINGZ),ld=lb.clone().sub(la).normalize();
   shackle(la,ld,V(0,1,0));
   let st=strap([lb,la.clone().add(ld.clone().multiplyScalar(0.12))],[0,0.3],[V(0,1,0)]);st.tail=tail(e*XA,s);low.push(st);
-  // kaldırma muylusundan çapraz: boynu sarar
+  // kaldırma muylusundan V bağlantı: boynu sarar, iki kol iki ayrı halkaya iner
   const yc=CY+TY,z=s*TZ,r=0.115,rb=V(e*XB,RINGY+0.05,s*RINGZ),dx=XB-TX,dy=yc-rb.y,L=Math.hypot(dx,dy);
-  const th=Math.atan2(-dy,dx),al=Math.acos(r/L),a0=th+al,a1=th-al,pts=[rb],ns=[V(0,0,s)],N=20,span=Math.PI*2-2*al;
+  const vb=V(e*XV,RINGY+0.05,s*RINGZ),dv=XV-TX,a0=Math.atan2(-dy,dx)+Math.acos(r/L),a1=Math.atan2(-dy,dv)-Math.acos(r/Math.hypot(dv,dy))+Math.PI*2,pts=[rb],ns=[V(0,0,s)],N=20,span=a1-a0;
   for(let i=0;i<=N;i++){const a=a0+span*i/N;pts.push(V(e*(TX+Math.cos(a)*r),yc+Math.sin(a)*r,z));const m=a+span/N/2;if(i<N)ns.push(V(e*Math.cos(m),Math.sin(m),0))}
   ns[0]=V(e*Math.cos(a0),Math.sin(a0),0);
-  // dönüş kolu, ana kolun üstüne kapanır
-  const back=pts[1].clone().lerp(rb,0.16);pts.push(back);ns.push(V(e*Math.cos(a1),Math.sin(a1),0));
-  st=strap(pts,[0,0.24],ns);st.tail=tail(e*XB,s);up.push(st);
+  pts.push(vb);ns.push(V(e*Math.cos(a1),Math.sin(a1),0));
+  st=strap(pts,[0,0.24],ns);st.tail=tail(e*XB,s);st.tail2=tail(e*XV,s);up.push(st);
   const p=new T.Group();p.position.set(e*TX,yc,z);S.add(p);const g=new T.CylinderGeometry(0.105,0.105,0.12,28,1,true);g.rotateX(Math.PI/2);p.add(new T.Mesh(g,mCov));prots.push(p);
 }));
 // uç yüzlerde çapraz: nervür deliğinden karşı yandaki halkaya
@@ -373,10 +361,9 @@ function shackle(p,dir,ax){const g=new T.Group();g.position.copy(p);const y=dir.
 const ALL=[...low,...up,...cross];
 S.traverse(o=>{if(o.isMesh&&o!==gr){o.castShadow=true;o.receiveShadow=true}});
 
-chocks.forEach(m=>m.userData.y=m.position.y);
 // zaman çizelgesi
 const cl=x=>Math.min(1,Math.max(0,x)),ease=x=>x*x*(3-2*x),seg=(t,a,b)=>ease(cl((t-a)/(b-a)));
-const KF=[[0,[11,4.8,19],[0.6,2,6.4]],[4.2,[-9,5,19],[-0.2,2,6.4]],[5.4,[8.5,7,4.6],[0.8,0.4,0]],[7.6,[6.5,7.6,4.8],[0.4,0.4,0]],[9.6,[14.5,8,20],[0.5,3.2,3.4]],[14.6,[12.5,6,14.5],[0,2.4,0]],[16.4,[8.4,4.6,6.8],[4.6,0.9,0]],[19,[6.6,4.9,5.4],[4.8,0.8,0]],[21.4,[7.6,3.6,6],[4.6,0.9,0]],[22.4,[6.8,1.9,5],[3.9,1.1,1.2]],[23.4,[8.4,4.4,3.6],[3.8,3.5,0.6]],[24.8,[6.2,5.2,3.6],[3.4,4.4,1.3]],[26,[8.4,2.4,6.4],[4.2,1.1,1]],[28.8,[1.5,3.2,12.5],[0.4,1.7,0]],[30.2,[9.6,4.4,8.8],[3.8,2.6,0.6]],[32.8,[8.4,4.6,10.4],[3.2,2.5,0.4]],[34.4,[11.6,4.6,4.6],[4.2,2.3,0]],[36,[12.2,4.6,-1.5],[4.2,2.3,0]],[38.3,[11.4,4.8,5.4],[4.2,2.2,0]],[39.6,[8.6,2.1,4.8],[4.9,1.1,0.9]],[43,[8,2.3,5.6],[4.6,1.2,0.9]],[45.5,[12,6.4,14],[0,2.2,0]],[49.6,[-11.5,6.4,14],[0,2.2,0]]];
+const KF=[[0,[11,4.8,19],[0.6,2,6.4]],[4.2,[-9,5,19],[-0.2,2,6.4]],[5.4,[8.5,7,4.6],[0.8,0.4,0]],[7.6,[6.5,7.6,4.8],[0.4,0.4,0]],[9.6,[14.5,8,20],[0.5,3.2,3.4]],[14.6,[12.5,6,14.5],[0,2.4,0]],[16.9,[6.8,1.9,5],[3.9,1.1,1.2]],[17.9,[8.4,4.4,3.6],[3.8,3.5,0.6]],[19.3,[6.2,5.2,3.6],[3.4,4.4,1.3]],[20.5,[8.4,2.4,6.4],[4.2,1.1,1]],[23.3,[1.5,3.2,12.5],[0.4,1.7,0]],[24.7,[9.6,4.4,8.8],[3.8,2.6,0.6]],[27.3,[8.4,4.6,10.4],[3.2,2.5,0.4]],[28.9,[11.6,4.6,4.6],[4.2,2.3,0]],[30.5,[12.2,4.6,-1.5],[4.2,2.3,0]],[32.8,[11.4,4.8,5.4],[4.2,2.2,0]],[34.1,[8.6,2.1,4.8],[4.9,1.1,0.9]],[37.5,[8,2.3,5.6],[4.6,1.2,0.9]],[40,[12,6.4,14],[0,2.2,0]],[43.6,[-11.5,6.4,14],[0,2.2,0]]];
 const cp=new T.Vector3(),ctg=new T.Vector3();
 function camAt(t){let i=0;while(i<KF.length-2&&t>KF[i+1][0])i++;const a=KF[i],b=KF[i+1],k=ease(cl((t-a[0])/(b[0]-a[0])));
   cp.fromArray(a[1]).lerp(new T.Vector3().fromArray(b[1]),k);ctg.fromArray(a[2]).lerp(new T.Vector3().fromArray(b[2]),k);
@@ -389,7 +376,6 @@ function setLine(l,a,b){l.geometry.setFromPoints([a,b])}
 function apply(t){
   tank.G.position.copy(tankPos(t));
   rack.mats.forEach((m,i)=>{const k=seg(t,5+(i%8)*0.22,5.4+(i%8)*0.22);m.visible=k>0;m.scale.set(Math.max(0.001,k),1,Math.max(0.001,k))});
-  chocks.forEach((m,i)=>{const n=i%10,a=16.6+n*0.38,k=seg(t,a,a+0.5);m.visible=k>0;m.position.y=m.userData.y+(1-k)*0.9});
   let hp=null,on=false;
   if(t>=8&&t<16.2){const p=tank.G.position,top=p.clone().add(V(0,CH+2.6,0));
     if(t<8.8)hp=top.clone().add(V(0,6*(1-seg(t,8,8.6)),0));else if(t<15)hp=top;else hp=top.clone().add(V(0,8*seg(t,15,16.1),0));
@@ -398,12 +384,12 @@ function apply(t){
   if(hp){HK.position.copy(hp);setLine(cable,hp.clone().add(V(0,0.45,0)),hp.clone().setY(40));SP.position.copy(hp).add(V(0,-1.75,0));
     tank.pts.forEach((p,i)=>{const w=p.clone().add(tank.G.position),c=V(hp.x+Math.sign(p.x)*SX,SP.position.y,hp.z+Math.sign(p.z)*SZ);setLine(upper[i],hp,c);setLine(lower[i],c,w)})}
   const pop=(o,a)=>{const k=seg(t,a,a+0.5);o.visible=k>0;o.scale.setScalar(Math.max(0.001,k))};
-  shk.forEach((o,i)=>pop(o,(i<4?21.9:22.7)+(i%4)*0.12));prots.forEach((o,i)=>pop(o,23.5+i*0.12));
-  const grow=(s,a,b)=>{const L=cl((t-a)/(b-a))*s.tot;s.segs.forEach(g=>{const len=Math.min(g.len,Math.max(0,L-g.acc));g.band.visible=len>0;g.band.scale.y=Math.max(0.001,len)});s.r.visible=L>=s.bkAt&&L>0;s.tail.visible=t>=a+0.2};
-  low.forEach((s,i)=>grow(s,25.4+(3-i)*0.3,27.2+(3-i)*0.3));
-  up.forEach((s,i)=>grow(s,29.3+(3-i)*0.3,31.8+(3-i)*0.3));
-  cross.forEach((s,i)=>grow(s,33.3+(i%2)*2,35.2+(i%2)*2));
-  ALL.forEach((s,i)=>{const a=38.9+(i%4)*0.5+Math.floor(i/4)*0.7,k=cl((t-a)/0.8);s.mat.color.copy(SL).lerp(TN,k);s.r.scale.setScalar(1+((k>0&&k<1)?0.35*Math.sin(k*Math.PI):0))});
+  shk.forEach((o,i)=>pop(o,(i<4?16.4:17.2)+(i%4)*0.12));prots.forEach((o,i)=>pop(o,18+i*0.12));
+  const grow=(s,a,b)=>{const L=cl((t-a)/(b-a))*s.tot;s.segs.forEach(g=>{const len=Math.min(g.len,Math.max(0,L-g.acc));g.band.visible=len>0;g.band.scale.y=Math.max(0.001,len)});s.r.visible=L>=s.bkAt&&L>0;s.tail.visible=t>=a+0.2;if(s.tail2)s.tail2.visible=L>=s.tot};
+  low.forEach((s,i)=>grow(s,19.9+(3-i)*0.3,21.7+(3-i)*0.3));
+  up.forEach((s,i)=>grow(s,23.8+(3-i)*0.3,26.3+(3-i)*0.3));
+  cross.forEach((s,i)=>grow(s,27.8+(i%2)*2,29.7+(i%2)*2));
+  ALL.forEach((s,i)=>{const a=33.4+(i%4)*0.5+Math.floor(i/4)*0.7,k=cl((t-a)/0.8);s.mat.color.copy(SL).lerp(TN,k);s.r.scale.setScalar(1+((k>0&&k<1)?0.35*Math.sin(k*Math.PI):0))});
 }
 
 let t=0,play=false,speed=1,auto=true,last=performance.now();
@@ -431,21 +417,17 @@ const CAL=[
  ["40' flat rack",()=>tv.set(EI+0.1,RT,0),5.4,8.2,''],
  ['Spreader',()=>tv.copy(SP.position).add(V(SX,0,SZ)),9,14.8,''],
  ['4 noktadan kaldırma',()=>uW(TX,TY,1.74),9.4,14.8,'y'],
- ['Enine takoz',()=>tv.set(EX+0.09,DY+0.36,-0.55),17.6,21.4,''],
- ['Boyuna destek',()=>tv.set((EX+EI)/2,DY+0.36,0.8),19.2,21.4,''],
- ['Alt kulakta kilit',()=>tv.set(LX,CY+LY+0.45,LZ),22.2,23.6,'y'],
- ['Uç nervürde kilit',()=>tv.set(HX,CY+HY,RZ[3]),23,24.9,'y'],
- ['Strap cover',()=>tv.set(TX,CY+TY,TZ+0.05),24,25,'b'],
- ['Boyuna direkt strap',()=>mid(low[3],0.5),26.6,29,''],
- ['Ahşap takoz',()=>tv.set(EX+0.09,DY+0.36,0.9),26,28,'g'],
- ['Üst noktadan çapraz strap',()=>mid(up[3],0.55),31.2,33,''],
- ['Ağırlık merkezinin üstünden bağlantı',()=>tv.set(TX,CY+TY,TZ+0.15),30,33,'g'],
- ['Uç yüzde çapraz strap',()=>mid(cross[2],0.6),35.2,38.4,''],
- ['Karşı yandaki halka',()=>tv.set(XC[0],RINGY,RINGZ),36.9,38.4,''],
- ['Forced lashing toka',()=>up[3].r.getWorldPosition(tv).add(V(0.12,0.2,0)),39,43.4,''],
- ['Polyester strap',()=>mid(up[3],0.5),39.6,43.4,''],
- ['Ahşap takoz',()=>tv.set(EX+0.4,DY+0.36,0.8),45,50,'g'],
- ['12 strap bağlantısı',()=>tv.set(0,CY+CH+0.1,0),44.6,50,'g']
+ ['Alt kulakta kilit',()=>tv.set(LX,CY+LY+0.45,LZ),16.7,18.1,'y'],
+ ['Uç nervürde kilit',()=>tv.set(HX,CY+HY,RZ[3]),17.5,19.4,'y'],
+ ['Strap cover',()=>tv.set(TX,CY+TY,TZ+0.05),18.5,19.5,'b'],
+ ['Boyuna direkt strap',()=>mid(low[3],0.5),21.1,23.5,''],
+ ['V bağlantı',()=>mid(up[3],0.55),25.7,27.5,''],
+ ['Ağırlık merkezinin üstünden bağlantı',()=>tv.set(TX,CY+TY,TZ+0.15),24.5,27.5,'g'],
+ ['Uç yüzde çapraz strap',()=>mid(cross[2],0.6),29.7,32.9,''],
+ ['Karşı yandaki halka',()=>tv.set(XC[0],RINGY,RINGZ),31.4,32.9,''],
+ ['Forced lashing toka',()=>up[3].r.getWorldPosition(tv).add(V(0.12,0.2,0)),33.5,37.9,''],
+ ['Polyester strap',()=>mid(up[3],0.5),34.1,37.9,''],
+ ['12 strap bağlantısı',()=>tv.set(0,CY+CH+0.1,0),39.1,44,'g']
 ];
 $('cals').innerHTML=CAL.map(c=>`<div class="cal ${c[4]}">${c[0]}</div>`).join('');
 const calEls=[...$('cals').children];
