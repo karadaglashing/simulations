@@ -142,17 +142,17 @@ const STEPS=[
  {t:8,title:"1. makinenin yüklenmesi",desc:"Makine, spreader ile üst çerçevesinden kaldırılır ve flat rack'in bir yarısına, matların üzerine indirilir.",pts:["Dört noktadan dengeli kaldırma","Sapanlar kazana ve borulara değmez","Ayaklar rack eksenine ortalanır"]},
  {t:15,title:"2. makinenin yüklenmesi",desc:"İkinci makine aynı flat rack'in diğer yarısına yüklenir. İki makine rack boyunca dengeli durur.",pts:["İki makine tek ekipmanda","Ağırlık rack boyunca dengeli","Makineler birbirine ve uç duvarlara değmez"]},
  {t:22,title:"Bağlantı noktaları ve strap cover",desc:"Bağlantı noktaları makinenin ağırlık merkezinin üstünde seçilir. Strapın temas ettiği yüzeylere strap cover konur.",pts:["Kazanın üst yüzeyi","Kazanın üstündeki çelik çerçeve kirişi","Kazan kaplaması ve boya zarar görmez"]},
- {t:25,title:"Üstten bağlantı (top-over)",desc:"Polyester strap bir yandaki halkadan çıkar, kazan kapaklarının arasından kazanın üstüne aşar ve karşı yandaki halkaya iner.",pts:["Makine başına 2 top-over","Strap, ağırlık merkezinin üstünden geçer","Makineyi tabana bastırır"]},
+ {t:25,title:"Half loop bağlantı",desc:"Polyester strap bir yandaki halkadan çıkar, kazanın üstünden aşar, altından dolanır ve aynı yandaki halkaya geri döner. Karşı yandan aynı bağlantı ters yönde yapılır.",pts:["Makine başına 4 half loop, karşılıklı 2 çift","Strap kazanı sarar, ağırlık merkezinin üstünden geçer","Karşılıklı çiftler makineyi iki yana kaymaya karşı tutar"]},
  {t:31,title:"Çapraz direkt bağlantı",desc:"Straplar, ağırlık merkezinin üstündeki çerçeve kirişinden ileri ve geri yönde çapraz inerek flat rack halkalarına bağlanır.",pts:["Makine başına 4 çapraz bağlantı","İki ileri, iki geri yönde","Kaymaya ve devrilmeye karşı koruma"]},
  {t:38,title:"Gerdirme ve tokalama",desc:"Straplar forced lashing toka içinden geçirilip gerdirilir ve kilitlenir. Karşılıklı bağlantılar sırayla eşit gerginliğe getirilir.",pts:["Toka altta, erişilebilir konumda","Tüm straplar eşit gerginlikte","Gerginlik son kez kontrol edilir"]},
- {t:43,title:"Sevke hazır",desc:"İki kumaş boyama makinesi tek 40' flat rack üzerinde, ağırlık merkezinin üstünden bağlanmış ve sevke hazır.",pts:["Makine başına 6, toplam 12 bağlantı","Strap uçları sabitlenir","Bağlama düzeni fotoğraflanır"]}
+ {t:43,title:"Sevke hazır",desc:"İki kumaş boyama makinesi tek 40' flat rack üzerinde, ağırlık merkezinin üstünden bağlanmış ve sevke hazır.",pts:["Makine başına 8, toplam 16 bağlantı","Strap uçları sabitlenir","Bağlama düzeni fotoğraflanır"]}
 ];
 const PROD=[
  {t:5,n:"Kaymaz mat",q:"8 parça"},
  {t:8,n:"Mobil vinç, spreader, 4 kollu sapan",q:"1 takım"},
- {t:22,n:"Strap cover",q:"12 adet"},
- {t:25,n:"Polyester strap",q:"12 bağlantı"},
- {t:38,n:"Forced lashing toka",q:"12 adet"}
+ {t:22,n:"Strap cover",q:"16 adet"},
+ {t:25,n:"Polyester strap",q:"16 bağlantı"},
+ {t:38,n:"Forced lashing toka",q:"16 adet"}
 ];
 const END=49;
 const $=id=>document.getElementById(id);
@@ -206,13 +206,13 @@ const DY=RH,CY=DY+0.022,EI=RL/2-0.21;            // taban, mat üstü, end wall 
 const RINGY=RH-0.1,RINGZ=1.262;
 const KX=-0.15,KY=1.62,KR=1.15;                  // kazan: merkez x, eksen yüksekliği, yarıçap
 const COG=2.1;                                   // ağırlık merkezi yüksekliği (hesap ekranından)
-const DOORS=[-1.725,-0.675,0.375,1.425],TO=[-1.2,0.9];   // kapaklar; top-over'lar kapakların arasından
+const DOORS=[-1.725,-0.675,0.375,1.425],TO=[-1.2,0.9],HO=0.07;   // kapaklar; half loop çiftleri kapakların arasından, çift içi x kayması
 const FY=2.9,FZ=1.42;                            // çerçeve kirişi: ağırlık merkezinin üstünde
 const DA=0.5,DB=2.45;                            // çapraz strap: kirişte ve rack halkasında x (yaklaşık 57°)
 const FEET=[-1.55,1.25];
 const rg=new T.TorusGeometry(0.06,0.014,8,20);
 const woods=[0x9a6b3e,0x8c5f35,0xa77746,0x7f5530,0x956838].map(c=>M(c,{roughness:.92}));
-const RINGX=UX.flatMap(c=>[...TO,-DB,DB].map(x=>c+x));
+const RINGX=s=>UX.flatMap(c=>[...TO.map(x=>x+s*HO),-DB,DB].map(x=>c+x));
 function buildRack(){
   const K=new T.Group();S.add(K);
   const BL=RL-0.36,bh=RH-0.12;
@@ -223,7 +223,7 @@ function buildRack(){
     for(let x=-BL/2+0.3;x<BL/2;x+=0.64)box(0.014,bh-0.03,0.075,mMusD,x,0.07+bh/2,s*1.175,K);
     const c=document.createElement('canvas');c.width=256;c.height=96;const g=c.getContext('2d');g.fillStyle='#f4f4f0';g.fillRect(0,0,256,96);g.fillStyle='#111';g.font='bold 44px sans-serif';g.fillText("40' FR",58,64);
     const pl=new T.Mesh(new T.PlaneGeometry(0.48,0.18),new T.MeshBasicMaterial({map:new T.CanvasTexture(c)}));pl.position.set(0,0.2,s*1.216);if(s<0)pl.rotation.y=Math.PI;K.add(pl);
-    RINGX.forEach(x=>{const r=new T.Mesh(rg,mMetal);r.position.set(x,RINGY,s*RINGZ);K.add(r);box(0.09,0.05,0.05,mMusD,x,RH-0.035,s*1.225,K)});
+    RINGX(s).forEach(x=>{const r=new T.Mesh(rg,mMetal);r.position.set(x,RINGY,s*RINGZ);K.add(r);box(0.09,0.05,0.05,mMusD,x,RH-0.035,s*1.225,K)});
   });
   for(let x=-BL/2+0.3;x<BL/2;x+=0.6)box(0.08,0.1,2.12,mDark,x,RH-0.09,0,K);
   const PW=0.15,PG=0.012,NP=13,z0=-(NP*(PW+PG)-PG)/2+PW/2;
@@ -348,17 +348,19 @@ const V=(x,y,z)=>new T.Vector3(x,y,z);
 const tops=[],diags=[],tails=[],prots=[];
 const tail=(x,s)=>{const m=box(0.05,0.5,0.008,mTail,x,RINGY-0.31,s*(RINGZ+0.03));m.rotation.x=s*0.05;tails.push(m);return m};
 UX.forEach(c=>{
-  // top-over: halkadan teğet çıkar, kazanın üstünü sarar, karşı halkaya iner
-  TO.forEach(x=>{
-    const cy=CY+KY,r=KR+0.02,dy=RINGY+0.05-cy,D=Math.hypot(RINGZ,dy),a0=Math.atan2(dy,RINGZ)+Math.acos(r/D);
-    const pts=[V(c+x,RINGY+0.05,RINGZ)],ns=[V(0,Math.sin(a0),Math.cos(a0))],N=28;
-    for(let i=0;i<=N;i++){const a=a0+(Math.PI-2*a0)*i/N,am=a0+(Math.PI-2*a0)*(i+.5)/N;pts.push(V(c+x,cy+Math.sin(a)*r,Math.cos(a)*r));ns.push(i<N?V(0,Math.sin(am),Math.cos(am)):V(0,Math.sin(a0),-Math.cos(a0)))}
-    pts.push(V(c+x,RINGY+0.05,-RINGZ));
-    const st=strap(pts,[0,0.32],ns);st.tail=tail(c+x,1);tops.push(st);
+  // half loop: halkadan çıkar, kazanın üstünden aşıp altından dolanır, aynı yandaki halkaya döner
+  [1,-1].forEach(s=>TO.forEach(x0=>{
+    const x=c+x0+s*HO,cy=CY+KY,r=KR+0.02,ry=RINGY+0.05,ez=1.2,ey=RH+0.012;
+    const tan=(z,y,k)=>{const dy=y-cy;return Math.atan2(dy,z)+k*Math.acos(r/Math.hypot(z,dy))};
+    const a0=tan(RINGZ,ry,1),a1=tan(ez,ey,-1)+Math.PI*2,n=a=>V(0,Math.sin(a),s*Math.cos(a)),N=44;
+    const pts=[V(x,ry,s*RINGZ)],ns=[n(a0)];
+    for(let i=0;i<=N;i++){const a=a0+(a1-a0)*i/N;pts.push(V(x,cy+Math.sin(a)*r,s*Math.cos(a)*r));ns.push(n(i<N?a0+(a1-a0)*(i+.5)/N:a1))}
+    pts.push(V(x,ey,s*ez),V(x,ry,s*RINGZ));ns.push(V(0,0,s));
+    const st=strap(pts,[0,0.32],ns);st.tail=tail(x,s);tops.push(st);
     // strap cover: ağırlık merkezinin üstündeki yay
-    const p=new T.Group();p.position.set(c+x,cy,0);S.add(p);const g=new T.CylinderGeometry(KR+0.012,KR+0.012,0.13,40,1,true,Math.PI/2-0.95,1.9);g.rotateZ(Math.PI/2);
-    const m=new T.Mesh(g,mCov);p.add(m);prots.push(p);
-  });
+    const p=new T.Group();p.position.set(x,cy,0);S.add(p);const g=new T.CylinderGeometry(KR+0.012,KR+0.012,0.11,40,1,true,Math.PI/2-0.95,1.9);g.rotateZ(Math.PI/2);
+    p.add(new T.Mesh(g,mCov));prots.push(p);
+  }));
   // çapraz direkt: çerçeve kirişinden rack halkasına
   [1,-1].forEach(e=>[1,-1].forEach(s=>{
     const xa=c+e*DA,xb=c+e*DB,yb=CY+FY,zo=s*(FZ+0.075),zi=s*(FZ-0.075);
@@ -395,10 +397,10 @@ function apply(t){
   HK.visible=cable.visible=SP.visible=!!hp;upper.forEach(l=>l.visible=!!hp);lower.forEach(l=>l.visible=on);
   if(hp){HK.position.copy(hp);setLine(cable,hp.clone().add(V(0,0.45,0)),hp.clone().setY(40));SP.position.copy(hp).add(V(0,-1.45,0));
     units[u].pts.forEach((p,i)=>{const w=p.clone().add(units[u].G.position),c=V(hp.x+Math.sign(p.x)*SX,SP.position.y,hp.z+Math.sign(p.z)*SZ);setLine(upper[i],hp,c);setLine(lower[i],c,w)})}
-  prots.forEach((p,i)=>{const a=22.4+(i%6)*0.25+(i>5?0.2:0),k=seg(t,a,a+0.5);p.visible=k>0;p.scale.setScalar(Math.max(0.001,k))});
+  prots.forEach((p,i)=>{const a=22.4+(i%8)*0.2+(i>7?0.2:0),k=seg(t,a,a+0.5);p.visible=k>0;p.scale.setScalar(Math.max(0.001,k))});
   const ck=t>=21.9&&t<38?seg(t,21.9,22.5)*(1-seg(t,37.4,38)):0;cg.forEach(o=>{o.visible=ck>0;o.scale.setScalar(Math.max(0.001,0.42*ck))});
   const grow=(s,a,b)=>{const L=cl((t-a)/(b-a))*s.tot;s.segs.forEach(g=>{const len=Math.min(g.len,Math.max(0,L-g.acc));g.band.visible=len>0;g.band.scale.y=Math.max(0.001,len)});s.r.visible=L>=s.bkAt&&L>0;s.tail.visible=t>=a+0.2};
-  tops.forEach((s,i)=>grow(s,25.6+(i%2)*0.5,29.6+(i%2)*0.5));
+  tops.forEach((s,i)=>grow(s,(i%4>1?28.2:25.5)+(i%2)*0.3,(i%4>1?30.5:28)+(i%2)*0.3));
   diags.forEach((s,i)=>grow(s,31.4+(i%4%2?2.6:0)+(i%4>1?0.4:0),34+(i%4%2?2.6:0)+(i%4>1?0.4:0)));
   ALL.forEach((s,i)=>{const a=38.4+(i%4)*0.6+(i>=tops.length?0.5:0),k=cl((t-a)/0.8);s.mat.color.copy(SL).lerp(TN,k);s.r.scale.setScalar(1+((k>0&&k<1)?0.35*Math.sin(k*Math.PI):0))});
 }
@@ -434,16 +436,16 @@ const CAL=[
  ['Ağırlık merkezi',()=>tv.set(X0,CY+COG-0.38,0),25.4,37.6,'y'],
  ['Strap cover · kazan üstü',()=>tv.set(X0+TO[1],CY+KY+KR*0.86,KR*0.5),23.4,24.2,'b'],
  ['Strap cover · çerçeve kirişi',()=>tv.set(X0-DA,CY+FY,FZ+0.08),24.2,25,'b'],
- ['Yan halka',()=>tv.set(X0+TO[1],RINGY,RINGZ),25.8,27.4,''],
- ['Top-over · kazan üstünden',()=>tv.set(X0+TO[0],CY+KY+KR*0.5,-KR*0.87),28.2,29.8,''],
- ['Karşı yan halka',()=>tv.set(X0+TO[1],RINGY,-RINGZ),29.4,30.8,''],
+ ['Yan halka',()=>tv.set(X0+TO[1]+HO,RINGY,RINGZ),25.8,27.4,''],
+ ['Half loop · kazanın çevresinden',()=>tv.set(X0+TO[0],CY+KY+KR*0.5,-KR*0.87),27.3,28.4,''],
+ ['Karşı yandan ters half loop',()=>tv.set(X0+TO[1]-HO,RINGY,-RINGZ),28.5,30,''],
  ['Ağırlık merkezinin üstünden bağlantı',()=>tv.set(X0+DA,CY+FY,FZ+0.08),32.4,34.6,'g'],
  ['Çapraz direkt strap',()=>tv.set(X0+(DA+DB)/2,(CY+FY+RINGY)/2,1.38),33.4,34.8,''],
  ['Ağırlık merkezinin üstünden bağlantı',()=>tv.set(X0+DA,CY+FY,-FZ-0.08),35.4,38,'g'],
  ['Forced lashing toka',()=>tops[1].r.getWorldPosition(tv),38.4,43,''],
  ['Polyester strap',()=>tv.set(X0+DB-0.9,CY+1.35,1.35),39.4,43,''],
- ["1. makine · 6 bağlantı",()=>tv.set(UX[0],CY+CH+0.1,0),44,49,'g'],
- ["2. makine · 6 bağlantı",()=>tv.set(UX[1],CY+CH+0.1,0),44,49,'g']
+ ["1. makine · 8 bağlantı",()=>tv.set(UX[0],CY+CH+0.1,0),44,49,'g'],
+ ["2. makine · 8 bağlantı",()=>tv.set(UX[1],CY+CH+0.1,0),44,49,'g']
 ];
 $('cals').innerHTML=CAL.map(c=>`<div class="cal ${c[4]}">${c[0]}</div>`).join('');
 const calEls=[...$('cals').children];
